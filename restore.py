@@ -619,6 +619,10 @@ if __name__ == "__main__":
         _sheet_blob.setdefault(_sheet_of[_no], []).append(_p)
     for _act2 in _act_keys:
         _sheet_blob[_act2] = _disc.get(_act2, "") + " " + " ".join(_sheet_blob.get(_act2, []))
+    # 13軸の段の下端（判断(dn)の入力）── 軸台帳の nos を原典のレベルで引く
+    _lv_rank = {_l: _i for _i, _l in enumerate(["Pre-A1", "A1", "A2", "A2+", "B1", "B1+", "B2", "B2+", "C1", "C2"])}
+    _axis_low = {_an: min((D["descriptors"][str(_n)]["level"] for _n in _av["nos"] if str(_n) in D["descriptors"]),
+                          key=lambda _l: _lv_rank[_l]) for _an, _av in AX["軸"].items()}
     # 行ごとの質の軸の宣言（判断(dl)、判断(aj)の「案イ」の昇格）── 移行中の登録表。
     # 登録漏れは落ちずに検査対象外になるだけなので、枚数と行数を出力の最終行に出す（判断(db)と同型）
     # 登録表（_QAX_SHEETS・_QAX_PROSE・_SWEPT）は参照台帳のブロックの手前で定義している
@@ -630,6 +634,12 @@ if __name__ == "__main__":
             assert len(set(_axs)) == len(_axs), f"質の軸: 軸の重複 {_act2} No.{_n2}"
             for _a2 in _axs:
                 assert _a2 in AX["軸"], f"質の軸: 13軸語彙外 {_act2} No.{_n2}:{_a2}"
+                # ⑥宣言した軸は、その段の級に段を持っていること（判断(dn)）── 軸台帳の nos の下端より
+                # 下の級には立てない。13軸の下端は揃っていない（柔軟さ・発言権・語彙の使いこなし＝A2、
+                # 話題の展開＝A2+）ので、A1の行の主役にこれらは立てられない
+                assert _lv_rank[_axis_low[_a2]] <= _lv_rank[D["descriptors"][_n2]["level"]], (
+                    f"質の軸: 軸の下端より下の級に立つ宣言 {_act2} No.{_n2}"
+                    f"（{D['descriptors'][_n2]['level']}）:{_a2}＝下端{_axis_low[_a2]}")
     # 掃く前の枚では、宣言が `howwell` 欄の軸部からの移送であることを照合する（出現順も見る）。
     # 掃いた枚はこの表から外す ── 軸名が散文から消えるので照合できなくなる。表から外すのは便の中の明示の行為で、枚数は出力に出る
     assert _QAX_PROSE <= set(_qax), f"質の軸: 移送照合の登録表が宣言のない枚を含む {_QAX_PROSE - set(_qax)}"
@@ -644,7 +654,7 @@ if __name__ == "__main__":
             _found = sorted(_pos, key=lambda _k: _pos[_k])
             assert _found == _axs, f"質の軸: 宣言が howwell の軸部と不一致 {_act2} No.{_n2} 宣言{_axs}／欄{_found}"
     qax_msg = (f" / 質の軸{len(_qax)}枚{sum(len(v) for v in _qax.values())}行"
-               f"（13軸語彙・全行網羅・非空・主軸の整合・掃く前{len(_QAX_PROSE)}枚はhowwellの軸部と一致）") if _qax else ""
+               f"（13軸語彙・全行網羅・非空・主軸の整合・軸の下端と級の整合〔判断(dn)〕・掃く前{len(_QAX_PROSE)}枚はhowwellの軸部と一致）") if _qax else ""
     for _act2, _rec in _decl.items():
         assert _rec["主軸"], f"軸台帳: 主軸が空 {_act2}"
         _row_axes = {_a for _axs in _qax.get(_act2, {}).values() for _a in _axs}
