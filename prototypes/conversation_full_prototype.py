@@ -1,11 +1,13 @@
 # -*- coding: utf-8 -*-
 """第3周-5：会話の開始・維持（5件）の全数シート ── 管理梯子型テンプレートの適用（様式昇格）。
 
-検証範型⑤（verification_phatic.json）の5行をそのまま継承（全数＝検証範型）。
+行の集合・mode・例（exponents）は検証範型⑤（verification_phatic.json）から継承する（全数＝検証範型）。
+四欄（scene・howwell・l1・delta）はこのソースの FOUR_FIELDS が持つ ── 用語の言い直しと howwell の
+畳み込み（判断(dk)(dk)補(dl)）は全数シートの側で行い、旧検証範型は凍結のまま触らない。
 DISCUSSION は ladder_templates.json 管理梯子型配分（①管理課題の通し読み ②L1難所
 ③隣接分業 ④口頭書面＋(o) ⑤点検総括）で再構成。旧検証範型は歴史的サンプルとして凍結。
 
-単一情報源の設計：en / jp は data から構築時取得。継承フィールドは verification_phatic.json から読取。
+単一情報源の設計：en / jp は data から構築時取得。継承フィールド（mode・exponents）は verification_phatic.json から読取。
 実行すると prototypes/catalog_conversation.json を生成する。
 """
 import json, os
@@ -37,6 +39,41 @@ ORIGINAL_LIMITS = {
     "427": ["if appropriate"],
 }
 
+# 行ごとの質の軸（判断(dl)）── No.（文字列）→ 13軸（data/howwell_axes_182to13.json の「軸」）の名の列。
+# 順は効きの順で、先頭がその段の主役。howwell は畳んだので、軸の名はここだけが持つ。
+QUALITY_AXES = {
+    "450": ["流暢さ", "語彙の範囲"],
+    "445": ["語彙の範囲", "流暢さ"],
+    "434": ["柔軟さ", "発言権"],
+    "432": ["発言権", "柔軟さ"],
+    "427": ["社会言語的適切さ"],
+}
+
+# 四欄 ── No. → (scene, howwell, l1, delta)。帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。
+# howwell は畳んで空文字（キーは残す。判断(dl)）。
+FOUR_FIELDS = {
+    450: ("自国・家族・学校といった、予測のつく定番の話題の会話に参加する。",
+          "",
+          "参加の最小形は「答え＋問い返し」（... And you?）。日本語の会話参入は相槌から入ることが多いが、英語の会話では発話の持ち分を返すことが参加の証になる ── 聞いているだけでは参加と見なされない、という参加観の差が最初の難所。",
+          "口頭の梯子の最初の段。会話に「参加する」段階。話題も相手も枠が固定されている。"),
+    445: ("同僚・仲間・ホストファミリーと、日常の事柄を尋ねあい、返ってくる答えを理解して会話を続ける。",
+          "",
+          "相手が「継続的に付き合う人」に広がり、日常の定番質問（How was X? / Did you...?）の在庫が要る。日本語の「お疲れさまです」のような万能潤滑句は英語に無く、具体的な質問が潤滑の機能を代行する ── 質問は詮索ではなく関心の表明である、という機能の読み替えが要る。",
+          "予測可能な話題の枠から、特定の相手との日常の幅へ。質問する側に回り始める。"),
+    434: ("進行中の会話や初対面の場に、準備なしで入っていく。",
+          "",
+          "unprepared が言うのは、準備に頼れなくなること。日本語話者の会話参入は招かれ待ち（話を振られるまで輪の外で待つ）に傾きがちで、進行中の会話に自分から接続する定型（Mind if I join you? / Speaking of which...）の手持ちがないと、この段は越えられない。参入できないのは性格のせいと受け取られがちだが、定型で越えられる技能の問題。",
+          "参加の条件（予測可能な話題・既知の相手・準備）が外れる。即興性の獲得。"),
+    432: ("自発的な質問と反応・意見の表明で、会話を始め、途切れないように支える。相手の話に自分の似た経験を継ぎ足すのも反応の一手。",
+          "",
+          "英語の会話の維持は質問の連鎖と反応標識（Oh really? / No way! / That sounds...）で駆動する。日本語の高頻度相槌（うんうん・へえ）をそのまま持ち込むと英語では遮りに聞こえ、逆に反応標識を返さないと不関心に映る ── 相槌体系の写し替えがこの段のいちばんの難所。沈黙の許容度も非対称で、日本語では考える間として許される沈黙が、英語のsmall talkでは気まずさとして処理される。",
+          "参加者から運営者へ。「始め、続くように支える」── 会話の進行責任を引き受ける段。"),
+    427: ("好意的な質問・同意の表明・共有状況への言及を織り交ぜて、相手との関係そのものを築く。",
+          "",
+          "sympathetic questioning は情報要求ではなく関係の作業 ── How are you? が質問でないのと同じ原理の、高度な形である。共有状況への言及（天気・会場・共通の知人）は日本語の世間話と同じ働きをするが、safe topics の中身と私事度の線引きは文化で違う（年齢・家族構成・勤め先は英語圏では踏み込みになる場面がある）。付加疑問（..., hasn't it?）は同意を誘い出して関係をつくる働きをし、この段の文法はすべて関係の道具である。",
+          "会話の運営から、会話を通じた関係の構築へ。梯子の到達点は rapport の建設 ── 関係をつなぐという会話本来の目的が、最高度の技能として結実する。"),
+}
+
 
 def build(root="."):
     desc = json.load(open(os.path.join(root, "data/descriptors_en_1224.json"), encoding="utf-8"))
@@ -47,11 +84,13 @@ def build(root="."):
     for no in ORDER:
         r = by_no[no]
         d = desc[str(no)]
+        scene, hw, l1, delta = FOUR_FIELDS[no]
         rows.append({"mode": r["mode"], "level": d["level"], "no": no, "en": d["en"],
-                     "jp": tr[str(no)], "exponents": r["exponents"], "scene": r["scene"],
-                     "howwell": r["howwell"], "l1": r["l1"], "delta": r["delta"]})
+                     "jp": tr[str(no)], "exponents": r["exponents"], "scene": scene,
+                     "howwell": hw, "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_,
-                  "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "rows": rows, "discussion": DISCUSSION}}
+                  "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "質の軸": QUALITY_AXES,
+                  "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
