@@ -19,45 +19,45 @@ R = [
 (446,
  '口頭',
  ["I'm sorry I'm late.", "Sorry about that.", "— That's OK. / No problem. / Don't worry about it."],
- "遅刻や小さな不手際について日常の詫びを述べ、相手の詫びを受け入れる。（記述文は招待・提案と束だが、本行為の担当は詫びの授受）",
- "社会言語的適切さ（定型の授受）：詫びと受諾の定型ペアを往復で回せるか。",
- "「すみません」の反射で I'm sorry を乱発すると、英語では過失の正式な承認として重く響く場面がある（軽い接触なら Excuse me / Oops, sorry）。逆に詫びを受ける側の定型（No problem. / It happens.）が日本語の「いえいえ」ほど自動化されておらず、詫びられて沈黙し気まずくなる。",
- "（起点）詫びの最小形。「する」と「受ける」が最初から対で要求される ── 一方向の表明で完結する意見表明との構造差。"),
+ "遅刻や小さな不手際について日常の詫びを述べ、相手の詫びを受け入れる。（記述文は招待・提案・詫びを一文で言うが、ここで扱うのは詫びの授受）",
+ "",
+ "「すみません」の反射で I'm sorry を乱発すると、英語では過失の正式な承認として重く響く場面がある（軽い接触なら Excuse me / Oops, sorry）。逆に詫びを受ける側の定型（No problem. / It happens.）が日本語の「いえいえ」ほどすぐには出てこず、詫びられて沈黙し気まずくなる。",
+ "口頭の梯子の最初の段。詫びの最小形。「する」と「受ける」が最初から対で要求される ── 一方向の表明で完結する「意見・見解の表明」とは作りが違う。"),
 (441,
  '口頭',
  ["Thank you so much for your help.", "That's very kind of you.", "I really appreciate it."],
  "世話になった相手に、気持ちの言葉を添えて礼を述べる。",
- "社会言語的適切さ（強度の調整）：so much / really で感謝を増幅し、相手の行為を肯定的に評価できるか。",
- "感謝の場面で「すみません」を直訳し I'm sorry と言う転移が典型（荷物を持ってもらって I'm sorry）。日本語の感謝は負債の承認に傾くが、英語は相手の行為への肯定評価（That's very kind of you）で返す。また Thank you への応答（You're welcome. / My pleasure. / No problem.）も型として在庫する必要がある。",
- "詫びの授受に感謝が加わり、気持ちの一言を添えて礼を厚くできる。そして口頭系列はここで打ち止め ── B1以上の記述文は存在しない。"),
+ "",
+ "感謝の場面で「すみません」を直訳し I'm sorry と言う癖が典型（荷物を持ってもらって I'm sorry）。日本語の感謝は相手に借りを作ったことを認める方へ傾くが、英語は相手の行為を良いと言うこと（That's very kind of you）で返す。また Thank you への応答（You're welcome. / My pleasure. / No problem.）も、英語では型として要る。",
+ "詫びの授受に感謝が加わり、気持ちの一言を添え、so much / really で強めて礼を厚くできる。そして口頭の梯子はここで打ち止め ── B1以上の記述文は存在しない。"),
 (685,
  '書面',
  ["Thanks for sharing!", "Great photo!", "Sorry for the late reply."],
  "SNSの投稿に短い反応を返し、コメントに定型の礼や詫びで応じる。",
- "定型表現の運用（軽装のレジスター）：オンラインの軽い礼・詫びの型をそのまま使えるか。",
- "日本語SNSは「いいね」と絵文字への依存が強く、言語化された反応定型（Thanks for...! / Love this!）の在庫が薄い。またオンラインの軽い詫び（Sorry for the late reply）は手紙の改まった詫びとは別レジスターの別の型であり、混用すると過剰に重くなる。",
- "書面系列の起点。定型をそのまま貼る段階で、感謝・詫びが最初から応答（respond）として要求される。"),
+ "",
+ "日本語SNSは「いいね」と絵文字への依存が強く、言葉で返す反応の定型（Thanks for...! / Love this!）をあまり持っていない。またオンラインの軽い詫び（Sorry for the late reply）は手紙の改まった詫びとは別のスタイルの別の型であり、混用すると過剰に重くなる。",
+ "書面の梯子の最初の段。定型をそのまま貼る段階で、感謝・詫びが最初から応答（respond）として要求される。"),
 (644,
  '書面',
  ["Thank you for the lovely present.", "I'm sorry I couldn't come to your party.", "It was really kind of you to invite me."],
  "私的な手紙・メッセージで、対象を明示した礼と詫びを短く述べる。",
- "定型＋対象の明示：for句・that節で感謝や詫びの対象を特定できるか。",
- "日本語の手紙は「お世話になっております」「先日はどうも」のような対象を言わない万能定型で回るが、英語の感謝は Thank you for + 名詞/動名詞 と対象の明示を構造的に要求する。対象を言わない Thank you. だけの礼状は英語では空回りする。詫びも同様に I'm sorry (that) I... と過失内容の言語化が要る。",
- "オンラインの即時反応から、対象を明示した一文の礼状・詫び状へ。for句・that節による対象特定の構造が加わる。"),
+ "",
+ "日本語の手紙は「お世話になっております」「先日はどうも」のような、対象を言わずどの場面にも使える定型で済むが、英語の感謝は Thank you for + 名詞/動名詞 と、対象の明示を文の形として要求する。対象を言わない Thank you. だけの礼状は、英語では何への礼かが伝わらない。詫びも同様に I'm sorry (that) I... と、何を詫びるのかを言葉にすることが要る。",
+ "オンラインの即時反応から、対象を明示した一文の礼状・詫び状へ。for句・that節で対象を特定する形が加わる。"),
 (646,
  '書面',
  ["Happy birthday! Hope you have a wonderful day.", "Wishing you a very happy New Year.", "Congratulations on your new job!"],
- "カードやメッセージに、祝意の定型句を書く。",
- "祝意の定型選択：Happy X / Wishing you... / Congratulations on... の使い分け。",
- "祝意はほぼ完全な定型の世界で「おめでとう」との機能対応は良い。ただし英語には語彙分業がある ── Congratulations は達成（合格・昇進・結婚）専用で、誕生日や新年には使えない（Happy birthday ○ / Congratulations ×）。「おめでとう」一語の感覚で Congratulations を暦の祝いに使う誤りが典型的な穴。",
- "詫び・感謝と並ぶ第三の要素「祝意」が加わる。完全定型であり、この要素にレベルの梯子は事実上ない。"),
+ "カードやメッセージに、祝意の定型句を書く。型は Happy X / Wishing you... / Congratulations on...。",
+ "",
+ "祝意はほぼ完全な定型の世界で「おめでとう」とよく対応する。ただし英語には語の使い分けがある ── Congratulations は達成（合格・昇進・結婚）専用で、誕生日や新年には使えない（Happy birthday ○ / Congratulations ×）。「おめでとう」一語の感覚で Congratulations を暦の祝いに使う誤りが典型的な穴。",
+ "詫び・感謝と並ぶ第三の要素「祝意」が加わる。完全な定型であり、この要素に級の上がりは事実上ない。"),
 (632,
  '書面',
  ["I would like to express my sincere gratitude for your support.", "Please accept my apologies for the inconvenience caused.", "We would be delighted if you could join us for the reception."],
- "【フォーマル】公式なメール・書簡で、儀礼にかなったフォーマル・レジスターの礼状・詫び状・招待状を書く。",
- "社会言語的適切さ（フォーマル・レジスターの慣習体系）：gratitude / apologies の名詞化、would による遠隔化、書簡の型。",
- "日本語のビジネス文書定型（拝啓・時候の挨拶・「平素より格別のご高配を賜り…」）を直訳しようとする転移。英語のフォーマルは冒頭の儀式的定型ではなく、感謝・詫びの名詞化（express my gratitude / accept my apologies）と法助動詞の遠隔化（would / could）で作る。丁寧さの生成原理そのものが違うため、対応表ではなく原理の学習が要る。",
- "A2からB2への跳躍は行為の深化ではなく、レジスターの制度化。口頭系列に存在しないこの一段が、この行為の唯一の「上級」である。"),
+ "公式なメール・書簡で、場にふさわしいスタイルと書簡の慣習に従って、礼状・詫び状・招待状を書く。",
+ "",
+ "日本語のビジネス文書定型（拝啓・時候の挨拶・「平素より格別のご高配を賜り…」）を直訳しようとする癖。英語のフォーマルは冒頭の儀式的定型ではなく、感謝・詫びの名詞化（express my gratitude / accept my apologies）と would / could による婉曲で作る。丁寧さの作り方そのものが違うため、対応表ではなく作り方を学ぶことが要る。",
+ "A2からB2へ一気に上がるのは、行為の深化ではなく、公式の場のスタイルと慣習が求められるようになるため。口頭の梯子にはないこの一段が、この行為の唯一の「上級」である。"),
 ]
 
 DISCUSSION = [
@@ -80,6 +80,17 @@ ORIGINAL_LIMITS = {
     "632": ["using appropriate registers and conventions"],
 }
 
+# 行ごとの質の軸（判断(dl)）── No.（文字列）→ 13軸（data/howwell_axes_182to13.json の「軸」）の名の列。
+# 順は効きの順で、先頭がその段の主役。howwell は畳んだので、軸の名はここだけが持つ。
+QUALITY_AXES = {
+    "446": ["社会言語的適切さ"],
+    "441": ["社会言語的適切さ"],
+    "685": ["社会言語的適切さ", "言語運用の全般的範囲"],
+    "644": ["言語運用の全般的範囲", "社会言語的適切さ"],
+    "646": ["語彙の使いこなし", "社会言語的適切さ"],
+    "632": ["社会言語的適切さ", "正書法"],
+}
+
 
 def build(root="."):
     desc = json.load(open(os.path.join(root, "data/descriptors_en_1224.json"), encoding="utf-8"))
@@ -91,7 +102,7 @@ def build(root="."):
                      "jp": tr[str(no)], "exponents": ex, "scene": scene,
                      "howwell": hw, "l1": l1, "delta": delta})
     return {'感謝・詫び・祝意': {"title": TITLE, "scope": SCOPE, "type": TYPE_,
-                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "rows": rows, "discussion": DISCUSSION}}
+                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "質の軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
