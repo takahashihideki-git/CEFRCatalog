@@ -30,6 +30,7 @@ python3 tools/roadmap_measure.py --prev <前回の根拠コミット> --detail
 - 生HTMLは `action:"read"` に `path:"index.html"` を足すとスクラッチの `artifact-files/<id>/index.html` に落ちる（会話に書き写さずに済む）。ただし**それだけでは「読んだ」に数えられない**ので、`path` なしの read も一度呼ぶ
 - 進捗バーの `width`（2か所）と tick の `left` は、いま／全巻 の百分率
 - **2026-12-16 から `mcp__claude-artifacts__*` の道具で行う**（旧 `Artifact` ツールの代わり）：`read_artifact`（slug `eeeacbff-dfad-484a-9b27-24e79e2e791b`）で生HTMLと `version` を読み → `edit_version` に `base_version` とその版の `old_text`→`new_text` の差し替えを並べて渡す（全文を書き出さなくてよい。一つでも当たらなければ何も公開されない）。`favicon`・`icon`・`title` は渡さない（据え置き）。同じ slug のまま版が進む（2026-12-16 は版41）。セッションの最初の公開の前に `guide`（topic `pages`）を一度読む。ページの規則で、編集のたびに `<title>` の直後の `<meta name="claude:search">` を足すか直す（2026-12-16 に足した）
+- **`mcp__claude-artifacts__*` が無いセッションもある**（2026-12-20・Mac機＝Claude Code のこのセッションでは `ToolSearch` に出てこなかった）── そのときは上の**旧 `Artifact` ツールの手順で通る**（`action:"read"` → `<title>`〜最後の `</div>` をスクラッチへ → `url`＋`favicon` 🗺️ で publish → `action:"list"` で1本だけかを確かめる）。read の戻りは会話に生HTMLの頭だけが出て、全文は `tool-results/artifact-<id>-*.html` に落ちるので、そこから切り出す
 - タイトルは「CEFRカタログ 書物版ロードマップ」で固定
 
 ## 省く場合
