@@ -32,6 +32,8 @@ python3 tools/trace_check.py        # 層をまたぐ出自（現行仕様・執
 
 **作業訳を直すときは二重管理に注意**。作業訳は生成ソース `analysis/ja_tr1〜9.py`（`JA1〜JA9` dict）と成果物 `data/working_translations_1224.json` の両方にある。片方だけ直すと生成経路がずれる。両方を同期修正し、`ja_tr*.py` 合成 == JSON 全1,224件一致を確認してから `restore.py` を通す（この一致確認も `tools/source_sync_check.py` が行う）。同じ二重管理が篩帳簿にもある ── `analysis/verdicts.py`（`V` dict）と `data/sieve_verdicts_*.json`。
 
+**管理課題と外部化先の中身は、行為ごとの帳簿の `type` だけが持つ**（判断(do)）── `data/cross_axes.json` に同じ文言を置かない（置くと `restore.py` が落ちる）。`cross_axes.json` が持つのは梯子型の値・下位系・出自類型・判定状態・参照だけ。二次コピーだった18項目は第3周-5の帳簿確定のあと6枚でずれ、5か月見つからなかった。
+
 解像度を上げるのは中身であって器ではない。器（スキーマ）を変えるときは引き継ぎ書に判断を書き足す。
 
 **参照台帳（`data/crossrefs.json`）にエッジを足すときは散文証拠が先**。restore.pyの散文同期ゲート（判断(ai)③＝台帳⊆散文）は、片側の行散文・DISCUSSION・p2_inventoryのnoteに相手の記録がないエッジを落とす（**有向の行為間参照だけは、掃いた枚では「相手の名の引用」＝行為名・No.・柱名で見る**。掃いていない枚はリテラル「相互参照」。判断(dm)） ── エッジ追加は読み（なぜ対か）のdelta追記とセットで行う。逆方向のassert（散文⊆台帳）は意図的に無い。善意で足さないこと（正規表現寄生の脆さを持ち込む ── 散文側の網羅はgrep一掃の人間規律）。既存帳簿（mode_pairs・act_phases・cross_axes）が所有する参照種はcrossrefsに載せない（所有排他①）。

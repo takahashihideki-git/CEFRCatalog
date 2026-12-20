@@ -84,11 +84,13 @@ if __name__ == "__main__":
         "catalog_instructionresponse.json": ("指示への応答",  1, "指示応答1"),
     }
     cat_done = []
+    cat_type = {}   # 行為 → 帳簿の type（管理課題・外部化先の持ち主。cross_axes には置かない＝カタログ56）
     for fn, (act, n_rows, tag) in CATALOGS.items():
         cat_path = os.path.join("prototypes", fn)
         if not os.path.exists(cat_path):
             continue
         C = json.load(open(cat_path, encoding="utf-8"))[act]
+        cat_type[act] = C["type"]
         seen = set()
         for r in C["rows"]:
             no = str(r["no"])
@@ -126,7 +128,13 @@ if __name__ == "__main__":
     for axis in lt["運用注記"]["横断軸参照"]:
         assert axis in D["cross_axes"]["横断軸"], f"テンプレートが参照する横断軸が不在 {axis}"
     ext_acts = set(lt_p1["外部化型"]["適用行為"])
-    assert all(cx[a].get("外部化先") for a in ext_acts), "外部化型行為に外部化先の欠落"
+    # 管理課題・外部化先の中身は帳簿の type が持つ（Hideki 裁定、カタログ56）── cross_axes に同じ文言を置くと、
+    # 帳簿を直したときに追随が漏れる（第3周-5第三陣で6枚ずれ、5か月見つからなかった）。ここでは
+    # ①cross_axes に二次コピーが戻っていないこと ②帳簿の type に項目があること を見る
+    assert not [a for a, c in cx.items() if "管理課題" in c or "外部化先" in c], "cross_axes: 管理課題・外部化先は帳簿の type が持つ（二次コピーを置かない）"
+    assert all("外部化" in cat_type.get(a, "") for a in ext_acts), f"外部化型の帳簿の type に外部化の記述がない {[a for a in ext_acts if '外部化' not in cat_type.get(a, '')]}"
+    mgmt_acts = set(lt_p1["管理梯子型"]["適用行為"])
+    assert all("管理課題" in cat_type.get(a, "") for a in mgmt_acts), f"管理梯子型の帳簿の type に管理課題の記述がない {[a for a in mgmt_acts if '管理課題' not in cat_type.get(a, '')]}"
     assert set(D["cross_axes"]["横断軸"]["書面フォーマル一段"]["再現"].keys()) == {"632", "633", "628"}, "書面フォーマル一段の再現記録の不一致"
     # 第2柱インベントリ（判断(ah)、CEFRカタログ12）── 132件の完全分割（範型115＋留置17）を正とする
     P2INV = json.load(open(os.path.join("data", "p2_inventory_132to7.json"), encoding="utf-8"))
