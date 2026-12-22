@@ -477,12 +477,19 @@
     ],
     "交代": "主役は段ごとに入れ替わる（行の主役は宣言が持つ＝判断(dl)(dn)）。答えるだけの段（597）は叙述の正確さ、言いたいことを分からせる段（595）は流暢さ、自分から話題を持ち出す段（592）と面接を行う側に回る段（594）は発言権、促されずに広げる段（589）は話題の展開（二番目に発言権）、準備した質問から離れる段（588）は流暢さ。",
     "note": "帳簿の読み（主導権の移行）に当たる軸は発言権。流暢さは質の尺度と原文の言い方が重なる ── A2+ の No.1330 make themselves understood は 595 と同じ言い方で、588 は原文が fluent を名指し。"
+   },
+   "取引（購入・注文）": {
+    "主軸": [
+     "言語運用の全般的範囲",
+     "叙述の正確さ"
+    ],
+    "交代": "主役は級で入れ替わる（行の主役は宣言が持つ＝判断(dl)(dn)）。Pre-A1〜A2+ の、決まった言い方で用を足す行は言語運用の全般的範囲（549・543・542・540・537・703）。B1 から上の、詳細を確かめ、説明し、条件を交渉する行は叙述の正確さ（700・695。A2 の 545 も、問題の性質を示す段で叙述の正確さ）。同じ A2 でも、539 は語彙の範囲（旅行・交通・道順・切符と場面が広い）、705 は正書法（住所や個人情報を書き入れる）。C1 の 691 は柔軟さ（原文が言葉を柔軟に調整すると書く）。",
+    "note": "言語運用の全般的範囲の根拠は質の尺度 General linguistic range ── A2 の No.1146（brief, everyday expressions in order to satisfy simple needs of a concrete type）と No.1148（predictable survival situations）、A2+ の No.1145（a repertoire of basic language … everyday situations with predictable content）。叙述の正確さは B1 の No.1318・1319、B1+ の No.1317（explain the main points in an idea or problem with reasonable precision）。539 は語彙の範囲の A2+ の No.1164（routine everyday transactions）、705 は正書法の A1 の No.1221（spell their address … and other personal details）、691 は原文が adjusting language flexibly。"
    }
   },
   "未宣言": [
    "伝言の授受",
    "提案・誘い・計画の相談",
-   "取引（購入・注文）",
    "聴衆として聞く（第3柱：Understanding as a member of a live audience）",
    "知るために読む（第3柱：Reading for information and argument）",
    "告知と指示を聞く（第3柱：Understanding announcements and instructions）",
