@@ -485,11 +485,17 @@
     ],
     "交代": "主役は級で入れ替わる（行の主役は宣言が持つ＝判断(dl)(dn)）。Pre-A1〜A2+ の、決まった言い方で用を足す行は言語運用の全般的範囲（549・543・542・540・537・703）。B1 から上の、詳細を確かめ、説明し、条件を交渉する行は叙述の正確さ（700・695。A2 の 545 も、問題の性質を示す段で叙述の正確さ）。同じ A2 でも、539 は語彙の範囲（旅行・交通・道順・切符と場面が広い）、705 は正書法（住所や個人情報を書き入れる）。C1 の 691 は柔軟さ（原文が言葉を柔軟に調整すると書く）。",
     "note": "言語運用の全般的範囲の根拠は質の尺度 General linguistic range ── A2 の No.1146（brief, everyday expressions in order to satisfy simple needs of a concrete type）と No.1148（predictable survival situations）、A2+ の No.1145（a repertoire of basic language … everyday situations with predictable content）。叙述の正確さは B1 の No.1318・1319、B1+ の No.1317（explain the main points in an idea or problem with reasonable precision）。539 は語彙の範囲の A2+ の No.1164（routine everyday transactions）、705 は正書法の A1 の No.1221（spell their address … and other personal details）、691 は原文が adjusting language flexibly。"
+   },
+   "提案・誘い・計画の相談": {
+    "主軸": [
+     "社会言語的適切さ"
+    ],
+    "交代": "主役は級で入れ替わる（行の主役は宣言が持つ＝判断(dl)(dn)）。A2・A2+ の、誘い、約束し、提案し、応じる4行（478・645・474・475）は社会言語的適切さ。同じ A2 でも、話しかけ方の条件が付く 477 は言語運用の全般的範囲。B1+ から上では、選択肢を比べる 467 は叙述の正確さ、提案を正当化する 697 は話題の展開。ほかの人を促して進行を助ける 508 は社会言語的適切さ（促し方が詰問に響かないこと）。",
+    "note": "社会言語的適切さの根拠は質の尺度 Sociolinguistic appropriateness ── A2 の No.1246（make and respond to invitations, suggestions, apologies, etc.）が、645 の招待と 475 の提案のやりとりをほぼ同じ言い方で言う。A2+ は No.1243（perform and respond to basic language functions）、B2 は No.1239（express themselves appropriately in situations）。467 は叙述の正確さの B1+ の No.1317、697 は話題の展開の B2 の No.1284（develop a clear argument, expanding and supporting their points of view）。508 がすることは話し合いの進行を助けることで、13軸にはそれを測る尺度がない ── 原典では、方略の Co-operating の B2 の No.727（help the discussion along … inviting others in）と、仲介の Facilitating collaborative interaction with peers の尺度が言う。行の宣言は、促し方の適切さだけを受けている。"
    }
   },
   "未宣言": [
    "伝言の授受",
-   "提案・誘い・計画の相談",
    "聴衆として聞く（第3柱：Understanding as a member of a live audience）",
    "知るために読む（第3柱：Reading for information and argument）",
    "告知と指示を聞く（第3柱：Understanding announcements and instructions）",
