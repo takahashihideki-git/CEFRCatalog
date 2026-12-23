@@ -492,10 +492,16 @@
     ],
     "交代": "主役は級で入れ替わる（行の主役は宣言が持つ＝判断(dl)(dn)）。A2・A2+ の、誘い、約束し、提案し、応じる4行（478・645・474・475）は社会言語的適切さ。同じ A2 でも、話しかけ方の条件が付く 477 は言語運用の全般的範囲。B1+ から上では、選択肢を比べる 467 は叙述の正確さ、提案を正当化する 697 は話題の展開。ほかの人を促して進行を助ける 508 は社会言語的適切さ（促し方が詰問に響かないこと）。",
     "note": "社会言語的適切さの根拠は質の尺度 Sociolinguistic appropriateness ── A2 の No.1246（make and respond to invitations, suggestions, apologies, etc.）が、645 の招待と 475 の提案のやりとりをほぼ同じ言い方で言う。A2+ は No.1243（perform and respond to basic language functions）、B2 は No.1239（express themselves appropriately in situations）。467 は叙述の正確さの B1+ の No.1317、697 は話題の展開の B2 の No.1284（develop a clear argument, expanding and supporting their points of view）。508 がすることは話し合いの進行を助けることで、13軸にはそれを測る尺度がない ── 原典では、方略の Co-operating の B2 の No.727（help the discussion along … inviting others in）と、仲介の Facilitating collaborative interaction with peers の尺度が言う。行の宣言は、促し方の適切さだけを受けている。"
+   },
+   "伝言の授受": {
+    "主軸": [
+     "叙述の正確さ"
+    ],
+    "交代": "7行のうち6行で、主役は叙述の正確さ（662・612・657・654・655・653。行の主役は宣言が持つ＝判断(dl)(dn)）。聞いた語を書き取ることが中心になる A2+ の 658 だけが正書法。",
+    "note": "叙述の正確さの根拠は質の尺度 Propositional precision ── 同じ級の段が、伝言を取り次ぐことをほぼそのまま言う。B2 の No.1315（pass on detailed information reliably）が 653、B1 の No.1318（convey simple, straightforward information of immediate relevance, getting across the point they feel is most important）が 657、B1+ の No.1317（explain the main points in an idea or problem with reasonable precision）が 655。A1 の 662 は No.1321、A2 の 612 は No.1320。654 は、但し書きがなくなり場面が個人・職業・学術に広がる段で、質を言う語を持たない ── 受けた内容を正しく書き取ることを主役とし、場面の広がりを語彙の範囲（B1 の No.1162。この尺度に B1+ の段はない）で受けた。658 の正書法は A2 の No.1219（write with reasonable phonetic accuracy … short words that are in their oral vocabulary）。13軸が受けているのは、受けた中身を正しく伝え、書き残す面だけである。聞き取って受ける面と、聞き返して確かめる面は13軸の外にあり（原文の但し書きは三つともこちらの面を言う）、取り次ぐこと自体は、原典では仲介の「特定の情報を伝える」の尺度が言う。"
    }
   },
   "未宣言": [
-   "伝言の授受",
    "聴衆として聞く（第3柱：Understanding as a member of a live audience）",
    "知るために読む（第3柱：Reading for information and argument）",
    "告知と指示を聞く（第3柱：Understanding announcements and instructions）",
