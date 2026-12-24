@@ -237,8 +237,8 @@
     "exponents": [
      "Story: [pictures: a boy and a dog in a park] Tom and his dog go to the park every morning. ／ [picture] The dog runs. Tom runs too. ／ [picture] They sit under a big tree. Tom eats an apple. The dog sleeps. ／ [picture] Then they go home. The dog is happy.\nYou: （トムと犬の朝の散歩の話を、絵と短い文で最初から最後まで読み、「うちの犬と同じだ」と笑う。）"
     ],
-    "scene": "簡単な語で描かれた、日常の活動についての短い絵入りの物語。一ページに絵が一枚と文が二つか三つ。朝の散歩、買い物、学校の一日。",
-    "howwell": "全体 ── 短い物語に書かれたことの全部。絵が場面を与え、語は簡単なので、文を一つずつ読んで、誰が何をして、どう終わったかが一つの話として残ればよい。",
+    "出会うもの": "簡単な語で描かれた、日常の活動についての短い絵入りの物語。一ページに絵が一枚と文が二つか三つ。朝の散歩、買い物、学校の一日。",
+    "分かること": "全体 ── 短い物語に書かれたことの全部。絵が場面を与え、語は簡単なので、文を一つずつ読んで、誰が何をして、どう終わったかが一つの話として残ればよい。",
     "l1": "",
     "delta": "この章の梯子の起点の一つ。読む側のほかの起点（「探して読む」の章のNo.145の一語の標識、「知るために読む」の章のNo.172の写真つきのメニュー、「手紙を読む」の章のNo.123の招待、「指示を読む」の章のNo.187の短い掲示の指示）はPre-A1にあるが、この章はA1から始まる ── 楽しみに読む文章は、絵本であっても語で描かれた物語で、文字を読むことがはじめから前提にある。同級の絵物語（No.205）が絵から見当をつける段であるのに対して、こちらは絵の支えのもとで文を全部読む。"
    },
@@ -251,8 +251,8 @@
     "exponents": [
      "Picture book: [picture: a girl at a window, rain outside] It is raining. Mia cannot go out. ／ [picture: the girl with paper and pens] She makes a boat. ／ [picture: a paper boat on a river of rain water] The boat goes down the street! ／ [picture: a cat looking at the boat] Where does it go?\nYou: （雨で外に出られない子が紙の船を作り、船が雨水の流れで通りを下っていく、と絵で大筋をつかみ、文字で確かめる。）"
     ],
-    "scene": "絵物語の短いテキスト。絵が場面を次々と見せ、内容の多くは絵から推測できる。文は絵に添えられていて、知らない語があってもよい。",
-    "howwell": "筋 ── 何が起きて、どう進んでいくかの大筋。文の全部が分かる必要はなく、絵から見当をつけ、分かる語でそれを確かめて、話の流れが追えればよい。",
+    "出会うもの": "絵物語の短いテキスト。絵が場面を次々と見せ、内容の多くは絵から推測できる。文は絵に添えられていて、知らない語があってもよい。",
+    "分かること": "筋 ── 何が起きて、どう進んでいくかの大筋。文の全部が分かる必要はなく、絵から見当をつけ、分かる語でそれを確かめて、話の流れが追えればよい。",
     "l1": "",
     "delta": "起点のもう一つ。絵入りの物語（No.204）が簡単な語の文を全部読む段であるのに対して、こちらは絵に内容の推測を任せ、文は確かめに使う。分かる深さが筋であるのはそのためで、この章の物語の線は、ここからB1の小説と漫画（No.197）まで、筋を追う段で上がっていく。「知るために読む」の章の同じA1（No.170）が案内のちらしから見当をつける段で、絵と分かる語から見当をつける読み方は、向こうでは用件のために、こちらでは話のために使う。"
    },
@@ -265,8 +265,8 @@
     "exponents": [
      "Story: Her name was Anna Lee. She was born in a small town in 1950. Her father was a doctor and her mother was a teacher. She loved music. When she was ten, she got a guitar. She played every day. At twenty, she went to London and sang in small clubs. Her first record came out in 1975. Today she lives by the sea and still plays every morning.\nYou: （田舎町に生まれ、十歳でギターを手にし、ロンドンで歌い、七十五年に最初のレコード、今は海辺で暮らす、と一人の生涯を順に読む。）"
     ],
-    "scene": "簡単な言葉で書かれた、短い物語や、ある人の生涯の記述。生まれ、育ち、何をして、今どうしているかが、短い文で順に並ぶ。",
-    "howwell": "全体 ── 書かれたことの全部。絵の支えはないが言葉は簡単なので、文を全部読んで、一人の人の生涯や一つの話が、始めから終わりまで一つにまとまればよい。",
+    "出会うもの": "簡単な言葉で書かれた、短い物語や、ある人の生涯の記述。生まれ、育ち、何をして、今どうしているかが、短い文で順に並ぶ。",
+    "分かること": "全体 ── 書かれたことの全部。絵の支えはないが言葉は簡単なので、文を全部読んで、一人の人の生涯や一つの話が、始めから終わりまで一つにまとまればよい。",
     "l1": "",
     "delta": "A2の起点の一つで、記事と記述の線の最初の段。A1（No.204・205）が絵の支えのもとで読む段であったのに対して、ここで絵が外れ、代わりに簡単な言葉と短さが支えになる。語る・書き上げる言葉の側には、同じA2で、架空の人物の短い伝記を書く段（「創作の文章」の章のNo.343）があり、同じ生涯の記述を、向こうは書き、こちらは読む。"
    },
@@ -279,8 +279,8 @@
     "exponents": [
      "Photo story: [photo: a young man with a bicycle in front of an old house] Ben, 24, lives with his grandmother. ／ [photo: the two in a small kitchen, laughing] Every Sunday they cook together. “She is the best cook in town,” he says. ／ [photo: the grandmother with a big cake] “And he eats everything!” she says.\nYou: （祖母と暮らす青年の日曜の様子が写真で分かり、仲がよくて食いしん坊な人だ、という印象を持つ。）"
     ],
-    "scene": "ライフスタイル誌などのフォトストーリー。写真が並び、一枚ごとに一つ二つの文と、登場人物の短い言葉が添えられている。",
-    "howwell": "筋 ── 写真の中で何が起きているか、そして登場人物がどんな人かの印象。文を細かく読まなくても、写真の並びから話の流れをつかみ、言葉から人物の印象が持てればよい。",
+    "出会うもの": "ライフスタイル誌などのフォトストーリー。写真が並び、一枚ごとに一つ二つの文と、登場人物の短い言葉が添えられている。",
+    "分かること": "筋 ── 写真の中で何が起きているか、そして登場人物がどんな人かの印象。文を細かく読まなくても、写真の並びから話の流れをつかみ、言葉から人物の印象が持てればよい。",
     "l1": "",
     "delta": "同じA2の人の生涯の記述（No.200）が文だけで読む段であるのに対して、こちらは写真が話の流れを与え、文は添え物になる。絵と写真の支えが残る最後の段で、この章で人物の印象まで読むのはこの段だけである。見る側には、同じA2で、ニュースの話題の移りを追って内容の見当をつける段（「テレビ・映画・動画を見る」の章のNo.94）があり、画面と写真が、向こうでは動き、こちらでは止まっている。"
    },
@@ -293,8 +293,8 @@
     "exponents": [
      "Profile: The singer Lucy Park is from Seoul. She is 25. She started singing at six and was on TV at twelve. Her new album came out in March, and she is on tour in Europe this summer. She loves cats and has three of them. “I write my songs at night, with my cats,” she says.\nYou: （ソウル出身の二十五歳、六歳で歌い始めて十二歳でテレビに出て、新しいアルバムが三月に出て、夏は欧州ツアー、猫が三匹、と紹介の中身の大半が分かり、ツアーの日程を調べる。）"
     ],
-    "scene": "有名人などの人物の短い紹介。雑誌やウェブの一欄で、出身、年齢、経歴、近況、好きなものが短い文で並ぶ。",
-    "howwell": "全体 ── 紹介に書かれた情報の多く。全部でなくてよいが、どこの誰で、何をしてきて、今何をしているかが、読み終えたときに一つにまとまればよい。",
+    "出会うもの": "有名人などの人物の短い紹介。雑誌やウェブの一欄で、出身、年齢、経歴、近況、好きなものが短い文で並ぶ。",
+    "分かること": "全体 ── 紹介に書かれた情報の多く。全部でなくてよいが、どこの誰で、何をしてきて、今何をしているかが、読み終えたときに一つにまとまればよい。",
     "l1": "",
     "delta": "同じA2で、人の生涯の記述（No.200）が物語として一人の人生を順に読む段であるのに対して、こちらは紹介の欄に並ぶ情報の大半を読む。「知るために読む」の章の同じA2に、投稿の自己紹介を読む段（No.169）と、人や土地の描写を読む段（No.165）があり、人物の紹介を、向こうは知るために、こちらは楽しみに読む。"
    },
@@ -307,8 +307,8 @@
     "exponents": [
      "Article: Big night for ‘The Long Road’ ／ ‘The Long Road’ was the big winner at last night’s film awards. It won Best Film and three other awards. The director, Sam Rivera, thanked his family and his team. The star of the film, Lina Cole, also won. More than 3,000 people came to the big hall in the city centre. The night ended with music and dancing.\nYou: （『ロング・ロード』が授賞式で一番多く受賞した、という記事だと第一文で要点をつかみ、ほかに誰が受賞したかを読む。）"
     ],
-    "scene": "授賞式、試合、祭り、選挙の結果のような、決まった流れで進む出来事を報じる短い記事。簡単な言葉で明確に書かれ、何が起きたかが第一文にある。",
-    "howwell": "要点 ── 記事が伝えたい一番大きなこと。誰が、何を取ったか、どちらが勝ったか。細部を全部追わなくても、記事の主な点がつかめればよい。",
+    "出会うもの": "授賞式、試合、祭り、選挙の結果のような、決まった流れで進む出来事を報じる短い記事。簡単な言葉で明確に書かれ、何が起きたかが第一文にある。",
+    "分かること": "要点 ── 記事が伝えたい一番大きなこと。誰が、何を取ったか、どちらが勝ったか。細部を全部追わなくても、記事の主な点がつかめればよい。",
     "l1": "記事は前置きのあとに結果が来る、と待って読むため、結果を第一文で言い切る記事の冒頭を前置きとして読み流し、要点を本文に並ぶ出来事から組み立て直してしまう。",
     "delta": "A2の四段のうち、分かる深さが要点になる唯一の段。決まった流れの出来事であることが支えになる ── 授賞式なら誰が何を取ったか、試合なら勝ち負けと、何が書かれるかは読む前から分かっている。「知るために読む」の章の同じA2（No.167）が関心のある主題の短いニュースの要点を読む段で、向こうは関心が、こちらは出来事の型が、要点を支える。聞く側では「録音と放送を聞く」の章の同じA2（No.77）が、決まった流れの出来事を扱う短い録音から必要となる情報を取り出す段で、同じ出来事の型を、向こうは音で、こちらは紙面で受け取る。"
    },
@@ -322,8 +322,8 @@
      "Comic: [four pictures, left to right] ① Dad, at the door: Where are my keys? ／ ② Mum, reading: On the table. ／ ③ Dad, looking at the table: No! ／ ④ The cat, sitting on the keys: …\nYou: （鍵を探す父、テーブルの上と答える母、ない、と言う父、そして鍵の上に座る猫、とコマを左から右へ追って笑う。）",
      "Story: Ken was late again. He ran to the station, but the train was leaving. “Not again!” he said. Then he saw his friend Jun on the platform. “The next one is in five minutes,” said Jun. “Let’s get a coffee.” Ken smiled. Being late was not so bad.\nYou: （電車に乗り遅れた男の短い話の流れを、日常語だけで最初から最後まで追う。）"
     ],
-    "scene": "日常語で書かれた、短く簡単な物語や漫画。家、駅、学校、職場のような身近で具体的な状況で、何が起きるかが数コマ、数段落で進む。",
-    "howwell": "筋 ── 話がどう進み、どう落ちるか。短く簡単な物語や漫画を読み通せる程度に分かればよく、一語ずつの意味より、場面から場面への流れが追えればよい。",
+    "出会うもの": "日常語で書かれた、短く簡単な物語や漫画。家、駅、学校、職場のような身近で具体的な状況で、何が起きるかが数コマ、数段落で進む。",
+    "分かること": "筋 ── 話がどう進み、どう落ちるか。短く簡単な物語や漫画を読み通せる程度に分かればよく、一語ずつの意味より、場面から場面への流れが追えればよい。",
     "l1": "漫画のコマと吹き出しを右から左へ読む習慣で待つため、左から右へ進む漫画のコマと吹き出しを逆の順に読み、やりとりの前後と話の落ちを取り違える。",
     "delta": "物語の線のA2+。絵物語（No.205）が絵から見当をつけ、フォトストーリー（No.201）が写真に流れを任せた段であったのに対して、ここでは絵の支えが外れて、日常語で書かれた身近で具体的な状況が支えになる。分かる程度を「読める程度に」と、読んだあとにできることで区切る但し書きは、聞く・読む言葉の章に並ぶ段では「告知と指示を聞く」の章のNo.55、「相手の話を聞く」の章のNo.417、「手紙を読む」の章のNo.113・114とこの段の五つにある（肖像「聞く人・読む人」が素材にする総括の段にも二つある）。見る側では「テレビ・映画・動画を見る」の章の同じA2+（No.93）が、コマーシャルや予告編の話題を追う段で、絵と動きが、向こうでは画面で、こちらではコマで、話の流れを担う。"
    },
@@ -336,8 +336,8 @@
     "exponents": [
      "Guide: Walking in the Lake Hills ／ The Lake Hills are a great place for a day’s walk. The best time is May, when the hills are green and the weather is not too hot. The path starts at the village of Oakford and goes up to the lake in about two hours. Take water and good shoes. There is a small coffee shop by the lake, open from April to October.\nYou: （五月がいい、村から湖まで二時間、水と靴、湖にカフェ、とガイドの要点をつかみ、五月の週末を空ける。）"
     ],
-    "scene": "趣味、スポーツ、余暇、動物のような、具体的な日常の話題を扱う、短い雑誌記事やガイドの項目。小見出しや項目で切られ、何を知らせたいかがはっきりしている。",
-    "howwell": "要点 ── 記事やガイドの項目が言おうとしている主な点。どこへ、いつ、どうやって、何を持って。全部を細かく読まなくても、その項目の主な点が残ればよい。",
+    "出会うもの": "趣味、スポーツ、余暇、動物のような、具体的な日常の話題を扱う、短い雑誌記事やガイドの項目。小見出しや項目で切られ、何を知らせたいかがはっきりしている。",
+    "分かること": "要点 ── 記事やガイドの項目が言おうとしている主な点。どこへ、いつ、どうやって、何を持って。全部を細かく読まなくても、その項目の主な点が残ればよい。",
     "l1": "",
     "delta": "記事と記述の線のA2+で、要点を読む二つめの段。出来事を報じる記事（No.203）が決まった流れを支えにしたのに対して、ここでは具体的な日常の話題であることと、記事やガイドの項目の作り（小見出し・項目）が要点を支える。「知るために読む」の章の同じA2+（No.164）が日常の話題の短文の要点を読む段で、同じ趣味やスポーツの話題を、向こうは知るために、こちらは楽しみのために読む ── 二つの章の境目は読む目的にあって、読むものの作りにはない。「探して読む」の章の同じA2+（No.137）がパンフレットやウェブの商品の短い説明から主な情報を拾う段で、向こうは買うために必要となる点を探す。"
    },
@@ -350,8 +350,8 @@
     "exponents": [
      "Article: A Day in the Old Town ／ The old town is small, but it has everything: narrow streets, a river, and a market on Saturdays. I went there in June. The market was busy and noisy, and I loved it. Everybody was friendly, and an old man gave me a free apple. In the evening I sat by the river. I felt very happy. If you go, go on a Saturday ── the market is the best part.\nYou: （旧市街の様子、六月の市場、親切な老人、夕方の川辺、書き手の幸せな気持ち、土曜に行けという勧め、と記事の全部を読み、土曜に行く。）"
     ],
-    "scene": "日常語で書かれた、物語、ガイド、雑誌記事。場所と出来事が描かれ、書き手の感情と見方は、楽しかった、驚いた、と文の形ではっきり書かれている。",
-    "howwell": "全体 ── 書かれた場所と出来事の全部と、書き手がそれをどう感じ、どう見ているか。気持ちと見方は本文に書かれているので、書かれたとおりに読めればよく、行間を読む段ではない。",
+    "出会うもの": "日常語で書かれた、物語、ガイド、雑誌記事。場所と出来事が描かれ、書き手の感情と見方は、楽しかった、驚いた、と文の形ではっきり書かれている。",
+    "分かること": "全体 ── 書かれた場所と出来事の全部と、書き手がそれをどう感じ、どう見ているか。気持ちと見方は本文に書かれているので、書かれたとおりに読めればよく、行間を読む段ではない。",
     "l1": "",
     "delta": "記事と記述の線のB1で、分かる深さが要点（No.199）から全体へ戻る。支えは日常語のままで、新しく入るのは書き手の気持ちと見方 ── ただし明示されている、という但し書きつきで。書き手の立場を読む段はこの章にはなく、この段の気持ちと見方は書かれた事柄として全体に入る。「手紙を読む」の章の同じB1（No.114）が文通相手の気持ちと願いを読む段で、向こうは知っている書き手の立場として、こちらは知らない書き手の明示された記述として読む。"
    },
@@ -364,8 +364,8 @@
     "exponents": [
      "Diary: Day 3 ── Kyoto ／ We got up early and took the first bus to the temple on the hill. The city was still quiet. At the top we met a woman who has lived there for sixty years; she showed us a small garden that is not in any guidebook. In the afternoon it rained, so we spent two hours in a tea shop. I learned that the green tea I drink at home is not real green tea! Tomorrow: the fish market, if we can get up at five.\nYou: （三日目の京都、朝一番のバス、六十年住む女性と案内のない庭、雨の午後の茶店、本物の緑茶の発見、明日は魚市場、と旅の経緯と発見を順に読む。）"
     ],
-    "scene": "旅行記。旅の出来事と、書き手が見たこと、会った人、驚いたこと、知ったことが、日ごと、場所ごとに書かれている。",
-    "howwell": "全体 ── 旅がどう進み、書き手が何を経験し、何を発見したかの全部。日付と場所の順に書かれているので、順に読んで、旅の全体が一つの経路として残ればよい。",
+    "出会うもの": "旅行記。旅の出来事と、書き手が見たこと、会った人、驚いたこと、知ったことが、日ごと、場所ごとに書かれている。",
+    "分かること": "全体 ── 旅がどう進み、書き手が何を経験し、何を発見したかの全部。日付と場所の順に書かれているので、順に読んで、旅の全体が一つの経路として残ればよい。",
     "l1": "",
     "delta": "No.195と同級で、同じ記事と記述の線。場所・出来事・気持ちの記述（No.195）が物語とガイドと雑誌記事にまたがるのに対して、こちらは旅行記という一つの種類で、旅の出来事と書き手の経験と発見が主に書かれる、という但し書きを持つ。語る・書き上げる言葉の側には、同じB1で、最近の旅を描く段（「創作の文章」の章のNo.337）と、経験を気持ちや反応とともに書く段（No.336）があり、同じ旅の記録を、向こうは書き、こちらは読む。「知るために読む」の章の同じB1（No.159）が身近な主題の事実情報を読み返して読む段で、向こうは事実のために、こちらは旅についていくために読む。"
    },
@@ -379,8 +379,8 @@
      "Novel: [a simple novel, chapter 1] Tom Hill arrived in the village on a cold morning in March. He had one bag and no plan. The house he had bought stood at the end of the road, and the roof had a hole in it. “Well,” he said to the empty rooms, “at least it’s mine.” That evening, a woman knocked at the door. She was holding a cake and a letter. The letter was from his brother.\nYou: （三月の朝に村へ来た男、穴の開いた屋根、夕方に来た女性、兄からの手紙、と筋を追い、二語を辞書で確かめて次の章へ進む。）",
      "Comic: [a story in pictures, page 12] ① The old captain looks at the map. “The island is here.” ／ ② The young sailor: “But there is nothing there!” ／ ③ The captain smiles. “That’s what they want you to think.” ／ ④ [the ship turns towards the empty sea]\nYou: （船長と若い船乗りの会話から、地図に何もない場所へ船が向かう、という話の流れを追う。）"
     ],
-    "scene": "明確で直線的な筋と日常語をもつ物語、簡単な小説、漫画。出来事が起きた順に進み、辞書を定期的に使える。",
-    "howwell": "筋 ── 話がどう始まり、誰が現れ、何が起きて、どこへ向かうか。細部を全部読む必要はなく、辞書で必要となるところを確かめながら、筋についていければよい。",
+    "出会うもの": "明確で直線的な筋と日常語をもつ物語、簡単な小説、漫画。出来事が起きた順に進み、辞書を定期的に使える。",
+    "分かること": "筋 ── 話がどう始まり、誰が現れ、何が起きて、どこへ向かうか。細部を全部読む必要はなく、辞書で必要となるところを確かめながら、筋についていければよい。",
     "l1": "分からない語を一つずつ辞書で確かめないと先へ進めない読み方しかしてきていないため、辞書を引くことが読むことに取って代わり、一文ごとに読みが止まって、前の場面で何が起きていたかが読んでいるうちに消え、筋についていけなくなる。",
     "delta": "物語の線のB1。短く簡単な物語と漫画（No.198）が読み通せる程度に分かる段であったのに対して、ここでは簡単な小説まで入り、筋が明確で直線的であることと、辞書を定期的に使えることが支えになる。この章の辞書と参考資料の線はここから始まり、時間をかけて辞書を使う段（No.192、B2）、参考資料を選んで使う段（No.191、B2）、望めば参考資料を使う段（No.189、C1）と、支えを薄くしながら上まで通る。見る側では「テレビ・映画・動画を見る」の章の同じB1（No.90）が、映像と動きが筋の多くを担う映画を追う段で、向こうは画面が、こちらは辞書が、筋を追う支えになる。"
    },
@@ -393,8 +393,8 @@
     "exponents": [
      "Review: ‘The Long Road’ ── a film worth your evening ／ ‘The Long Road’ is a long film ── nearly three hours ── but it never feels slow. The story follows two brothers who drive across the country to find their father. The two actors are excellent, and the music is beautiful. Some scenes are too long, and the ending is not a surprise. But the film has real heart, and the last twenty minutes are the best thing I have seen this year.\nYou: （長いが退屈しない、兄弟が父を探す話、役者と音楽がいい、終盤が今年一番、と記事の要点をつかみ、見に行くことにする。）"
     ],
-    "scene": "広い読者向けに書かれた、映画、本、コンサートなどの新聞や雑誌の記事。専門の批評ではなく、一般の読者に向けて、何の話で、どこがよく、どこが弱いかを伝える。",
-    "howwell": "要点 ── その映画や本や公演について記事が言っている主な点。何の話か、よいか、どこがよいか。細部の評価まで追わなくても、記事の主な点が残ればよい。",
+    "出会うもの": "広い読者向けに書かれた、映画、本、コンサートなどの新聞や雑誌の記事。専門の批評ではなく、一般の読者に向けて、何の話で、どこがよく、どこが弱いかを伝える。",
+    "分かること": "要点 ── その映画や本や公演について記事が言っている主な点。何の話か、よいか、どこがよいか。細部の評価まで追わなくても、記事の主な点が残ればよい。",
     "l1": "",
     "delta": "記事と記述の線のB1+で、分かる深さが全体（No.195・196）からもう一度要点へ下がる。読むものが映画や本についての記事になり、広い読者向けに書かれていることが支えになる ── 専門の批評ではなく、一般の読者が読める書き方である。語る・書き上げる言葉の側には、同じB1+で、映画や本やテレビ番組の簡単な評を書く段（「創作の文章」の章のNo.334）があり、同じ評を、向こうは限られた言葉で書き、こちらは広い読者の一人として読む。「知るために読む」の章の同じB1+（No.156）が標識のある論説文の結論を読む段で、向こうは論の結論を、こちらは記事の評価を要点として読む。"
    },
@@ -408,8 +408,8 @@
      "Lyrics: [a song] I walk this street every night ／ Under the same old light ／ Nobody knows my name ／ And every night is the same ／ But tonight I saw your face ／ And the street was a different place\nYou: （毎晩同じ通りを歩く孤独な人が、今夜誰かの顔を見て通りが違って見えた、と歌詞の全部を受け取り、口ずさむ。）",
      "Poem: Morning ／ The kettle sings. ／ The cat comes in ／ with wet feet ／ and sits on the news. ／ Outside, the world is loud. ／ In here, there is tea.\nYou: （やかん、濡れた足の猫、新聞の上、外の騒がしさと中のお茶、と平明な言葉の短い詩を一読で受け取る。）"
     ],
-    "scene": "簡単な詩と歌詞。平明な言葉と文体で書かれ、語順も比喩も難しくない。",
-    "howwell": "全体 ── 詩や歌詞に書かれたことの全部。短いので、全部を読んで、何が描かれ、どんな気持ちが歌われているかが一つの像として残ればよい。",
+    "出会うもの": "簡単な詩と歌詞。平明な言葉と文体で書かれ、語順も比喩も難しくない。",
+    "分かること": "全体 ── 詩や歌詞に書かれたことの全部。短いので、全部を読んで、何が描かれ、どんな気持ちが歌われているかが一つの像として残ればよい。",
     "l1": "",
     "delta": "No.193と同級で、読むものが詩と歌詞になる。この章で物語の線にも記事と記述の線にも属さない唯一の段で、平明な言葉と文体であることが但し書きになる ── 詩の言葉が平明でなくなるのは、B2の自立して読む段（No.191）で詩と歌詞が読むものの一つとして挙げられ、C1で文学を味わう段（No.189）に入ってからである。語る・書き上げる言葉の側には、簡単な詩を書く段（「創作の文章」の章のNo.343、A2）があり、向こうが書く側で三つ下の級にある。"
    },
@@ -424,8 +424,8 @@
      "History book: [chapter 3, with a map at the back of the book] In the spring of 1755 the city was the richest port in Europe. Ships from Brazil brought gold and sugar up the river, and the king’s palace stood on the great square by the water. Nobody expected what came in November.\nYou: （巻末の地図で川と港と広場の位置を確かめながら、一文ずつゆっくり読む。）",
      "Poem: [four lines] The city fell in a single hour, ／ the river rose and took the square; ／ the king went up the hill to sleep in a tent, ／ and the king, they say, is sleeping there still.\nYou: （一度読んで、二度目は「still」が何を言っているかを考えながら読み返す。雑誌は速く、歴史書はゆっくり、詩は二度 ── 文章ごとに読み方を変えて、楽しみのための読書が続く。）"
     ],
-    "scene": "雑誌、平易な小説、歴史書、伝記、紀行、ガイド、歌詞、詩。楽しみのために読む文章のほとんどで、参考資料は自分で選んで使う。",
-    "howwell": "全体 ── 文章に応じて読み方と速さを変えながら、楽しみのために読めること。何がどこまで分かるかではなく、雑誌は飛ばし、小説は追い、詩は読み返すと、文章ごとに読み方を変えて、高い自立性で読み続けられればよい。",
+    "出会うもの": "雑誌、平易な小説、歴史書、伝記、紀行、ガイド、歌詞、詩。楽しみのために読む文章のほとんどで、参考資料は自分で選んで使う。",
+    "分かること": "全体 ── 文章に応じて読み方と速さを変えながら、楽しみのために読めること。何がどこまで分かるかではなく、雑誌は飛ばし、小説は追い、詩は読み返すと、文章ごとに読み方を変えて、高い自立性で読み続けられればよい。",
     "l1": "英語の文章を試験問題としてしか読んできていないため、雑誌は飛ばし、小説は追い、詩は読み返す、と読むものの種類によって読み方と速さを変える構えがなく、どの文章も頭から一つの速さで読んで、楽しみのために読む時間が続かない。",
     "delta": "B2の起点で、二つの線がここで一つに束ねられる ── 雑誌と歴史書と伝記と紀行とガイド（記事と記述の線）、小説（物語の線）、歌詞と詩（No.194）が、楽しみのために読むものとして一つの段に並ぶ。「楽しみのために（for pleasure）」の語は、CEFRのCan-Do記述文の全件でこの段にだけ書かれている。分かる深さは全体だが、この段のCan-Do記述文が書くのは分かる程度でなく読み方の方で、文章に応じて読み方と速さを変え、参考資料を選んで使う、という読み手の側の自立である。辞書と参考資料の線では、定期的に使う（No.197）・時間をかけて使う（No.192）から、選んで使う、へ支えが薄くなる。"
    },
@@ -438,8 +438,8 @@
     "exponents": [
      "Novel: [a novel with a strong plot, chapter 7] The phone rang at two in the morning. The woman knew who it was before she picked it up. “They found the car,” said the voice. “Where?” “At the bottom of the lake. Nobody was in it.” She put the phone down and looked at the photo on the wall. Twelve years. She had waited twelve years for this call, and now she did not know what to do.\nYou: （深夜の電話、湖の底の車、誰も乗っていない、十二年待った知らせ、と小説の章を時間をかけて読み、分からない二語を辞書で引いて先へ進む。）"
     ],
-    "scene": "筋がはっきりしていて、平明で飾りのない言葉で書かれた小説。時間をかけて、辞書を使って読める。",
-    "howwell": "全体 ── 小説に書かれたことの全部。筋を追うだけでなく、誰が何を思い、場面がどう描かれているかまで、時間をかけて細部まで読めればよい。",
+    "出会うもの": "筋がはっきりしていて、平明で飾りのない言葉で書かれた小説。時間をかけて、辞書を使って読める。",
+    "分かること": "全体 ── 小説に書かれたことの全部。筋を追うだけでなく、誰が何を思い、場面がどう描かれているかまで、時間をかけて細部まで読めればよい。",
     "l1": "",
     "delta": "No.191と同級で、物語の線のB2。簡単な小説と漫画の筋を追う段（No.197、B1）から、小説を全部読む段へ ── 物語の線で分かる深さが筋から全体へ上がるのはこの段で、筋がはっきりしていること、言葉が平明で飾りがないこと、時間をかけて辞書を使えることの三つが支えになる。語る・書き上げる言葉の側には、同じB2で、関心分野について明確で詳しい描写を書く段（「創作の文章」の章のNo.331）があり、物語を書く段（No.338）はB1にある。見る側では「テレビ・映画・動画を見る」の章の同じB2（No.88）が標準語の映画の大半を分かる段で、向こうは字幕なしの画面で、こちらは辞書を手に紙面で、物語を全部受け取る。"
    },
@@ -452,8 +452,8 @@
     "exponents": [
      "Literary text: [a short story, read for the second time] She said she was not angry. She said it twice, which was once too many. Then she made the tea, slowly, and put his cup down a little harder than she needed to.\nYou: （怒っていないと二度言う、茶碗を少し強く置く、から、語り手が書かずに示している怒りを、二度目に読んで受け取る。）"
     ],
-    "scene": "多様な文学テキスト。小説、短編、詩、戯曲。特定の箇所を読み返せて、望めば参考資料を使える。",
-    "howwell": "含意 ── 書かれたことの先にある、書かれていないこと。語り手が言わずに示している気持ち、作者が仕掛けた含み、言葉の選びが運ぶ意味。読み返して、それが味わえればよい。",
+    "出会うもの": "多様な文学テキスト。小説、短編、詩、戯曲。特定の箇所を読み返せて、望めば参考資料を使える。",
+    "分かること": "含意 ── 書かれたことの先にある、書かれていないこと。語り手が言わずに示している気持ち、作者が仕掛けた含み、言葉の選びが運ぶ意味。読み返して、それが味わえればよい。",
     "l1": "",
     "delta": "C1の起点で、この章の分かる深さが初めて含みへ出る。小説を全部読む段（No.192、B2）までが書かれたことを受け取る段であったのに対して、ここからの三段は書かれていないことを味わう段で、動詞が「理解する」から「味わう（appreciate）」に変わる ── 聞く・読む言葉の章に並ぶ段でこの語を持つのはこの章のC1・C2の三段だけである（肖像「聞く人・読む人」が素材にする総括の段には、ほかに二つある）。支えは読み返しと参考資料で、辞書と参考資料の線の最後の段（望めば使う）にあたる。「手紙を読む」の章の同じC1（No.109）が、読み返しと参考資料があれば書かれていない態度まで読む段で、同じ文字だから戻れる支えのもとで、向こうは知っている書き手の、こちらは語り手の、書かれていないものを読む。"
    },
@@ -466,8 +466,8 @@
     "exponents": [
      "Essay: [from a collection of essays, in standard English] My grandfather kept every letter he ever received. After he died we found them in boxes, in order, each one with the date of his reply written on the back. He never spoke about any of it. I suppose that was the point.\nYou: （返事の日付を裏に書いた手紙の箱、何も語らなかった祖父、「それが肝心だったのだろう」から、沈黙が語っていたものを苦労なく読み取る。）"
     ],
-    "scene": "標準語か馴染みのある方言で書かれた、現代の文学と実用書。小説、随筆、評伝、ノンフィクション。",
-    "howwell": "含意 ── 暗示された意味と考えを味わいながら、あまり苦労せずに読めること。読み返しに頼らずに、書かれていない意味が読みながら立ち上がればよい。",
+    "出会うもの": "標準語か馴染みのある方言で書かれた、現代の文学と実用書。小説、随筆、評伝、ノンフィクション。",
+    "分かること": "含意 ── 暗示された意味と考えを味わいながら、あまり苦労せずに読めること。読み返しに頼らずに、書かれていない意味が読みながら立ち上がればよい。",
     "l1": "",
     "delta": "No.189と同級。多様な文学を読み返しながら味わう段に対して、こちらは現代の文学と実用書を、あまり苦労せずに読む ── 読み返しと参考資料の支えが外れ、残るのは標準語か馴染みのある方言で書かれているという言葉の但し書きだけである。聞く側では「相手の話を聞く」の章のB2（No.415）や「告知と指示を聞く」の章のB2（No.54）に同じ但し書きがあり、向こうでは音の変異を消す支え、こちらでは古典や方言の文体を除く支えになる。「知るために読む」の章の同じC1（No.148）が、長く複雑な文章の細部と暗示された意見を読む段で、同じ暗示されたものを、向こうは論と報告の中で、こちらは文学と随筆の中で読む。"
    },
@@ -481,8 +481,8 @@
      "Literary text: [a play, in colloquial English of the 1950s] MAN: You’ll be back. ／ WOMAN: Will I. ／ MAN: They always come back. ／ WOMAN: That’s what they tell you, Joe. (She picks up her coat, looks at it, and puts it down again.)\nYou: （疑問符のない「そうかしら」、「みんなそう言う」への返し、コートを置き直すト書きから、戻る気のない女と気づかない男、と口語の戯曲の文体と含みを味わう。）",
      "Literary text: [a classical novel, first page] It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\nYou: （「広く認められた真理」と大げさに始める一文が、その真理を信じている人々を笑っている、と古典の文体の皮肉を一読で味わう。）"
     ],
-    "scene": "古典的な、あるいは口語的な、文学と文学でない文章を含む、ほぼあらゆる形式のテキスト。ジャンルを問わない。",
-    "howwell": "含意 ── 文体の微妙な違いと、明示された意味と暗示された意味の両方を味わうこと。何が書かれているかだけでなく、どう書かれているか、書き方そのものが運ぶ意味まで読めればよい。",
+    "出会うもの": "古典的な、あるいは口語的な、文学と文学でない文章を含む、ほぼあらゆる形式のテキスト。ジャンルを問わない。",
+    "分かること": "含意 ── 文体の微妙な違いと、明示された意味と暗示された意味の両方を味わうこと。何が書かれているかだけでなく、どう書かれているか、書き方そのものが運ぶ意味まで読めればよい。",
     "l1": "",
     "delta": "この章の梯子の終点。現代の文学と実用書を標準語で読む段（No.190、C1）から、古典と口語を含むあらゆる形式へ ── 言葉の但し書きが外れ、ほぼあらゆる形式のテキストが行の主語になる。味わうものに文体の微妙な違いが加わり、この章の三段の含みは、語り手が示すもの（No.189）、暗示された考え（No.190）、文体そのもの（No.188）と上がる。語る・書き上げる言葉の側の同じ終点は「創作の文章」の章のNo.325（C2、ジャンルに合った文体で物語と描写を書く）で、文体を、向こうは選んで書き、こちらは読み分けて味わう。「知るために読む」の章の終点（No.147、C2）が専門外の複雑な報告の含意で閉じるのに対して、この章は文体と含みで閉じる。"
    }

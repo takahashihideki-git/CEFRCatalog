@@ -65,7 +65,7 @@ def build(root="."):
         _, mode, ex, scene, hw, l1, delta = by_no[no]
         d = desc[str(no)]
         rows.append({"mode": mode, "level": d["level"], "no": no, "en": d["en"], "jp": tr[str(no)],
-                     "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta})
+                     "exponents": ex, "場面": scene, "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_, "essence": ESSENCE,
                   "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
 

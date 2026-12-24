@@ -2,7 +2,7 @@
 """第3周-5：感情の表出（8件）の全数シート ── 管理梯子型テンプレートの適用（様式昇格）。
 
 行の集合・mode・例（exponents）は検証範型①（verification_expressive.json）から継承する（全数＝検証範型）。
-四欄（scene・howwell・l1・delta）はこのソースの FOUR_FIELDS が持つ ── 用語の言い直しと howwell の
+四欄（場面・もとの howwell〔帳簿の列は判断(dq)で落とした〕・l1・delta）はこのソースの FOUR_FIELDS が持つ ── 用語の言い直しと howwell の
 畳み込み（判断(dk)(dk)補(dl)）は全数シートの側で行い、旧検証範型は凍結のまま触らない。
 DISCUSSION は ladder_templates.json 管理梯子型配分で再構成。
 第4段落に書面フォーマル一段（判断(o)）の反例を記録：Correspondence が B2（No.630）まで
@@ -56,8 +56,8 @@ QUALITY_AXES = {
     "630": ["叙述の正確さ", "語彙の範囲", "社会言語的適切さ"],
 }
 
-# 四欄 ── No. → (scene, howwell, l1, delta)。帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。
-# howwell は畳んで空文字（キーは残す。判断(dl)）。
+# 四欄 ── No. → (場面, もとの howwell〔帳簿の列は判断(dq)で落とした。空文字〕, l1, delta)。帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。
+# howwell は畳んで空文字（帳簿の列は判断(dq)で落とした。このソースの組の位置だけ空文字で残る）。
 FOUR_FIELDS = {
     447: ("いまの気分・体調を、決まり文句一つで口にする。感嘆も、ごく基本の決まり文句で（That's great! / Oh no!）。",
           "",
@@ -105,8 +105,8 @@ def build(root="."):
         d = desc[str(no)]
         scene, hw, l1, delta = FOUR_FIELDS[no]
         rows.append({"mode": r["mode"], "level": d["level"], "no": no, "en": d["en"],
-                     "jp": tr[str(no)], "exponents": r["exponents"], "scene": scene,
-                     "howwell": hw, "l1": l1, "delta": delta})
+                     "jp": tr[str(no)], "exponents": r["exponents"], "場面": scene,
+                     "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_,
                   "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}

@@ -4,8 +4,8 @@
 単一情報源の設計：en / jp は data/descriptors_en_1224.json と
 data/working_translations_1224.json から構築時に取得する（原文・訳の
 重複記載を排し、restore.py の照合を構築時に自動成立させる）。
-本ファイルが持つのは著述フィールドのみ：mode / exponents / scene /
-howwell / l1 / delta。
+本ファイルが持つのは著述フィールドのみ：mode / exponents / 場面 /
+もとの howwell〔帳簿の列は判断(dq)で落とした〕 / l1 / delta。
 
 実行すると prototypes/catalog_opinion.json を生成する。
 好悪統合の判定基準（引き継ぎ書§4第3周-1）は DISCUSSION 第5段落で判定。
@@ -17,7 +17,7 @@ SCOPE = "全数（意見・見解の表明27＋好悪の表明4＝31行。好悪
 TYPE_ = "表出的（expressive）＋主張的要素 ── 話者の心的態度（賛否・評価）を表明し、根拠で支える。下位系＝意見表明系（第一分類層）、梯子型＝二相接続型（評価相＋対立管理相、判断(t)）"
 ESSENCE = "ある事柄への評価スタンスを述べる行為。like/dislikeの直言（好悪）に始まり、I think枠・比較・根拠・維持を経て、他者の論の評価・再構成・反論へ深化する。梯子の実体は対立管理であり、上段はフォーマル場面で立つ。"
 
-# 著述フィールド（no, mode, exponents, scene, howwell, l1, delta）
+# 著述フィールド（no, mode, exponents, 場面, もとの howwell〔帳簿の列は判断(dq)で落とした。空文字〕, l1, delta）
 R = [
 # ============ 口頭系列（23行）============
 (480, "口頭",
@@ -351,8 +351,8 @@ def build(root="."):
     for no, mode, ex, scene, hw, l1, delta in R:
         d = desc[str(no)]
         rows.append({"mode": mode, "level": d["level"], "no": no, "en": d["en"],
-                     "jp": tr[str(no)], "exponents": ex, "scene": scene,
-                     "howwell": hw, "l1": l1, "delta": delta})
+                     "jp": tr[str(no)], "exponents": ex, "場面": scene,
+                     "l1": l1, "delta": delta})
     return {"意見・見解の表明": {"title": TITLE, "scope": SCOPE, "type": TYPE_,
                               "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
 

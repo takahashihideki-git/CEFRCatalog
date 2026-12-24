@@ -38,8 +38,7 @@
      "How do I get to the library? — Go straight and turn left at the corner.",
      "— Go straight, turn left. OK, thank you!"
     ],
-    "scene": "簡単な道順・指示を与え、それに従う（どこかへの行き方の説明など）。型は go straight / turn left。",
-    "howwell": "",
+    "場面": "簡単な道順・指示を与え、それに従う（どこかへの行き方の説明など）。型は go straight / turn left。",
     "l1": "「与え、従う」の後半が盲点 ── 従う技能の核心は聞いた道順の復唱（確認）で、うなずきだけでは道順は運べない。",
     "delta": "この行為の最初の段。与えることと従うことが一つの段に書かれる。道順を尋ね教える段そのものは、同じ尺度の一つ下のA2で「事実情報の授受」（No.570）に現れている ── そちらは地図や見取り図を見ながら。"
    },
@@ -53,8 +52,7 @@
      "First, you cut the vegetables. — OK. What next?",
      "You do the salad, and I'll set the table. Sound good?"
     ],
-    "scene": "協働作業で次にすべきことを話し合い、提案し応じ、指示を求め与える。",
-    "howwell": "",
+    "場面": "協働作業で次にすべきことを話し合い、提案し応じ、指示を求め与える。",
     "l1": "協働の指示（You do X）は命令でなく分担の提案 ── and I'll ... と自分の分担を並べて言うことが、命令文を和らげる。",
     "delta": "No.566 が道順を扱うのに対し、同じ級で作業の手順を扱う ── 英語の directions は道順と手順の両方を指す。一つの記述文に、提案のやりとりと指示のやりとりが入っている。提案の側は「提案・誘い・計画の相談」（No.475）、指示に応じる側は「指示への応答」（No.707）。"
    },
@@ -68,8 +66,7 @@
      "Could you tell me exactly how to get there from the station?",
      "Take the No.4 bus, get off at the third stop, and it's across the street. — The third stop, across the street. Got it."
     ],
-    "scene": "詳細な道順を尋ね、それに従う。",
-    "howwell": "",
+    "場面": "詳細な道順を尋ね、それに従う。",
     "l1": "三手以上の道順は記憶でなく手続きで運ぶ ── 聞きながらの復唱・メモ（「伝言の授受」No.657 の、複数の要点を書き取る技能と同じ）。",
     "delta": "この行為の最後の段。簡単な道順（No.566）から詳細な道順へ。書かれているのは尋ねる側と従う側で、与える側はない。やりとりの尺度には、この先、道順を名指しする段がない。詳細な道順・手順を述べる段は「情報のまとまった提供」（B1 の No.270、B1+ の No.269）に、聞いて従う段は「告知と指示を聞く」（B1 の No.57、B2 の No.55）にある。"
    }

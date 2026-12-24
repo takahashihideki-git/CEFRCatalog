@@ -255,8 +255,8 @@ def check_sentence(sentence: str, row_level: str, single: dict, multi: dict,
 
 # -------------------------------------------------------------- 範型の一括監査
 def audit_prototypes(repo_dir: str, single: dict, multi: dict, allow: dict):
-    """prototypes/*.json の全実例を照合してレポート。行は10列のdict
-    （mode/level/no/en/jp/exponents/scene/howwell/l1/delta）。"""
+    """prototypes/*.json の全実例を照合してレポート。行はdict（読むのは level と exponents だけ。
+    全数シートの列名は部ごとで〔判断(dq)〕、凍結した旧範型は10列 mode/level/no/en/jp/exponents/scene/howwell/l1/delta）。"""
     n_sent = n_over = n_unk = 0
     for fn in sorted(os.listdir(os.path.join(repo_dir, "prototypes"))):
         if not fn.endswith(".json"):

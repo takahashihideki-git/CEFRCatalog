@@ -76,8 +76,7 @@
      "Sorry, there is no light in my room.",
      "Excuse me, this is not what I ordered."
     ],
-    "scene": "レストランやホテルで、出されたもの・状態が違うとき、その事実を一言告げる。頭に Excuse me / Sorry の一語。欠くと唐突。",
-    "howwell": "",
+    "場面": "レストランやホテルで、出されたもの・状態が違うとき、その事実を一言告げる。頭に Excuse me / Sorry の一語。欠くと唐突。",
     "l1": "日本語話者は「事実の指摘」を非難と感じて言い出せない傾向。英語では The food is cold. と現状を述べること自体は失礼でなく、むしろ必要な情報提供。黙って我慢する方が不自然。",
     "delta": "口頭の梯子の最初の段。行為の最小形。まだ是正要求は含まず、問題の存在を告げるだけ。"
    },
@@ -92,8 +91,7 @@
      "I'm sorry, but the room is really noisy. Would it be possible to move to another one?",
      "There seems to be a problem with the bill — I think we've been charged twice."
     ],
-    "scene": "注文違い・部屋の問題・請求の誤りなど、具体的な不都合について、是正を求めるところまで言う。",
-    "howwell": "",
+    "場面": "注文違い・部屋の問題・請求の誤りなど、具体的な不都合について、是正を求めるところまで言う。",
     "l1": "日本語の「すみません、これ頼んでないんですけど……」は語尾を濁して相手に察してもらう構造。英語では Could you change it? まで言い切らないと要求が伝わらず、問題提起だけで終わると「ただ不機嫌な人」になる。緩衝（I'm sorry but / There seems to be）＋明示的要求、の二点セットが鍵。",
     "delta": "A2からの飛躍：問題の指摘に「是正の要求」が加わる。行為が完結する最初のレベル。"
    },
@@ -108,8 +106,7 @@
      "This isn't working properly — can I get a refund or an exchange?",
      "I'd like to return this. Do you need the receipt?"
     ],
-    "scene": "店で不良品を返品する、想定外のやりとり（理由の説明・レシートの授受・交換か返金かの選択）に対応する。",
-    "howwell": "",
+    "場面": "店で不良品を返品する、想定外のやりとり（理由の説明・レシートの授受・交換か返金かの選択）に対応する。",
     "l1": "返品は日本でも増えたが、英語圏では「正当な権利の行使」であり、過度に低姿勢だと逆に不審。I'd like to return this と平叙で切り出すのが普通。「返品してもらえますか」を Can I possibly...? と過剰に婉曲化すると、かえって要領を得ない。",
     "delta": "同じB1でも、単発の苦情（533）から「一連のやりとりへの対処」へ。相手の応答を捌く柔軟さが問われる。"
    },
@@ -124,8 +121,7 @@
      "I'd like to contest this. Could you tell me exactly which regulation I'm supposed to have broken?",
      "I'm willing to cover part of it, but not the full amount — let me explain why."
     ],
-    "scene": "責任の所在が争われる場面で、相手の主張を受けつつ自分の立場を通し、着地点を探る。",
-    "howwell": "",
+    "場面": "責任の所在が争われる場面で、相手の主張を受けつつ自分の立場を通し、着地点を探る。",
     "l1": "日本語話者は対立局面で沈黙するか、逆に感情的に強く出るかの両極に振れやすい。英語の交渉苦情は I understand X, but Y（相手の承認→自分の主張）という型が定石で、冷静に but でつなぐ。謝罪の I'm sorry を安易に挟むと責任を認めた含意になり不利。",
     "delta": "苦情から「交渉」へ。一方的要求ではなく、相手の立場の承認と自分の譲歩限度の提示が入る。"
    },
@@ -140,8 +136,7 @@
      "I'm prepared to accept a replacement, but only if it's delivered by Friday — otherwise I'll expect a refund.",
      "This has cost me two days of work. I'd like that reflected in whatever you're offering."
     ],
-    "scene": "実害が生じた案件で、補償の根拠を筋道立てて示し、受け入れ条件と限度を明言する。",
-    "howwell": "",
+    "場面": "実害が生じた案件で、補償の根拠を筋道立てて示し、受け入れ条件と限度を明言する。",
     "l1": "「譲歩の限度を明示する」は日本語の交渉文化と最も遠い。日本語では限度をあえて曖昧にして含みで交渉するが、英語では but only if... / otherwise I'll... と条件と帰結を言語化するのが誠実で強い。曖昧なままだと足元を見られる。",
     "delta": "交渉（526）に「論理的な根拠づけ」と「条件の明示的言語化」が加わる。口頭の梯子の到達点。"
    },
@@ -155,8 +150,7 @@
      "Dear Sir or Madam, I am writing to complain about the delayed delivery of my order (#12345). I would like to request a full refund.",
      "I ordered the item on 3 May, but it has still not arrived. Please let me know how you intend to resolve this."
     ],
-    "scene": "遅延・不良・誤請求について、公式メールで苦情と対応要求を伝える。",
-    "howwell": "",
+    "場面": "遅延・不良・誤請求について、公式メールで苦情と対応要求を伝える。",
     "l1": "日本語のビジネス苦情メールは長い前置き（お世話になっております＋クッション）から入るが、英語は I am writing to complain about... と冒頭で用件を明示するのが正しい作法。前置きを長くすると要領を得ない印象。",
     "delta": "口頭B1と並行して、書面の梯子が独立に立ち上がる。定型（I am writing to、Dear / Yours の枠）とスタイルの獲得が核。"
    },
@@ -170,8 +164,7 @@
      "Despite my email of 3 May, the issue remains unresolved. I have now been waiting three weeks for a replacement.",
      "I trust you will appreciate my frustration and arrange a full refund within seven days."
     ],
-    "scene": "一度目の苦情が解決されない案件で、経緯を裏づけつつ、丁寧さを保って強く要求する。",
-    "howwell": "",
+    "場面": "一度目の苦情が解決されない案件で、経緯を裏づけつつ、丁寧さを保って強く要求する。",
     "l1": "「力強くも丁寧に」の両立が難所。日本語話者は polite に振れすぎて要求が弱まるか、直訳的に強く書いて無礼になるか。英語は I trust you will... / I would appreciate it if... で、丁寧な形式のまま圧をかける定型がある。この「丁寧な強さ」の語彙庫を持つことが鍵。",
     "delta": "書面B1+からの飛躍：単発の苦情から、経緯の裏づけ・望む結果の明記・語調の制御へ。"
    },
@@ -185,8 +178,7 @@
      "I am writing with reference to invoice #789, which appears to contain an error.",
      "I would be grateful if you could look into this matter and respond at your earliest convenience."
     ],
-    "scene": "苦情を含む各種公式通信を、型・スタイル・慣習に則って書き分ける。",
-    "howwell": "",
+    "場面": "苦情を含む各種公式通信を、型・スタイル・慣習に則って書き分ける。",
     "l1": "英語の公式通信は定型表現の体系（with reference to, I would be grateful if, at your earliest convenience）で動く。日本語の敬語体系とは別物なので、日本語敬語を英語に写そうとせず、英語独自の formal 定型を丸ごと語彙として習得する必要がある。",
     "delta": "個別の苦情から「公式通信文一般の型」への一般化。苦情が他の書面行為（依頼・応募）と型を共有する段。"
    },
@@ -200,8 +192,7 @@
      "While I appreciate that delays can occur, a three-week silence following my formal complaint is difficult to justify.",
      "I would ask that you treat this as a matter of urgency and confirm your proposed resolution in writing."
     ],
-    "scene": "洗練を要する公式通信で、含意・語調・正確さを制御して苦情を述べる。",
-    "howwell": "",
+    "場面": "洗練を要する公式通信で、含意・語調・正確さを制御して苦情を述べる。",
     "l1": "C1では While I appreciate that..., ... is difficult to justify のような、譲歩節で相手を立てつつ論理で追い込む高度な緩衝が要る。日本語の高等な苦情（慇懃な圧）に感覚は近いが、英語独自のレトリックなので、日本語の語感からの類推は危険。個別の表現を範例で覚える段階。",
     "delta": "B2+からの到達点：正確さに加え「うまい表現（good expression）」＝含意と語調の精密制御。書面の梯子の頂点。"
    }

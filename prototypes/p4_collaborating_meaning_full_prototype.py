@@ -10,8 +10,8 @@
     exponents … 一要素＝二行以上。相手のラベル（Colleague A / Friend / Group member / Chair …）に続けて英語の相手の言葉、
                  You (to the group / to Colleague A): に続けて自分が話し合いに入れた英語の言葉。
                  第一号と同じ形で、入力が「テキスト」から「他の人の寄与」に、出力が「渡した言葉」から「場に入れた言葉」になる。
-    scene     … 「受けるもの」＝どんな話し合いの、どんな場面か（記述文の条件句＝準備できれば・簡単な言葉で、を含む）と、相手から来ているもの
-    howwell   … 「渡すもの」＝役割（自分の言葉が話し合いに対して果たす働き）と、その段でその役割を果たすことの意味
+    受けるもの … 「受けるもの」＝どんな話し合いの、どんな場面か（記述文の条件句＝準備できれば・簡単な言葉で、を含む）と、相手から来ているもの
+    渡すもの   … 「渡すもの」＝役割（自分の言葉が話し合いに対して果たす働き）と、その段でその役割を果たすことの意味
     l1        … 「日本語話者の落とし穴」＝自分が場に入れた言葉の側の失敗だけ（判断(cs)⑤）。判定は規律6-1の産出版（四水準）。
                  本シートの6欄＝953 相槌「そうですね」を *That's right* で返す／954「〜したほうがいい」を *had better* で出す／950「どうして」を裸の *Why?* で投げる／
                  947「賛否両論ある」で締める／941 異論を「ちょっと違う気がする」の婉曲で留める／944 他人の発言を一人ずつ「〜さんは〜と言った」で並べる
@@ -47,7 +47,7 @@ ROLE = {
     "結ぶ":         [938],                   # 寄与を結んで合意へ
 }
 
-R = {  # no -> (exponents, scene=受けるもの, howwell=渡すもの, l1, delta)
+R = {  # no -> (exponents, 受けるもの, 渡すもの, l1, delta)
 955: (
  ["Group member: So — the party. Ideas?\nYou (to the group, from a note you prepared): I have one idea. A picnic in the park. Is it good? What do you think?"],
  "仲間との簡単な話し合い。自分の考えをあらかじめ用意しておける（言う文をメモに書いておく、前の晩に考えておく）。",
@@ -241,7 +241,7 @@ def build(root="."):
         rows.append({
             "mode": MODE, "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "受けるもの": scene, "渡すもの": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "一緒に考える（Collaborating to construct meaning）── 第4柱第二号範型・全数シート",

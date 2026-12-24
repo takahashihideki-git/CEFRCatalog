@@ -42,7 +42,7 @@ SUBTAGS = {
 # モード間並行対（口頭側の実装。相手は Reports and essays、判断(af)）
 MODE_PAIRS = {305: 359, 303: 356, 299: 354}
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 314: (
  ["Good evening, everyone. This is Mr Sato. He is our new teacher. He is from Osaka. Welcome, Mr Sato!",
   "Please stand up and take your glass. Today is a big day for Ken and Aya. To Ken and Aya!"],
@@ -244,7 +244,7 @@ def build(root="."):
         rows.append({
             "mode": "口頭", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "聴衆への講演（Addressing audiences）── 第2柱第六号範型・全数シート",

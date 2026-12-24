@@ -41,8 +41,7 @@
      "If I were you, I'd take the earlier train.",
      "You should try the small shop first — it's faster."
     ],
-    "scene": "自分の経験分野内の簡単な事柄について助言を申し出る。型は You should ... / If I were you, I'd ...。",
-    "howwell": "",
+    "場面": "自分の経験分野内の簡単な事柄について助言を申し出る。型は You should ... / If I were you, I'd ...。",
     "l1": "should の直截さを恐れて助言自体を控えがちだが、経験分野内の should は世話であって越権ではない ── 強さの調整には maybe/perhaps の緩衝が使われる。",
     "delta": "梯子の最初の段。この行為の段は、このあとB1+〜C1には無い ── 理由つきの勧めは「意見・見解の表明」（No.514・462）に、行動の相談は「提案・誘い・計画の相談」（No.467）に記録されている。"
    },
@@ -56,8 +55,7 @@
      "Have you thought about how you'll tell your family? That part can be difficult.",
      "I hear you — and honestly, I'd wait a year. Here's why."
     ],
-    "scene": "デリケートな問題について気まずさなく助言・議論し、口語的な言及を理解し、意見の相違・批判に外交的に対処する。言うべきことは言い、同時に相手が断れる余地を残す。",
-    "howwell": "",
+    "場面": "デリケートな問題について気まずさなく助言・議論し、口語的な言及を理解し、意見の相違・批判に外交的に対処する。言うべきことは言い、同時に相手が断れる余地を残す。",
     "l1": "デリケートな案件の助言は「求められてから・仮定形で・相手が断れる余地を残して」── 察しの作法が例外的に役に立つ領域だが、英語ではその察しを言葉にしないと伝わらない。",
     "delta": "助言の段がふたたび現れる、その一つ目 ── 助言がまた記述文として立つのは、内容がデリケートになったとき。友人との話し合いの側。"
    },
@@ -71,8 +69,7 @@
      "Given the legal side, I'd recommend a step-by-step approach — I can walk you through the risks.",
      "This issue divides people, so let me lay out both options and their costs."
     ],
-    "scene": "必要な専門知識があれば、会議で複雑・デリケート・論争的な問題について助言・対処する。",
-    "howwell": "",
+    "場面": "必要な専門知識があれば、会議で複雑・デリケート・論争的な問題について助言・対処する。",
     "l1": "専門助言は断定でなく選択肢＋推奨＋根拠 ──「先生の言うとおりに」を期待する受け止め方から、判断材料を渡すのが助言だという考え方への切り替え。",
     "delta": "456と同じC2で、会議の側（456は友人との話し合いの側）。必要な専門知識があれば、という条件つき。"
    }

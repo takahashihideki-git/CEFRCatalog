@@ -91,14 +91,16 @@ SHEET_REGISTRY = {
     '範型章_テキストをまとめて伝える口頭.md': ('catalog_p4_processing_speech.json', 'テキストをまとめて伝える（口頭）（第4柱：Processing text in speech or sign）'),
     '章_テキストをまとめて伝える書面.md': ('catalog_p4_processing_writing.json', 'テキストをまとめて伝える（書面）（第4柱：Processing text in writing）'),  # 量産第一号（カタログ48、判断(cw)(cx)）
 }
-# 第3部の章（判断(bs)：帳簿の四欄が書物の本文そのもの）── データ層照合を六欄へ広げる対象。値は scene の欄名＝聞く章「聞くもの」・読む章「読むもの」・見る章「見るもの」（カタログ41）
+# 第3部の章（判断(bs)：帳簿の四欄が書物の本文そのもの）── データ層照合を六欄へ広げる対象。値は帳簿の列 出会うもの（判断(dq)）の書物での欄名＝聞く章「聞くもの」・読む章「読むもの」・見る章「見るもの」（カタログ41）
 P3_SIX_FIELDS = {'範型章_聴衆として聞く.md': '聞くもの', '範型章_知るために読む.md': '読むもの', '章_告知と指示を聞く.md': '聞くもの', '章_他人どうしの会話を聞く.md': '聞くもの', '章_録音と放送を聞く.md': '聞くもの', '章_相手の話を聞く.md': '聞くもの', '章_テレビ映画動画を見る.md': '見るもの', '章_探して読む.md': '読むもの', '章_手紙を読む.md': '読むもの', '章_楽しみに読む.md': '読むもの', '章_指示を読む.md': '読むもの'}  # 値＝scene欄の書物での見出し（聞く章＝聞くもの／読む章＝読むもの）
 
-# 第4部の章（判断(cs)④：帳簿の四欄が書物の本文そのもの）── 値＝(scene の欄名, howwell の欄名)＝「受けるもの」「渡すもの」（カタログ47、判断(cv)）
+# 第4部の章（判断(cs)④：帳簿の四欄が書物の本文そのもの）── 値＝(帳簿の列 受けるもの の欄名, 渡すもの の欄名)＝「受けるもの」「渡すもの」（カタログ47、判断(cv)）
 P4_SIX_FIELDS = {'範型章_テキストをまとめて伝える口頭.md': ('受けるもの', '渡すもの'), '章_テキストをまとめて伝える書面.md': ('受けるもの', '渡すもの')}
-# 六欄照合の対象（第3部＋第4部）：値＝(scene の欄名, howwell の欄名)
+# 六欄照合の対象（第3部＋第4部）：値＝(二番目の欄の書物の名, 三番目の欄の書物の名)。帳簿の列名は部ごと（判断(dq)）＝SIX_KEYS
 SIX_FIELDS = {k: (v, '分かること') for k, v in P3_SIX_FIELDS.items()}
 SIX_FIELDS.update(P4_SIX_FIELDS)
+SIX_KEYS = {k: ('出会うもの', '分かること') for k in P3_SIX_FIELDS}
+SIX_KEYS.update({k: ('受けるもの', '渡すもの') for k in P4_SIX_FIELDS})
 
 
 def book_jp_p4(jp):
@@ -249,7 +251,8 @@ def main():
                         m = re.search(r'^\*\*' + re.escape(label) + r'\*\* (.+)$', b, re.M)
                         return m.group(1).strip() if m else None
                     scene_label, howwell_label = SIX_FIELDS[name]
-                    for label, key in ((scene_label, 'scene'), (howwell_label, 'howwell')):
+                    scene_key, howwell_key = SIX_KEYS[name]
+                    for label, key in ((scene_label, scene_key), (howwell_label, howwell_key)):
                         if field_text(label) != r[key]:
                             errors.append(f"{name}: No.{r['no']} の「{label}」欄が帳簿の {key} と無改変転写でない")
                     l1 = field_text('日本語話者の落とし穴')

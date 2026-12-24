@@ -9,7 +9,7 @@ SCOPE = '全数（8件。口頭6＋書面2）'
 TYPE_ = '指示的（directive）── 何をするかを一緒に決める。下位系＝協調調整系、梯子型＝管理梯子型（管理課題＝調整の複雑化、A2〜B2。第3周-5第三陣で確定）'
 ESSENCE = '何をするかを一緒に決める。梯子は調整の複雑化 ── 単純な相談から、提案の往復、選択肢の比較、場の進行支援と提案の正当化へ。'
 
-# 四欄は帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。howwell は畳んで空文字（キーは残す。判断(dl)）。
+# 四欄は帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。howwell は畳んで空文字（帳簿の列は判断(dq)で落とした。このソースの組の位置だけ空文字で残る）。
 ROWS = [
 (477, '口頭', ["What should we do about lunch?", "Maybe we can ask Tom."],
  "明瞭にゆっくり直接話しかけられれば、日常の実際的な問題を簡単な方法で話し合う。問題を口にし、案を一言返すやりとり。",
@@ -99,7 +99,7 @@ def build(root="."):
         _, mode, ex, scene, hw, l1, delta = by_no[no]
         d = desc[str(no)]
         rows.append({"mode": mode, "level": d["level"], "no": no, "en": d["en"], "jp": tr[str(no)],
-                     "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta})
+                     "exponents": ex, "場面": scene, "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_, "essence": ESSENCE,
                   "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}

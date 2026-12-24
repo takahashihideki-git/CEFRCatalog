@@ -17,7 +17,7 @@ SCOPE = '全数（17件。口頭13＋書面4。二相：理解表明相〔合図
 TYPE_ = '指示的（directive）── 理解の破れを示し、修復を求める。下位系＝修復系、梯子型＝二相接続型（下段＝理解表明相〔合図〕、上段＝明確化要求相〔要求〕。判断(m)・第2周-2統合。旧「理解状態の表明」は表出型から移管の上で統合）'
 ESSENCE = '「分からない」を隠さず出すことに始まり、何が分からないかを特定して要求に変える技術で梯子が刻まれる。レベルが上がるとは、修復の照準が語から発話へ、概念へ、相手の暗黙へと精密になることである。'
 
-# (no, mode, exponents, scene, howwell, l1, delta) ── 全行新規
+# (no, mode, exponents, 場面, もとの howwell〔帳簿の列は判断(dq)で落とした。空文字〕, l1, delta) ── 全行新規
 ROWS = [
 (747, '口頭',
  ["Sorry? （眉を上げて聞き返す）", "I don't understand. （首を振りながら）"],
@@ -191,15 +191,15 @@ def build(root="."):
     tr = json.load(open(os.path.join(root, "data/working_translations_1224.json"), encoding="utf-8"))
     by_no = {}
     for no, mode, ex, scene, hw, l1, delta in ROWS:
-        by_no[no] = {"mode": mode, "no": no, "exponents": ex, "scene": scene,
-                     "howwell": hw, "l1": l1, "delta": delta}
+        by_no[no] = {"mode": mode, "no": no, "exponents": ex, "場面": scene,
+                     "l1": l1, "delta": delta}  # もとの howwell（hw）は判断(dq)で帳簿の列ごと落とした
     rows = []
     for no in ORDER:
         r = by_no[no]
         d = desc[str(no)]
         rows.append({"mode": r["mode"], "level": d["level"], "no": no, "en": d["en"],
-                     "jp": tr[str(no)], "exponents": r["exponents"], "scene": r["scene"],
-                     "howwell": r["howwell"], "l1": r["l1"], "delta": r["delta"]})
+                     "jp": tr[str(no)], "exponents": r["exponents"], "場面": r["場面"],
+                     "l1": r["l1"], "delta": r["delta"]})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_,
                   "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}

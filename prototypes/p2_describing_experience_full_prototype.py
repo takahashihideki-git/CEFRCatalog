@@ -44,7 +44,7 @@ SUBTAGS = {
 # モード間並行対（(d)裁定2。相手は Creative writing。247/338=完全同文・型式標本）
 MODE_PAIRS = {254: 342, 249: 339, 250: 340, 240: 335, 242: 336, 247: 338, 237: 331}
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 260: (
  ["My name is Ken. I am ten years old. This is my father and my mother.",
   "I am from Japan. I like dogs."],
@@ -318,7 +318,7 @@ def build(root="."):
         rows.append({
             "mode": "口頭", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "叙述・経験の語り（Sustained monologue: describing experience）── 第2柱第一号範型・全数シート",

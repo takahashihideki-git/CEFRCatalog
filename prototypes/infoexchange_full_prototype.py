@@ -7,7 +7,7 @@
 DISCUSSION は ladder_templates.json 二相接続型配分（①一本読み ②場面 ③往復 ④口頭書面＋(o) ⑤統合根拠＋総括）で新規著述。
 旧検証範型は歴史的サンプルとして凍結。
 
-単一情報源の設計：en / jp は data から構築時取得。四欄（scene・howwell・l1・delta）は全31行をこのソースの FOUR_FIELDS が持つ
+単一情報源の設計：en / jp は data から構築時取得。四欄（場面・もとの howwell〔帳簿の列は判断(dq)で落とした〕・l1・delta）は全31行をこのソースの FOUR_FIELDS が持つ
 （カタログ56で旧検証範型と NEW・DELTA_EDITS から移した）。継承15行の mode と例だけを verification_assertive.json から読む。
 実行すると prototypes/catalog_infoexchange.json を生成する。
 """
@@ -55,7 +55,7 @@ NEW = [
  ["Could you be more specific?", "Let me put the question another way."]),
 ]
 
-# 四欄（scene・howwell・l1・delta）── 全31行をこのソースが持つ（カタログ56）。
+# 四欄（場面・もとの howwell〔帳簿の列は判断(dq)で落とした〕・l1・delta）── 全31行をこのソースが持つ（カタログ56）。
 # もとは新規16行を NEW が、継承15行を旧検証範型（verification_assertive.json）が持ち、
 # うち4行（541・557・555・554）の delta を DELTA_EDITS が上書きしていた。移した時点では値は同じ。
 # そのうえで用語を言い直し、howwell は畳んだ（空文字。軸の名は QUALITY_AXES が持つ）＝判断(dk)(dl)。
@@ -292,8 +292,8 @@ def build(root="."):
         d = desc[str(no)]
         scene, hw, l1, delta = FOUR_FIELDS[no]
         rows.append({"mode": r["mode"], "level": d["level"], "no": no, "en": d["en"],
-                     "jp": tr[str(no)], "exponents": r["exponents"], "scene": scene,
-                     "howwell": hw, "l1": l1, "delta": delta})
+                     "jp": tr[str(no)], "exponents": r["exponents"], "場面": scene,
+                     "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_,
                   "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
 

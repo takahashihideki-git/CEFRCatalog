@@ -109,8 +109,8 @@
     "exponents": [
      "Group member: So — the party. Ideas?\nYou (to the group, from a note you prepared): I have one idea. A picnic in the park. Is it good? What do you think?"
     ],
-    "scene": "仲間との簡単な話し合い。自分の考えをあらかじめ用意しておける（言う文をメモに書いておく、前の晩に考えておく）。",
-    "howwell": "出す ── 用意した考えを一つ場に入れ、ごく簡単な語で、他の人はどう思うかと尋ねる。話し合いに加わる最初の形で、出す言葉はその場で作らない。",
+    "受けるもの": "仲間との簡単な話し合い。自分の考えをあらかじめ用意しておける（言う文をメモに書いておく、前の晩に考えておく）。",
+    "渡すもの": "出す ── 用意した考えを一つ場に入れ、ごく簡単な語で、他の人はどう思うかと尋ねる。話し合いに加わる最初の形で、出す言葉はその場で作らない。",
     "l1": "",
     "delta": "この章の起点。やりとりする言葉のA1の段と変わらない短さの文で、違いは、考えのあとに「どう思うか」を添えて、話し合いを他の人へ渡すこと ── 自分の用事ではなく、みんなで決めることの最初の一手。「提案・誘い・計画の相談」の章はA2（No.478）から始まり、A1の段を持たない。"
    },
@@ -123,8 +123,8 @@
     "exponents": [
      "Colleague A: … so if we start at nine, we finish before lunch.\nYou (to Colleague A): OK. Nine. And then lunch?\nColleague A: Yes.\nYou: Good."
     ],
-    "scene": "仲間の簡単な話し合い。他の人が話を進めていて、自分は聞いている側。",
-    "howwell": "示す ── 短い一言と時折の問いで、ついていっていることを示す。中身を足すのではなく、聞いているという合図を場に入れる段。",
+    "受けるもの": "仲間の簡単な話し合い。他の人が話を進めていて、自分は聞いている側。",
+    "渡すもの": "示す ── 短い一言と時折の問いで、ついていっていることを示す。中身を足すのではなく、聞いているという合図を場に入れる段。",
     "l1": "日本語の相槌「そうですね」「はい」をそのまま *That's right.* *Yes.* で返すと、英語では相手の内容に同意したと受け取られ、ついていっているだけの合図にならない。英語で聞いている合図になるのは、*OK. / Right. / I see.* のような、同意を含まない短い語である。",
     "delta": "出す（No.955）に対して、こちらは何も出さずに場にいる段。同じA2に、簡単な提案を出す段（No.954）が並び、二つで「入れる」と「ついていく」の両側がA2に揃う。"
    },
@@ -137,8 +137,8 @@
     "exponents": [
      "Friend: We need a present for Anna.\nYou (to the group): How about a book? She likes reading. Or flowers?"
     ],
-    "scene": "仲間との話し合い。何かを決めようとしている。",
-    "howwell": "出す ── 簡単な言い方で提案を出す。用意なしに、その場で。",
+    "受けるもの": "仲間との話し合い。何かを決めようとしている。",
+    "渡すもの": "出す ── 簡単な言い方で提案を出す。用意なしに、その場で。",
     "l1": "日本語の「〜したほうがいいと思います」をそのまま *We had better buy a book.* *You had better…* で出すと、英語では警告か命令に聞こえ、簡単な提案にならない。英語の提案は *How about…? / We could… / Why don't we…?* の形が普通である。",
     "delta": "用意した一つの考え（No.955）から、その場の提案へ。「提案・誘い・計画の相談」の章のA2・A2+（No.478・475＝何をするかを相談し、提案をして受ける）と同じ言葉で、ここでは話し合いの一手として立つ。"
    },
@@ -151,8 +151,8 @@
     "exponents": [
      "Colleague A: Tomorrow, then.\nYou (to Colleague A): So we meet at the station, not the office. Is that clear? Do you know which exit?\nColleague A: The north one?\nYou: Yes, the north exit."
     ],
-    "scene": "二人か少人数の話し合い。自分が何かを言い、相手がそれを分かったかどうかを確かめたい場面。",
-    "howwell": "確かめる ── 相手が自分の言ったことを分かったかを、適切な問いで確かめる。言いっぱなしにしないこと。",
+    "受けるもの": "二人か少人数の話し合い。自分が何かを言い、相手がそれを分かったかどうかを確かめたい場面。",
+    "渡すもの": "確かめる ── 相手が自分の言ったことを分かったかを、適切な問いで確かめる。言いっぱなしにしないこと。",
     "l1": "",
     "delta": "ここから、言葉が自分と相手の間を往復する。「明確化・繰り返しの要求」の章が聞き返す側を立てるのに対して、こちらは言った側から相手の理解を確かめる。"
    },
@@ -165,8 +165,8 @@
     "exponents": [
      "Group member: I think we should drop the Friday session.\nYou (to the group member): Why do you say that? What's the problem with Friday?"
     ],
-    "scene": "グループの話し合い。誰かが意見を出した。",
-    "howwell": "尋ねる ── 意見を出した人に、その理由を尋ねる。意見を意見のまま置かず、理由を場に出させる。",
+    "受けるもの": "グループの話し合い。誰かが意見を出した。",
+    "渡すもの": "尋ねる ── 意見を出した人に、その理由を尋ねる。意見を意見のまま置かず、理由を場に出させる。",
     "l1": "日本語の「どうしてですか」は一語で柔らかく聞けるが、そのまま裸の *Why?* で投げると、英語では詰問か反対に聞こえ、理由を出してもらう問いにならない。英語では *Why do you say that? / What makes you think so?* のように、理由を聞いていることが分かる形が要る。",
     "delta": "確かめる（No.952）から尋ねるへ。相手の理解でなく、相手の理由を場に出させる。「意見・見解の表明」の章が意見を言う側、ここはその理由を引き出す側。"
    },
@@ -179,8 +179,8 @@
     "exponents": [
      "Colleague A: … and the budget goes to the training, not the equipment.\nYou (to Colleague A): Training, not equipment — so we keep the old machines for now?\nColleague A: Exactly."
     ],
-    "scene": "グループの話し合い。考えが積み上がっている途中。",
-    "howwell": "確かめる ── 相手の言ったことの一部を繰り返して、互いの理解が合っていることを確かめ、考えの積み上がりを軌道に乗せたままにする。繰り返しが、話を前へ進める道具になる。",
+    "受けるもの": "グループの話し合い。考えが積み上がっている途中。",
+    "渡すもの": "確かめる ── 相手の言ったことの一部を繰り返して、互いの理解が合っていることを確かめ、考えの積み上がりを軌道に乗せたままにする。繰り返しが、話を前へ進める道具になる。",
     "l1": "",
     "delta": "相手の理解を確かめる段（No.952）に対して、自分の理解を確かめる段。繰り返しは「明確化・繰り返しの要求」の章では聞き返しの道具だが、ここでは互いの理解を合わせて話し合いを進める道具になる。"
    },
@@ -193,8 +193,8 @@
     "exponents": [
      "Group member: Where do we start?\nYou (to the group): OK, our job is to choose the venue by Friday. The main question is cost — we have two hundred pounds. So: which places are under that?"
     ],
-    "scene": "率直な協働の作業。これから話し合いを始めるところ。",
-    "howwell": "整理する ── 的を述べ、解決すべき主な論点を簡単に説明して、作業を組み立てる。話し合いの枠を自分の言葉で立てる最初の段。",
+    "受けるもの": "率直な協働の作業。これから話し合いを始めるところ。",
+    "渡すもの": "整理する ── 的を述べ、解決すべき主な論点を簡単に説明して、作業を組み立てる。話し合いの枠を自分の言葉で立てる最初の段。",
     "l1": "",
     "delta": "尋ねる（No.950）から整理するへ。相手の考えに働きかけるのでなく、話し合い全体の枠を立てる。同じB1+に、話し合いを枠に戻す段（No.949）が並ぶ。"
    },
@@ -207,8 +207,8 @@
     "exponents": [
      "Colleague B: … and my cousin went there once, it was raining, and —\nYou (to the group): So the question is still: is it under two hundred? Does anyone know the price?"
     ],
-    "scene": "率直な協働の作業の話し合い。話が逸れる、広がる。",
-    "howwell": "整理する ── 問い、一言のコメント、簡単な言い換えで、話し合いの焦点を保つ。逸れた話を、争わずに枠へ戻す。",
+    "受けるもの": "率直な協働の作業の話し合い。話が逸れる、広がる。",
+    "渡すもの": "整理する ── 問い、一言のコメント、簡単な言い換えで、話し合いの焦点を保つ。逸れた話を、争わずに枠へ戻す。",
     "l1": "",
     "delta": "枠を立てる段（No.948）の、保つ側。立てた問いに戻す言葉を、問いとコメントと言い換えで出す。"
    },
@@ -221,8 +221,8 @@
     "exponents": [
      "Colleague A: Maybe we could ask the new people to present something.\nYou (to the group): I like that — and if each of them picks one thing they learned in their first month, it stays short and it's useful for us too."
     ],
-    "scene": "グループの話し合い。他の人の考えや意見が出ている。",
-    "howwell": "発展させ量る ── 他の人の考えや意見を、さらに発展させる。自分の案を出すのでなく、出ている案を伸ばす。",
+    "受けるもの": "グループの話し合い。他の人の考えや意見が出ている。",
+    "渡すもの": "発展させ量る ── 他の人の考えや意見を、さらに発展させる。自分の案を出すのでなく、出ている案を伸ばす。",
     "l1": "",
     "delta": "ここから、自分の言葉が他人の考えに手を加える。B1までの段が、出す・示す・確かめる・尋ねる・整理すると、自分と他人の考えを別々に扱っていたのに対して、B2の三段は他人の考えに直接働きかける。"
    },
@@ -235,8 +235,8 @@
     "exponents": [
      "Chair: Any other ideas?\nYou (to the group): Here's my suggestion: we move the deadline a week. Anna, from the client's side, how would that look? Tom, does it cause you a problem on the delivery side?"
     ],
-    "scene": "グループの話し合い。自分の考えを出す番。",
-    "howwell": "尋ねる ── 自分の考えをグループに示し、他の人がそれぞれの立場から反応できるような問いを添える。出すと尋ねるが一つになる段。",
+    "受けるもの": "グループの話し合い。自分の考えを出す番。",
+    "渡すもの": "尋ねる ── 自分の考えをグループに示し、他の人がそれぞれの立場から反応できるような問いを添える。出すと尋ねるが一つになる段。",
     "l1": "",
     "delta": "出す（No.955・954）と尋ねる（No.950）が一つの発話で立つ。反応を求める相手を一人ずつ、その人の立場で指名するのが、A1の「どう思うか」との違い。"
    },
@@ -249,8 +249,8 @@
     "exponents": [
      "Group member: We can't agree on the date.\nYou (to the group): The case for June is the weather and the price; the case for September is that more people can come. If more people is what matters, September — but we book now, while it's still cheap."
     ],
-    "scene": "グループの話し合い。意見が二つに割れている。",
-    "howwell": "発展させ量る ── 問題の二つの側を考え、賛否の論拠を出し、解決か妥協を提案する。割れた意見を自分の言葉で並べたうえで、一歩先へ出す。",
+    "受けるもの": "グループの話し合い。意見が二つに割れている。",
+    "渡すもの": "発展させ量る ── 問題の二つの側を考え、賛否の論拠を出し、解決か妥協を提案する。割れた意見を自分の言葉で並べたうえで、一歩先へ出す。",
     "l1": "日本語の話し合いでは、割れた意見を「どちらにも一理ある」「賛否両論ありますが」と並べて締めるのが礼にかなった形で、その型を持ち込むと、*Both sides have a point.* で止まり、解決か妥協を提案するという段の課題に届かない。英語ではこの段で、論拠を両側で並べたあとに、どちらに、どういう形で、と言い切るところまでが求められる。",
     "delta": "他人の考えを伸ばす段（No.945）の隣に、割れた考えを量る段。「論の提示」の章のB2（No.280＝利点と欠点を挙げて見解を説明する）と同じ組み立てが、ここでは話し合いをまとめるために立つ。"
    },
@@ -263,8 +263,8 @@
     "exponents": [
      "Colleague B: … so the price is the thing.\nYou (to the group): Before we go on — the real issue isn't the price, it's the timeline. Two things we have to keep in mind: the client's launch date, and that half the team is away in August."
     ],
-    "scene": "複雑な作業の話し合い。論点が複数あり、どれが主かが見えにくい。",
-    "howwell": "整理する ── 複雑な作業で解決すべき主な論点と、考慮すべき重要な側面を際立たせる。何が主で何が従かを、自分の言葉で立てる。",
+    "受けるもの": "複雑な作業の話し合い。論点が複数あり、どれが主かが見えにくい。",
+    "渡すもの": "整理する ── 複雑な作業で解決すべき主な論点と、考慮すべき重要な側面を際立たせる。何が主で何が従かを、自分の言葉で立てる。",
     "l1": "",
     "delta": "枠を立てる段（No.948）の、複雑な作業への拡張。率直な作業では的と論点が一つだったものが、ここでは複数の論点から主を選び出す。"
    },
@@ -277,8 +277,8 @@
     "exponents": [
      "Group member: The smaller venue is cheaper, but it only takes forty.\nYou (to the group): So if we go with the smaller venue, we'd need two sessions. I could take the morning one. And we should tell the client this week, not after the booking."
     ],
-    "scene": "グループでの決定と問題解決。考えが共同で作られていく。",
-    "howwell": "発展させ量る ── 考えを出し、共に発展させ、細部を説明し、次に取る行動を提案して、共同の決定と問題解決に寄与する。考えを出すところから行動の提案まで、一続きで。",
+    "受けるもの": "グループでの決定と問題解決。考えが共同で作られていく。",
+    "渡すもの": "発展させ量る ── 考えを出し、共に発展させ、細部を説明し、次に取る行動を提案して、共同の決定と問題解決に寄与する。考えを出すところから行動の提案まで、一続きで。",
     "l1": "",
     "delta": "伸ばす（No.945）と量る（No.947）が、決定と行動の提案まで一続きになる。B2+の三段はどれも、話し合いを決定へ運ぶ段。"
    },
@@ -291,8 +291,8 @@
     "exponents": [
      "Chair: We've been going round for a while.\nYou (to the group): Let me pull this together. Anna wants June for the price; Tom and Lee want September for attendance; nobody's against the smaller venue. So the only open question is the month — and the price difference is about three hundred."
     ],
-    "scene": "グループの話し合い。発言が積み上がり、整理が要る。",
-    "howwell": "整理する ── 他の人の発言を報告し、要約し、敷衍し、異なる見解を比較検討して、話し合いの組み立てを助ける。言われたことを自分の言葉で並べ直す段。",
+    "受けるもの": "グループの話し合い。発言が積み上がり、整理が要る。",
+    "渡すもの": "整理する ── 他の人の発言を報告し、要約し、敷衍し、異なる見解を比較検討して、話し合いの組み立てを助ける。言われたことを自分の言葉で並べ直す段。",
     "l1": "日本語では他人の発言を「田中さんは〜とおっしゃっていました。鈴木さんは〜と言っていました」と一人ずつ順に並べる報告の型が自然で、その型を持ち込むと、要約でなく発言の読み上げになり、比較検討まで届かない（*Mr Tanaka said… Mr Suzuki said… Ms Lee said…*）。英語の要約は立場でまとまる（*Anna wants June; Tom and Lee want September*）── 誰が言ったかではなく、何がいくつ出ているかで並べ直される。",
     "delta": "枠を保つ段（No.949）の、積み上がった発言への拡張。報告・要約・敷衍・比較検討の四つの動詞がここで揃い、C1（No.939）で同じ四つが行動の決定の枠へ移る。"
    },
@@ -305,8 +305,8 @@
     "exponents": [
      "Colleague C: … and that's my third option.\nYou (to the group): OK. We've heard three options. Let me frame the decision: the question is whether we want speed or coverage. If speed, Anna's plan; if coverage, Tom's. Lee's point about the budget applies to both. Can we decide on that basis?"
     ],
-    "scene": "行動の方針を決める話し合い。一人の相手かグループ。",
-    "howwell": "整理する ── 他の人の発言を報告し、要約し、敷衍し、複数の見解を比較検討して、行動の方針を決めるための話し合いの枠を作る。要約が決定の枠になる。",
+    "受けるもの": "行動の方針を決める話し合い。一人の相手かグループ。",
+    "渡すもの": "整理する ── 他の人の発言を報告し、要約し、敷衍し、複数の見解を比較検討して、行動の方針を決めるための話し合いの枠を作る。要約が決定の枠になる。",
     "l1": "",
     "delta": "No.944の四つの動詞が、決定の枠を作るために使われる。B2+が話し合いを整理する段なら、C1は話し合いを決定へ向ける段。"
    },
@@ -319,8 +319,8 @@
     "exponents": [
      "Colleague A: We could outsource the testing.\nYou (to the group): The risk there is control — we'd see problems a week late. The saving is real, though. If we outsource, we need a weekly check built in; otherwise I'd keep it in-house."
     ],
-    "scene": "協働の話し合い。問題、課題、提案が出ている。",
-    "howwell": "発展させ量る ── 問題、課題、提案を評価して、進む道を決める。評価が、提案を取るか落とすかを決める段。",
+    "受けるもの": "協働の話し合い。問題、課題、提案が出ている。",
+    "渡すもの": "発展させ量る ── 問題、課題、提案を評価して、進む道を決める。評価が、提案を取るか落とすかを決める段。",
     "l1": "",
     "delta": "量る（No.947）から評価するへ。賛否の論拠を並べるだけでなく、提案の価値を判断して、進む道を決める。"
    },
@@ -333,8 +333,8 @@
     "exponents": [
      "Colleague A: So we go for the cheaper supplier.\nYou (to Colleague A): That doesn't square with what you said earlier — you wanted delivery by March, and the cheaper one can't do March. Which matters more?"
     ],
-    "scene": "合意に至ろうとしている話し合い。考えの中に食い違いがある。",
-    "howwell": "発展させ量る ── 考えの不整合を際立たせ、合意に至る過程で他の人の考えに異を唱える。合意のために、異を唱える段。",
+    "受けるもの": "合意に至ろうとしている話し合い。考えの中に食い違いがある。",
+    "渡すもの": "発展させ量る ── 考えの不整合を際立たせ、合意に至る過程で他の人の考えに異を唱える。合意のために、異を唱える段。",
     "l1": "日本語では異論を「ちょっと違う気がするのですが」「それはどうでしょうか」と婉曲で留めるのが普通で、その型を持ち込むと *I feel it's a little different…* と曖昧なまま止まり、何が食い違っているかが場に出ない。英語でこの段に求められるのは、食い違いを名指す言葉（*That doesn't square with what you said about March*）で、言い方が穏やかでも中身は言い切られる。",
     "delta": "評価する（No.940）の隣に、異を唱える段。他人の考えへの働きかけの、いちばん強い形。「同意・不同意」の章の不同意が自分の立場を言う段なら、ここでは相手の考えの中の食い違いを指す。"
    },
@@ -347,8 +347,8 @@
     "exponents": [
      "Chair: Can we agree on something today?\nYou (to the group): Let me put the pieces together. Anna's point — cost — and Tom's — coverage — aren't actually in conflict if we take Lee's suggestion of two shorter sessions: cheaper than one long one, and more people can come. Does that work for everyone?"
     ],
-    "scene": "解決か進む道について、合意を作ろうとしている話し合い。",
-    "howwell": "結ぶ ── さまざまな寄与を要約し、評価し、結びつけて、解決か進む道についての合意を助ける。寄与を結ぶことが、この章の終点。",
+    "受けるもの": "解決か進む道について、合意を作ろうとしている話し合い。",
+    "渡すもの": "結ぶ ── さまざまな寄与を要約し、評価し、結びつけて、解決か進む道についての合意を助ける。寄与を結ぶことが、この章の終点。",
     "l1": "",
     "delta": "この章の終点。整理する（要約）・量る（評価）・結ぶ（結びつける）が一つになる。「話し合いの進行役を務める」の章のC2（No.957・958＝役を使い分け、底流を見抜く）が場を導く側の終点なら、こちらは場の一員として考えを結ぶ側の終点。"
    }

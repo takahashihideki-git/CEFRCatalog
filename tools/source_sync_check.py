@@ -23,6 +23,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# 旧範型（凍結、判断(dq)で改名しない）の10列。全数シートの列名は部ごとで（判断(dq)）、差分の表示は行のキーの和集合で見る
 COLS = ["mode", "level", "no", "en", "jp", "exponents", "scene", "howwell", "l1", "delta"]
 
 # 旧範型 .py → (統合JSON, 行為キー)。第0層の4範型と第1周の検証範型5枚。
@@ -90,7 +91,7 @@ for src in sorted(glob.glob(os.path.join(ROOT, "prototypes", "*_full_prototype.p
                         if len(br) != len(sr):
                             ng.append(f"A:{act} 行数 py={len(br)} json={len(sr)}")
                         for i, (b, s) in enumerate(zip(br, sr)):
-                            for c in COLS:
+                            for c in list(dict.fromkeys(list(b) + list(s))):  # 列名は部ごと（判断(dq)）
                                 if b.get(c) != s.get(c):
                                     ng.append(f"A:{act} 行{i}(No.{b.get('no')}) 列{c} が不一致")
                     else:

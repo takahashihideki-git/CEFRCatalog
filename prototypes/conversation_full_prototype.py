@@ -2,7 +2,7 @@
 """第3周-5：会話の開始・維持（5件）の全数シート ── 管理梯子型テンプレートの適用（様式昇格）。
 
 行の集合・mode・例（exponents）は検証範型⑤（verification_phatic.json）から継承する（全数＝検証範型）。
-四欄（scene・howwell・l1・delta）はこのソースの FOUR_FIELDS が持つ ── 用語の言い直しと howwell の
+四欄（場面・もとの howwell〔帳簿の列は判断(dq)で落とした〕・l1・delta）はこのソースの FOUR_FIELDS が持つ ── 用語の言い直しと howwell の
 畳み込み（判断(dk)(dk)補(dl)）は全数シートの側で行い、旧検証範型は凍結のまま触らない。
 DISCUSSION は ladder_templates.json 管理梯子型配分（①管理課題の通し読み ②L1難所
 ③隣接分業 ④口頭書面＋(o) ⑤点検総括）で再構成。旧検証範型は歴史的サンプルとして凍結。
@@ -49,8 +49,8 @@ QUALITY_AXES = {
     "427": ["社会言語的適切さ"],
 }
 
-# 四欄 ── No. → (scene, howwell, l1, delta)。帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。
-# howwell は畳んで空文字（キーは残す。判断(dl)）。
+# 四欄 ── No. → (場面, もとの howwell〔帳簿の列は判断(dq)で落とした。空文字〕, l1, delta)。帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。
+# howwell は畳んで空文字（帳簿の列は判断(dq)で落とした。このソースの組の位置だけ空文字で残る）。
 FOUR_FIELDS = {
     450: ("自国・家族・学校といった、予測のつく定番の話題の会話に参加する。",
           "",
@@ -86,8 +86,8 @@ def build(root="."):
         d = desc[str(no)]
         scene, hw, l1, delta = FOUR_FIELDS[no]
         rows.append({"mode": r["mode"], "level": d["level"], "no": no, "en": d["en"],
-                     "jp": tr[str(no)], "exponents": r["exponents"], "scene": scene,
-                     "howwell": hw, "l1": l1, "delta": delta})
+                     "jp": tr[str(no)], "exponents": r["exponents"], "場面": scene,
+                     "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_,
                   "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}

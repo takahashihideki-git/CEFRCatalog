@@ -46,7 +46,7 @@ SUBTAGS = {
 # モード間並行対（書面側の実装。相手は putting a case。356/277＝同文級・型式標本）
 MODE_PAIRS = {354: [299], 356: [277, 303], 359: [305]}  # written -> [orals]。判断(af)で論証族4対＝書面行が複数の口頭行を受けるn:1（356は討論277と講演303の両方の書面側）
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 366: (
  ["I like my town. It is small, but it is nice. There is a river, and in summer we swim there. Then we eat ice cream by the water. I love summer because we can swim every day."],
  "関心のある身近な主題について、and・because・then のような接続語で文をつないだ簡単なテキストを書く。",
@@ -246,7 +246,7 @@ def build(root="."):
         rows.append({
             "mode": "書面", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "報告と小論（Reports and essays）── 第2柱第四号範型・全数シート",

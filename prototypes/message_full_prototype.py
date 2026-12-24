@@ -10,7 +10,7 @@ SCOPE = '全数（7件。口頭1＋書面6。No.612は判断(v)で採用）'
 TYPE_ = '主張的（assertive）── 人から人へ、内容を損なわずに言葉を運ぶ。下位系＝情報授受系、梯子型＝管理梯子型（管理課題＝中継内容の複雑化、A1〜B2。第3周-5第三陣で確定）'
 ESSENCE = '人から人へ、内容を損なわずに言葉を運ぶ。梯子は中継内容の複雑化と中継の完結性 ── 一行のメモから、電話の受領・確認・伝達のループ、複数の要点、そして複雑な用件へ。'
 
-# 四欄は帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。howwell は畳んで空文字（キーは残す。判断(dl)）。
+# 四欄は帳簿の記法・文体のまま、用語だけを言い直した（判断(dk)補）。howwell は畳んで空文字（帳簿の列は判断(dq)で落とした。このソースの組の位置だけ空文字で残る）。
 ROWS = [
 (662, '書面', ["Shopping. Back at 5 p.m.", "Gone to the bank. Back soon."],
  "どこへ行ったか・何時に戻るかなどの情報を伝える簡単な伝言を残す。",
@@ -93,7 +93,7 @@ def build(root="."):
         _, mode, ex, scene, hw, l1, delta = by_no[no]
         d = desc[str(no)]
         rows.append({"mode": mode, "level": d["level"], "no": no, "en": d["en"], "jp": tr[str(no)],
-                     "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta})
+                     "exponents": ex, "場面": scene, "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_, "essence": ESSENCE,
                   "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}

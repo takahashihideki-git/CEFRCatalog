@@ -31,7 +31,7 @@ SUBTAGS = {
 
 MODE_PAIRS = {}
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 294: (
  ["The store will close at eight o'clock. Thank you.",
   "The next train leaves from Track 3 at ten fifteen. Track 3, ten fifteen."],
@@ -118,7 +118,7 @@ def build(root="."):
         rows.append({
             "mode": "口頭", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "公共アナウンス（Public announcements）── 第2柱第七号範型・全数シート",

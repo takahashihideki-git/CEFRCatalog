@@ -37,7 +37,7 @@ SUBTAGS = {
 # モード間並行対（口頭側の実装。相手は Reports and essays）
 MODE_PAIRS = {270: 364}
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 272: (
  ["This is my pencil case. It is small and blue.",
   "Look. This is a lunch box. It is red and round."],
@@ -182,7 +182,7 @@ def build(root="."):
         rows.append({
             "mode": "口頭", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "情報のまとまった提供（Sustained monologue: giving information）── 第2柱第五号範型・全数シート",

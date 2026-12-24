@@ -23,7 +23,7 @@
            それまで第4部の章はなかったので、過去の値は変わらない）。幅には「第4部の実測型」（書いた第4部の章の平均）を足す。
   - 層     第3部の章について、見出しに「＊No.」を持つ ### ブロック＝段の層、"## 議論" 節＝議論、残り＝章の層。
            例欄は段ブロック内の **例** から欄ラベル（読むもの・聞くもの・見るもの）の手前まで。
-  - 帳簿の名指し  第3部のシートの散文（scene・howwell・l1・delta・discussion）が名指す他行の番号。
+  - 帳簿の名指し  第3部のシートの散文（出会うもの・分かること・l1・delta・discussion ── 列名は判断(dq)で改名、旧 scene・howwell）が名指す他行の番号。
            「No.」なしの番号も拾うので偽陽性（「空欄13」など）が混じる。一覧を目で見てから使う。
 """
 import argparse
@@ -99,7 +99,7 @@ def ledger_refs(sheet_json, own):
     for v in sheet_json.values():
         if isinstance(v, dict) and "rows" in v:
             txt += v.get("discussion", [])
-            txt += [r.get(k, "") for r in v["rows"] for k in ("scene", "howwell", "l1", "delta")]
+            txt += [r.get(k, "") for r in v["rows"] for k in ("出会うもの", "分かること", "受けるもの", "渡すもの", "場面", "組み立て", "l1", "delta")]
     t = " ".join(txt)
     nums = {int(x) for x in re.findall(r"No\.(\d+)", t)}
     nums |= {int(x) for x in re.findall(r"(?<![\d.p])(\d{2,4})(?![\d.]|字|件|行|枚|段|年|分|秒|度|章|本|つ|組)", t)}

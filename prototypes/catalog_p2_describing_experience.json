@@ -83,8 +83,8 @@
      "My name is Ken. I am ten years old. This is my father and my mother.",
      "I am from Japan. I like dogs."
     ],
-    "scene": "事前に準備した上で、簡単な語と定型表現で自分のこと（名前・年齢・家族・国籍）を述べる。",
-    "howwell": "定型表現の正確な再生。語彙範囲は最小。",
+    "場面": "事前に準備した上で、簡単な語と定型表現で自分のこと（名前・年齢・家族・国籍）を述べる。",
+    "組み立て": "定型表現の正確な再生。語彙範囲は最小。",
     "l1": "主語の明示（日本語の無主語文の直訳で動詞から始めない）。be動詞の脱落（×I ten years old）。「準備できること」が条件 ── 暗記した定型句の束でよい。",
     "delta": "構築梯子の起点：準備した定型句・孤立句。自己提示糸の最下段（第1柱「自己に関する情報提供」の帳簿と地続き）。"
    },
@@ -98,8 +98,8 @@
      "I am happy!",
      "I am tired."
     ],
-    "scene": "身体言語（表情・身ぶり）を添えて、happy / tired のような簡単な形容詞で今の気持ちを表す。",
-    "howwell": "基本感情形容詞の正確な使用。伝達の大半は身体言語が担う。",
+    "場面": "身体言語（表情・身ぶり）を添えて、happy / tired のような簡単な形容詞で今の気持ちを表す。",
+    "組み立て": "基本感情形容詞の正確な使用。伝達の大半は身体言語が担う。",
     "l1": "感情の言語化を身体言語に外注しすぎない ── 語彙が1語でも「言う」こと自体が課題。-ed/-ing の区別はまだ射程外（第1柱・感情の表出の下段と同域）。",
     "delta": "感情・評価糸の起点。定型句一つ＋非言語 ── 談話の組み立て以前の粒。"
    },
@@ -112,8 +112,8 @@
     "exponents": [
      "I am Ken. I am a student. I live in a small town. I play tennis after school."
     ],
-    "scene": "自分のこと・していること・住んでいる所を述べる。",
-    "howwell": "単文の正確さ（語順・be動詞・一般動詞の現在形）。",
+    "場面": "自分のこと・していること・住んでいる所を述べる。",
+    "組み立て": "単文の正確さ（語順・be動詞・一般動詞の現在形）。",
     "l1": "単文を並べる勇気 ── 複文を作ろうとして止まるより、短い文を積む。三単現・冠詞（a student）の脱落に注意。",
     "delta": "Pre-A1（準備した定型句）→ 準備なしで言える単文へ。まだ孤立文の並置で、接続はない。"
    },
@@ -126,8 +126,8 @@
     "exponents": [
      "I get up at seven. I eat breakfast with my family. I go to school by bus. In the evening, I watch TV and do my homework."
     ],
-    "scene": "事前に準備した上で、簡単な語と基本句を使い、日常生活の簡単な様相を一連の単文で描写する。",
-    "howwell": "単文の連なり（series of simple sentences）。時間表現（at seven / in the evening）。",
+    "場面": "事前に準備した上で、簡単な語と基本句を使い、日常生活の簡単な様相を一連の単文で描写する。",
+    "組み立て": "単文の連なり（series of simple sentences）。時間表現（at seven / in the evening）。",
     "l1": "習慣の現在形を過去形と混ぜない。日本語の「〜て、〜て」連鎖を and で全部つながず、文を切る。前置詞（by bus / at seven）の選択。",
     "delta": "孤立文（258）→「一連の」単文へ ── 連なりの最初の一段。接続詞はまだ and 程度。静的描写糸（日常の様相）の起点。"
    },
@@ -140,8 +140,8 @@
     "exponents": [
      "There are four people in my family: my father, my mother, my sister and me. We live in a small flat near the station. I finished school two years ago, and now I work at a hotel."
     ],
-    "scene": "家族・住環境・学歴・現在または直近の仕事を描写する。",
-    "howwell": "There is/are 構文。過去形と現在形の使い分け（finished / work）。",
+    "場面": "家族・住環境・学歴・現在または直近の仕事を描写する。",
+    "組み立て": "There is/are 構文。過去形と現在形の使い分け（finished / work）。",
     "l1": "家族構成は There are X people in my family が定型（×My family is four people）。「実家」「就職する」など日本語の制度語彙を直訳しない（work at 〜で足りる）。",
     "delta": "自己提示糸：名前・年齢（260/258）→ 境遇の描写へ話題領域が拡張。モード間並行対：Creative writing No.342（書面）とほぼ同文言 ── 同一課題の口頭・書面並行の証拠。（モード間並行対：Creative writing No.342）"
    },
@@ -156,8 +156,8 @@
      "Our town is quiet. It has a big park and an old bridge. I like walking there.",
      "I have a small blue bike. It is old, but I like it very much."
     ],
-    "scene": "人・場所・持ち物を簡単な言葉で描写する。",
-    "howwell": "形容詞の選択と位置。has / there is の使い分け。",
+    "場面": "人・場所・持ち物を簡単な言葉で描写する。",
+    "組み立て": "形容詞の選択と位置。has / there is の使い分け。",
     "l1": "英語に特徴的な名詞の取り扱いが描写で一斉に顕在化する。とくに冠詞の使い分け ── 初出の物に the を置く（×It has the big park）。持ち物の描写では所有の型（I have a 〜）が入口になる。",
     "delta": "静的描写糸：日常の様相（259）→ 対象別の描写（人・場所・物）へ。まだ simple terms ── 解像度でなく対象の幅が広がる段。"
    },
@@ -170,8 +170,8 @@
     "exponents": [
      "I am good at cooking. I make dinner every day, and my curry is famous in my family. But I am not good at sports — I can't run fast."
     ],
-    "scene": "得意なこと・不得意なこと（スポーツ・ゲーム・技能・科目など）を述べる。",
-    "howwell": "be good at + 動名詞。can / can't による能力の言い換え。",
+    "場面": "得意なこと・不得意なこと（スポーツ・ゲーム・技能・科目など）を述べる。",
+    "組み立て": "be good at + 動名詞。can / can't による能力の言い換え。",
     "l1": "「〜が苦手」を weak で直訳しない（not good at が自然）。謙遜の定型（「大したことないですが」）を前置きしない ── 英語の自己提示は直叙が基本。",
     "delta": "自己提示糸：境遇（254）→ 能力の自己評価へ。評価の芽（good at）が入るが、対象は自分に限られる ── 好悪の説明（253）への前段。"
    },
@@ -184,8 +184,8 @@
     "exponents": [
      "This weekend I am going to visit my grandmother. On Saturday we are going to make lunch together. On Sunday I am going to watch a movie with my friends."
     ],
-    "scene": "週末や休暇に何をする予定かを短く描写する。",
-    "howwell": "be going to による予定の表現。曜日・時の副詞句の前置。",
+    "場面": "週末や休暇に何をする予定かを短く描写する。",
+    "組み立て": "be going to による予定の表現。曜日・時の副詞句の前置。",
     "l1": "予定は be going to / 現在進行形 ── will の乱発（その場の決定の含み）と区別。日本語の「〜するつもり」を毎文 think で訳さない。",
     "delta": "語り糸の起点（未来方向）：時間軸に沿って出来事を並べる最初の形。過去の語り（248〜）と対をなす。"
    },
@@ -198,8 +198,8 @@
     "exponents": [
      "Last Sunday we went to the sea. First, we swam for an hour. Then we had lunch on the beach. After that, we played volleyball. Finally, we watched the sun go down. It was a great day."
     ],
-    "scene": "物語を語る、または何かを簡単な列挙（list of points）で描写する。",
-    "howwell": "列挙の談話標識（First / Then / After that / Finally）。過去形の一貫。",
+    "場面": "物語を語る、または何かを簡単な列挙（list of points）で描写する。",
+    "組み立て": "列挙の談話標識（First / Then / After that / Finally）。過去形の一貫。",
     "l1": "「〜て、〜て、〜て」の連鎖を談話標識に置き換える ── 列挙は接続詞でなく標識で刻む。過去の語りに現在形（歴史的現在）を混ぜない。締めの一文（It was a great day）で閉じる習慣。",
     "delta": "構築梯子の要の一段：単文の連なり（A2）→ **列挙（list of points）**へ。出来事が順序を持ち、標識で構造化される。語り糸が過去方向に立つ。"
    },
@@ -212,8 +212,8 @@
     "exponents": [
      "I work in a small office near my house. The people there are friendly, and we often eat lunch together. Next to our building there is a park. When it is sunny, I read there after lunch."
     ],
-    "scene": "身の回りの環境の日常的な様相（人・場所・仕事や学業の経験など）を描写する。",
-    "howwell": "空間表現（near / next to）。when 節による条件・習慣の接続。",
+    "場面": "身の回りの環境の日常的な様相（人・場所・仕事や学業の経験など）を描写する。",
+    "組み立て": "空間表現（near / next to）。when 節による条件・習慣の接続。",
     "l1": "場所の描写は「近くに〜がある」＝ there is 構文へ。日本語の「職場の人」を coworker と訳そうとして止まらない（the people there で足りる）。",
     "delta": "静的描写糸：対象別の描写（255）→ 環境のまとまった描写へ。文どうしが場所・習慣で緩やかにつながり始める。モード間並行対：Creative writing No.339（書面・linked sentences）。（モード間並行対：Creative writing No.339）"
    },
@@ -226,8 +226,8 @@
     "exponents": [
      "We had a festival at our school last week. Many families came. We sang songs, played games and sold food. Everyone had a good time."
     ],
-    "scene": "出来事や活動について、短い基本的な描写をする。",
-    "howwell": "過去形の並列。and による動詞句の列挙。",
+    "場面": "出来事や活動について、短い基本的な描写をする。",
+    "組み立て": "過去形の並列。and による動詞句の列挙。",
     "l1": "出来事の報告は「いつ・どこで」を先に置く（last week / at our school）。動詞の過去形（sang / sold）の不規則変化がまとめて顕在化する帯。",
     "delta": "語り糸：列挙の型（248）を、自分の体験でない出来事（行事）にも適用 ── 語る対象の一般化。モード間並行対：Creative writing No.340。（モード間並行対：Creative writing No.340）"
    },
@@ -240,8 +240,8 @@
     "exponents": [
      "I usually run in the morning before work — it wakes me up. Last year I ran in a small race for the first time. Next spring I want to try a longer one, so I am training three times a week."
     ],
-    "scene": "計画・取り決め・習慣・日課・過去の活動・個人的経験を描写する。",
-    "howwell": "習慣（現在形）・過去・予定の三時制の混在管理。頻度表現。",
+    "場面": "計画・取り決め・習慣・日課・過去の活動・個人的経験を描写する。",
+    "組み立て": "習慣（現在形）・過去・予定の三時制の混在管理。頻度表現。",
     "l1": "一つの談話の中で時制を切り替える最初の課題 ── 習慣は現在形、済んだことは過去形、これからは want to / be going to。日本語は時制標識が薄いため、切り替えの合図（usually / last year / next spring）を言語側で明示する。",
     "delta": "語り糸：単一の出来事（248/250）→ 習慣・過去・計画をまたぐ時間の幅へ。三時制の管理が「組み立て」の課題として初めて立つ。"
    },
@@ -254,8 +254,8 @@
     "exponents": [
      "My new phone is bigger than my old one, and it is much faster. But the old one was easier to use, and the battery was better. I still keep it in my desk."
     ],
-    "scene": "簡単な描写の言葉で、物や持ち物について短く述べ、比較する。",
-    "howwell": "比較級（bigger than / easier）。one による名詞の言い換え。",
+    "場面": "簡単な描写の言葉で、物や持ち物について短く述べ、比較する。",
+    "組み立て": "比較級（bigger than / easier）。one による名詞の言い換え。",
     "l1": "比較は「AよりB」の語順転倒（B is 比較級 than A）を体で覚える。than の後の省略（my old one）。「〜のほうが」を more で全部作らない（一音節は -er）。",
     "delta": "静的描写糸に**比較**が加わる ── 第1柱で「比較の三つ巴蝶番」（提案467・意見473・問題説明511）をなした課題の、第2柱側の最下段。描写が評価の入口になる。"
    },
@@ -268,8 +268,8 @@
     "exponents": [
      "I like this cafe because the coffee is good and the music is quiet. I can read here for hours. But I don't like the chairs — they are hard, and my back hurts after an hour."
     ],
-    "scene": "何かについて、どこが好きか・嫌いかを説明する。",
-    "howwell": "because による理由接続。好悪＋根拠の対。",
+    "場面": "何かについて、どこが好きか・嫌いかを説明する。",
+    "組み立て": "because による理由接続。好悪＋根拠の対。",
     "l1": "like の目的語落ち（×I like.）に注意。理由を「なんとなく」で止めず一つ言い切る ── because 節一つで足りる。好悪の直言は失礼ではない（対象が物・場所なら緩衝は不要）。",
     "delta": "感情・評価糸：気持ちの表出（261）→ **好悪の説明**へ。第1柱「意見・見解の表明」評価相（No.480/448、A1〜A2）と同域の課題が、産出側では理由つきの短い談話として現れる ── 柱間の相互参照点。"
    },
@@ -282,8 +282,8 @@
     "exponents": [
      "I have played the guitar for five years. I practice at night, after everyone goes to bed, so I play quietly. My guitar was cheap, but it has a warm, soft sound. For me, playing is not about being good — it is the easiest way to forget a busy day."
     ],
-    "scene": "関心分野のさまざまな身近な主題について、率直な描写をする。",
-    "howwell": "現在完了（継続）。理由・対比の接続（so / but）。話題の展開。",
+    "場面": "関心分野のさまざまな身近な主題について、率直な描写をする。",
+    "組み立て": "現在完了（継続）。理由・対比の接続（so / but）。話題の展開。",
     "l1": "「5年やっています」＝現在完了 for が最初の山。趣味の説明で「下手ですが」と謙遜から入らない ── 事実＋自分にとっての意味の順で組む。",
     "delta": "静的描写糸：simple terms（A2帯）→ 率直だが**まとまった**描写へ。文が理由・対比で有機的につながり、最後に一言の意味づけが芽生える（238への遠い前段）。モード間並行対：Creative writing No.335。（モード間並行対：Creative writing No.335）"
    },
@@ -296,8 +296,8 @@
     "exponents": [
      "Let me tell you about my trip last autumn. First, we took an early train to the mountains. Then we walked for about three hours to a small lake. We had lunch there, and the water was so clear that we could see the fish. On the way back, it started to rain, so we ran to a little shop and drank hot tea. Finally, we caught the last bus home, wet but happy."
     ],
-    "scene": "関心分野の主題について、論点を直線的に並べる形（linear sequence of points)で、かなり流暢に率直な叙述・描写を続ける。",
-    "howwell": "流暢さ（本スケールで唯一 fluently が明記される行）。線形連鎖の維持。so 〜 that 構文。",
+    "場面": "関心分野の主題について、論点を直線的に並べる形（linear sequence of points)で、かなり流暢に率直な叙述・描写を続ける。",
+    "組み立て": "流暢さ（本スケールで唯一 fluently が明記される行）。線形連鎖の維持。so 〜 that 構文。",
     "l1": "止まらずに続けることが課題 ── 完璧な文より流れ。冒頭の予告（Let me tell you about 〜）で聞き手に枠を渡す。日本語の相槌待ちの語り（聞き手と共同構築する語り）から、一人で運ぶ monologue への転換点。",
     "delta": "構築梯子の要の一段：列挙（list, 248）→ **線形連鎖（linear sequence）**へ。点の並びが線になり、流暢さの要件が加わる。口頭固有の課題（時間拘束の中で結束を保つ）が最も裸で現れる行。"
    },
@@ -310,8 +310,8 @@
     "exponents": [
      "Last month I gave my first presentation at work. Before it, I was really nervous — my hands were shaking, and I could not remember my first line. But when people started to nod, I felt calmer. In the end, my boss said it was clear and well prepared. I felt proud, and most of all, I felt glad that I did not run away from it."
     ],
-    "scene": "経験について詳しく語り、気持ちや反応を描写する。",
-    "howwell": "叙述の正確さ（感情の解像度）。出来事と内面の交互織り。",
+    "場面": "経験について詳しく語り、気持ちや反応を描写する。",
+    "組み立て": "叙述の正確さ（感情の解像度）。出来事と内面の交互織り。",
     "l1": "出来事だけ語って感情を落とさない ── 日本語の語りは評価・感情を聞き手の推論に委ねがちだが、英語の語りは evaluation（どう感じたか）を明示する節を要求する。感情語彙を very+基本語に潰さない（nervous / calm / proud / glad の使い分け ── 第1柱・感情の表出B1帯と同じ課題）。",
     "delta": "感情・評価糸（副タグ＝語り）：好悪の説明（253）→ 語り糸の出来事の連鎖（241）に感情・反応を重ねる**二重線**へ。detailed の中身は情報量でなく内面の解像度。モード間並行対：Creative writing No.336。第1柱・感情の表出（叙述解像度の梯子）との柱間接続点。（モード間並行対：Creative writing No.336）"
    },
@@ -324,8 +324,8 @@
     "exponents": [
      "Something strange happened on my way home yesterday. The bus stopped very suddenly, and some bags fell from the seats. A car had turned into our street without looking. Nobody was hurt, but we had to wait for the police for almost an hour. I finally got home at nine, two hours late."
     ],
-    "scene": "予期しない出来事（例：事故）の詳細を語る。",
-    "howwell": "過去完了（had turned）による因果の遡り。出来事の順序再構成。",
+    "場面": "予期しない出来事（例：事故）の詳細を語る。",
+    "組み立て": "過去完了（had turned）による因果の遡り。出来事の順序再構成。",
     "l1": "起きた順でなく「気づいた順」で語るときの時制管理（過去完了で一歩戻る）。「大変でした」で総括して詳細を省かない ── 何がどの順で起きたかを言い切る。",
     "delta": "語り糸：準備できる話題（旅行・行事）→ **準備できない出来事**へ。台本のない語りで線形連鎖（241）を保てるかが試される段。"
    },
@@ -338,8 +338,8 @@
     "exponents": [
      "The film is about an old man who travels across the country to find his brother. On the way, he meets people who slowly change him — a young driver, a singer, a boy with a dog. I expected a sad ending, but the last scene is full of hope. I almost cried, and I thought about the film for days."
     ],
-    "scene": "本や映画の筋を語り、自分の反応を描写する。",
-    "howwell": "プロット再話の現在形規約。関係詞による人物の圧縮描写。",
+    "場面": "本や映画の筋を語り、自分の反応を描写する。",
+    "組み立て": "プロット再話の現在形規約。関係詞による人物の圧縮描写。",
     "l1": "筋の再話は**現在形**が規約（The film is about 〜 / he meets 〜）── 日本語話者は「見た」記憶に引かれて過去形にしがち。あらすじと自分の反応（過去形）の時制の切り替えが山。ネタバレの管理（結末は印象だけ言う）。",
     "delta": "語り糸：自分の経験 → **他者（作品）の物語の再話**へ。語る素材が受容（第3柱：読む・観る）から供給される ── 柱間接続の新形（受容→産出の変換点）。反応の描写は感情・評価糸と交差。"
    },
@@ -352,8 +352,8 @@
     "exponents": [
      "My dream is to open a small bakery in my hometown. I want to get up early, bake bread, and talk with my customers every morning. It will not be easy — I need money and experience. But I am saving now, and I hope I can start in five years."
     ],
-    "scene": "夢・希望・野心を描写する。",
-    "howwell": "to 不定詞による願望の対象化。現実の障害との対比構成。",
+    "場面": "夢・希望・野心を描写する。",
+    "組み立て": "to 不定詞による願望の対象化。現実の障害との対比構成。",
     "l1": "夢を語るのは自慢ではない ── 「いつか〜できたら」の仮定形に逃げず、want to / My dream is to で言い切る。障害（It will not be easy）を添えると現実味が出る、という談話の型。",
     "delta": "語り糸：過去（243）・現在の習慣（251）に続き、**未来・非現実方向**の語りが立つ。257（予定）の一般化＝時間軸が人生スケールへ伸びる。"
    },
@@ -366,8 +366,8 @@
     "exponents": [
      "Imagine one morning nobody in your city can speak. People write notes and draw pictures. The trains still run, the shops still open, but everything is slow and quiet. At first it feels strange, even a little scary. Then something interesting happens: people start to look at each other — really look — for the first time."
     ],
-    "scene": "現実の、または想像上の出来事を描写する。",
-    "howwell": "聞き手の巻き込み（Imagine 〜）。現在形による仮構の提示。",
+    "場面": "現実の、または想像上の出来事を描写する。",
+    "組み立て": "聞き手の巻き込み（Imagine 〜）。現在形による仮構の提示。",
     "l1": "想像の話は Imagine / Let's say で枠を宣言してから入る ── 枠なしで仮構を始めると聞き手が事実と取り違える。日本語の「〜としたら」を毎文 if で訳さず、枠宣言の後は直叙でよい。",
     "delta": "語り糸：real or imagined ── 現実の語り（243）と想像の語り（245の先）が**同じ組み立て**で扱える段。虚構への通路＝Creative writing（創作固有糸）への窓口。"
    },
@@ -380,8 +380,8 @@
     "exponents": [
      "Once there was a young fisherman who lived by the sea. Every day he caught just enough fish for his family. One evening he found a gold bottle in his net, and a voice inside said, 'You have one wish.' The fisherman thought for a long time. Then he smiled and said, 'I wish for tomorrow to be like today.'"
     ],
-    "scene": "物語を語る。",
-    "howwell": "物語の定型（Once there was 〜）。直接話法の導入。結末の効き。",
+    "場面": "物語を語る。",
+    "組み立て": "物語の定型（Once there was 〜）。直接話法の導入。結末の効き。",
     "l1": "Once there was / One evening という物語の開始定型を持つ ── 日本語の「昔々」に相当する在庫。会話文（direct speech）の導入で語りに声が入る。オチを説明しない（結末の意味は聞き手に渡す ── ここでは推論委任が正しい側に働く）。",
     "delta": "語り糸の自立点：素材（経験・作品・想像）から独立に**「物語る」という行為そのもの**が can-do になる。モード間並行対の型式標本：Creative writing No.338と**完全同文** ── 語りが mode を選ばないことの帳簿上の証拠。（モード間並行対：Creative writing No.338）"
    },
@@ -394,8 +394,8 @@
     "exponents": [
      "Finishing the race made me really happy — but not because of my time. In the middle of it, I almost stopped. My legs hurt, and I could not see the end. When I finally crossed the line, I understood something: I am stronger than I thought. That is why this race means so much to me."
     ],
-    "scene": "経験したことについての気持ちをはっきり表現し、その気持ちの理由を説明する。",
-    "howwell": "感情＋理由の明示的接続（That is why 〜）。not because A but B の焦点化。",
+    "場面": "経験したことについての気持ちをはっきり表現し、その気持ちの理由を説明する。",
+    "組み立て": "感情＋理由の明示的接続（That is why 〜）。not because A but B の焦点化。",
     "l1": "「感動しました」で止めない ── 何が・なぜそう感じさせたかを because / That is why で言語化する。理由の言語化は日本語では野暮になりうるが、英語の語りでは誠実さとして働く（推論委任の逆転が起きる帯）。",
     "delta": "感情・評価糸：気持ちの描写（242）→ **気持ちの理由の説明**へ。evaluation が語りの付属物から主役になる ── 238（意味づけ）への直接の前段。"
    },
@@ -408,8 +408,8 @@
     "exponents": [
      "Photography is my hobby, and what interests me most is how light changes a city. In the early morning, the streets look soft and almost private, and long shadows give ordinary buildings real character. By noon, the same corner can look flat and crowded. That is why I keep returning to one place: the subject never changes, but the picture never repeats itself."
     ],
-    "scene": "関心分野に関わる幅広い主題について、明快で詳細な描写をする。",
-    "howwell": "話題の展開（一つの観点で談話を貫く）。語彙範囲（描写の解像度）。",
+    "場面": "関心分野に関わる幅広い主題について、明快で詳細な描写をする。",
+    "組み立て": "話題の展開（一つの観点で談話を貫く）。語彙範囲（描写の解像度）。",
     "l1": "detailed は「長い」ではなく「観点が通っている」── 一つの主張（光が街を変える）に細部を従える組み立て。形容詞の解像度（soft / flat / crowded）を上げ、good / nice への潰れを避ける。",
     "delta": "静的描写糸：率直な描写（240）→ **明快で詳細な描写**へ。wide range（主題の幅）と観点の一貫が同時に要求される。モード間並行対：Creative writing No.331。この帯から糸の区別が薄れ始める（描写と語りが観点の下で合流）。（モード間並行対：Creative writing No.331）"
    },
@@ -422,8 +422,8 @@
     "exponents": [
      "Moving abroad at twenty-five changed the direction of my life. At the time, it simply felt like an adventure. Looking back, it was the year I learned to live with uncertainty. Small daily battles — opening a bank account, making my first phone call in English — taught me more about myself than any success has. That year did not just give me memories; it gave me a way of facing the unknown."
     ],
-    "scene": "出来事や経験の個人的な意味を詳しく描写する。",
-    "howwell": "叙述の正確さ（意味づけの言語化）。時間の二視点（At the time / Looking back）。",
+    "場面": "出来事や経験の個人的な意味を詳しく描写する。",
+    "組み立て": "叙述の正確さ（意味づけの言語化）。時間の二視点（At the time / Looking back）。",
     "l1": "経験を教訓へ言語化する型（It taught me 〜 / It gave me 〜）を持つ ── 日本語の「いい経験になりました」という総括定型のままでは意味の中身が空く。当時の視点と現在の視点を往復させる時制管理。",
     "delta": "感情・評価糸の最上段：理由の説明（239）→ **人生の中での意味づけ（personal significance）**へ。構築梯子の「意味づけ」段の型式標本。語りの素材が同じでも、この段だけが経験を再解釈する。431（第1柱・感情の表出 B2）と同文級の柱間再掲 ── 度合いの刻みと個人的意味の際立たせが、応酬の表出と独話の語りの両帳簿に立つ（相互参照、判断(ai)）。"
    },
@@ -436,8 +436,8 @@
     "exponents": [
      "The slow decline of local shopping streets is usually blamed on online stores, but the reality is more complicated. Rents rise while the population ages; the owners' children move away and choose other careers; and the customers who say they love the old shops quietly buy elsewhere. Any one of these pressures might be survivable. Together, they form a silent weight that empties one shop after another."
     ],
-    "scene": "複雑な主題について、明快で詳細な描写をする。",
-    "howwell": "複数要因の並列と統合。セミコロンによる列挙の高密度化（口頭では休止・列挙イントネーション）。",
+    "場面": "複雑な主題について、明快で詳細な描写をする。",
+    "組み立て": "複数要因の並列と統合。セミコロンによる列挙の高密度化（口頭では休止・列挙イントネーション）。",
     "l1": "複雑さを「難しい語彙」で出さない ── 要因を並べ、最後に一段抽象して束ねる（Together, they form 〜）という組み立てで出す。通説の提示→反転（usually blamed on 〜, but）という開き方の型。",
     "delta": "静的描写糸の最上段：主題が身近（240）→幅広（237）→**複雑**へ。描写対象が具体物から構造（複数要因の絡み）になり、統合（236）の一歩手前に立つ。"
    },
@@ -450,8 +450,8 @@
     "exponents": [
      "Let me describe how our town changed after the factory closed — in three stages. First, the economic stage: jobs disappeared, and young families moved away. Second, the social stage: the summer festival lost its volunteers, and the school lost a whole class. But there is a third stage, which visitors rarely notice: empty buildings slowly turned into studios and cafes, and newcomers arrived with unfamiliar ideas. So the closing of the factory was an ending — but it was also, unexpectedly, a beginning."
     ],
-    "scene": "下位テーマを組み込み、特定の点を展開し、適切な結論で締めくくる、入念な叙述・描写をする。",
-    "howwell": "構造の予告（in three stages）。下位テーマの明示的分節。結論の締め（So 〜）。",
+    "場面": "下位テーマを組み込み、特定の点を展開し、適切な結論で締めくくる、入念な叙述・描写をする。",
+    "組み立て": "構造の予告（in three stages）。下位テーマの明示的分節。結論の締め（So 〜）。",
     "l1": "構造を**先に宣言**する（in three stages / First... Second...）── 日本語の「聞けば分かる」構成から、予告で聞き手の地図を先に渡す構成へ。結論は要約でなく再解釈（ending でもあり beginning でもある）で締める。",
     "delta": "統合糸：糸ごとの梯子がここで合流し、**下位テーマの統合＋結論の締め**という組み立てそのものが can-do になる。総括系No.227（C1）と同文言域 ── (a)裁定の「束の再記述」の束ねられる側。"
    },
@@ -464,8 +464,8 @@
     "exponents": [
      "My grandmother's kitchen was a small country with its own laws. Time moved differently there: it was measured not in minutes but in the colour of onions in the pan. She never opened a recipe book; she read the food the way sailors read the sky. And when the lid finally came off, the steam carried the whole history of our family into the room."
     ],
-    "scene": "明快でよどみなく流れる、入念で、しばしば記憶に残る描写をする。",
-    "howwell": "文体（比喩・リズム）。流暢さと構成の完全な自動化。聞き手への効果。",
+    "場面": "明快でよどみなく流れる、入念で、しばしば記憶に残る描写をする。",
+    "組み立て": "文体（比喩・リズム）。流暢さと構成の完全な自動化。聞き手への効果。",
     "l1": "memorable は装飾でなく**像の一貫**（台所＝国、料理＝航海という見立てを最後まで通す）。比喩の混在（mixed metaphor）が最上段の落とし穴。ここまで来ると誤りでなく効果が評価軸になる ── how well の語彙では測り切れない段。",
     "delta": "構築梯子の終点：統合（236）→ **聞き手の記憶に残る効果**へ。can-do の記述が品質語彙（clear, smoothly flowing, memorable）とほぼ一体化する ── 梯子の上端が横串（一貫性・流暢さ）へ溶ける現象（第1柱C2帯と同型）。"
    }

@@ -36,7 +36,7 @@ SUBTAGS = {
 # モード間並行対（口頭側の実装。相手は Reports and essays。277/356＝同文級・型式標本）
 MODE_PAIRS = {277: 356}
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 287: (
  ["I think soccer is the best sport. It is fun, and everyone can play it.",
   "School should start later. We are very tired in the morning. Sorry... please wait... I mean, sleep is important for students."],
@@ -194,7 +194,7 @@ def build(root="."):
         rows.append({
             "mode": "口頭", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "論の提示（Sustained monologue: putting a case）── 第2柱第三号範型・全数シート",

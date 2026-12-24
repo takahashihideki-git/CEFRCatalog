@@ -54,7 +54,7 @@ SUBTAGS = {
 # モード間並行対（書面側の実装。相手は Sustained monologue: describing experience。338/247=完全同文・型式標本）
 MODE_PAIRS = {342: 254, 339: 249, 340: 250, 335: 240, 336: 242, 338: 247, 331: 237}
 
-R = {  # no -> (exponents, scene, howwell, l1, delta)
+R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
 346: (
  ["My name is Aki. I live in Osaka. I am a student.",
   "This is Tom. Tom is my cat. He can talk. He likes TV."],
@@ -303,7 +303,7 @@ def build(root="."):
         rows.append({
             "mode": "書面", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
-            "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta,
+            "exponents": ex, "場面": scene, "組み立て": hw, "l1": l1, "delta": delta,
         })
     sheet = {
         "title": "創作の文章（Creative writing）── 第2柱第二号範型・全数シート",

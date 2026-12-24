@@ -41,8 +41,8 @@
      "This is my pencil case. It is small and blue.",
      "Look. This is a lunch box. It is red and round."
     ],
-    "scene": "実物や写真を見せながら、それが何か・どんな形と色かを、準備した短い文で伝える（show and tell）。",
-    "howwell": "基本の物名と色・形の形容詞。This is X.／It is Y. の二文で足り、事前準備が条件句として行に書かれている。",
+    "場面": "実物や写真を見せながら、それが何か・どんな形と色かを、準備した短い文で伝える（show and tell）。",
+    "組み立て": "基本の物名と色・形の形容詞。This is X.／It is Y. の二文で足り、事前準備が条件句として行に書かれている。",
     "l1": "「これは私の筆箱です」を直訳して ×This is a my pencil case としない（限定詞は一つ）。色と形は It is small and blue. と文にする ── 日本語の「小さくて青い」を名詞前に積み上げない。可算名詞の a を落とさない。",
     "delta": "報告糸の起点＝一つの物について「何か・どんなものか」を提示する最小形。支え型条件句（事前準備）に支えられる。物の属性を言う点で叙述族の静的描写（259・A1）と接するが、課題は情報の提示であり主タグは報告に留置（副タグで交差記録）。"
    },
@@ -56,8 +56,8 @@
      "Go straight for two blocks. Then turn right. The station is on your left.",
      "First, go out of the shop. Next, turn left at the bank. Then walk for five minutes."
     ],
-    "scene": "駅・店・学校までの道を、順序を追って口頭で教える。",
-    "howwell": "命令形の連鎖と順序接続語（first / then / next）。一文一動作を守ること。",
+    "場面": "駅・店・学校までの道を、順序を追って口頭で教える。",
+    "組み立て": "命令形の連鎖と順序接続語（first / then / next）。一文一動作を守ること。",
     "l1": "日本語の「〜を行って、〜を曲がって」を長い一文に繋げない ── 英語は一文一動作を then で刻む。「まっすぐ」は straight（×straightly）。turn right / on your left の前置詞を落とさない。",
     "delta": "手順糸の起点。順序接続語（first / then / next）が行の文言に名指しされるが、これは資源の例示であって質フラグではない（書面366「linking sentences with connectors like and, because or then」と同処理、判断(ae)）。第1柱・道案内566（往復の中で道を尋ね・教える）との分業：こちらは独話で順序を組み立てる側（相互参照）。"
    },
@@ -71,8 +71,8 @@
      "The printer on the second floor is not working. It stops after two or three pages, and the screen shows an error.",
      "Take the train to Nakano and change there. Get off at the third stop. The office is five minutes from the north exit."
     ],
-    "scene": "職場や学校で、問題の状況や道順を、事前に整理してひとまとまりで報告する。",
-    "howwell": "事実の正確さと順序。準備があれば細部まで届く（事前準備の条件句が残っている）。",
+    "場面": "職場や学校で、問題の状況や道順を、事前に整理してひとまとまりで報告する。",
+    "組み立て": "事実の正確さと順序。準備があれば細部まで届く（事前準備の条件句が残っている）。",
     "l1": "問題の報告で主語を落とさない ── 日本語の「動かないんです」は The printer is not working. と主語を立てる。事実と推測を混ぜない（It shows an error. と I think it is broken. を分ける）。",
     "delta": "報告糸：一つの物（272）から身近な話題の事実情報へ。第1柱・問題説明598（医療者への症状の申告）と課題を共有するが、こちらは応酬でなく独話の報告（行の移動はせず相互参照）。（モード間並行対：書面 Reports and essays No.364）"
    },
@@ -86,8 +86,8 @@
      "The main point is simple: we have too many meetings. People spend three hours a day in meetings, so they cannot finish their own work.",
      "There are two problems with the plan. First, it costs too much. Second, we do not have enough staff."
     ],
-    "scene": "考えや問題の骨子を、要点として取り出して説明する（会議の切り出し、相談の導入）。",
-    "howwell": "要点の抽出と、ある程度の正確さ（reasonable precision）。細部よりも骨組みが立っていること。",
+    "場面": "考えや問題の骨子を、要点として取り出して説明する（会議の切り出し、相談の導入）。",
+    "組み立て": "要点の抽出と、ある程度の正確さ（reasonable precision）。細部よりも骨組みが立っていること。",
     "l1": "「要点は〜です」を The main point is で先に立てる ── 日本語の「いろいろあるんですけど」から入ると要点が最後に来る。数を先に宣言する（There are two problems.）。",
     "delta": "説明糸の起点＝伝達の精度が独立した課題になる。報告（事実をそのまま渡す）から分岐し、要点を抽出するという操作が加わる。"
    },
@@ -101,8 +101,8 @@
      "First, wash the rice and put it in the cooker. Then add water and press the button. It takes about fifty minutes.",
      "Open the file, click 'share' at the top right, and type the address. Do not forget to press 'send'."
     ],
-    "scene": "やり方を最初から最後まで、詳しい指示とともに説明する（料理・機器の操作・手続き）。",
-    "howwell": "手順の網羅と順序の明示。動作の粒度が揃っていること。",
+    "場面": "やり方を最初から最後まで、詳しい指示とともに説明する（料理・機器の操作・手続き）。",
+    "組み立て": "手順の網羅と順序の明示。動作の粒度が揃っていること。",
     "l1": "丁寧さのために命令形を弱めすぎない ── 手順では Then press the button. のほうが明快。目的語を落とさない（×Then press. ）。時間や分量は数値で言う。",
     "delta": "手順糸：道順（271）から一般の手順へ。段名は detailed instructions。第1柱・指示への応答（受け手側）と対をなす与え手側だが、与える能力の帳簿は第2柱に立つ（明確化の「与える側」＝往復の中間形と同じ分業）。"
    },
@@ -116,8 +116,8 @@
      "The delivery will arrive on Tuesday between nine and eleven. The order number is 4471, and the driver will call you before he arrives.",
      "The course has twelve classes. Each class is ninety minutes, and the fee is thirty thousand yen, including the textbook."
     ],
-    "scene": "数字・条件・手続きを含む詳細な情報を、取り違えが起きないよう確実に伝える。",
-    "howwell": "正確さと確実性（reliably）── 抜けと取り違えが起きないこと。",
+    "場面": "数字・条件・手続きを含む詳細な情報を、取り違えが起きないよう確実に伝える。",
+    "組み立て": "正確さと確実性（reliably）── 抜けと取り違えが起きないこと。",
     "l1": "数値・日時・固有名は一項目一文で言い切る ── 日本語の「〜が、〜で、〜です」の連結をそのまま英語にすると係り先が壊れる。確認を相手任せにせず、こちらから言い切る。",
     "delta": "報告糸：事実の報告（270）から詳細情報の確実な伝達へ。ここで**事前準備の条件句が脱落する**（270→266）── 支え型条件句の脱落＝744→742型の第三族での再現。"
    },
@@ -131,8 +131,8 @@
      "To apply for the card, first fill in the form and attach a copy of your ID. Then take it to the counter on the first floor. The staff check the documents, and the card arrives by post in about two weeks.",
      "The whole process has three stages. You prepare the samples, the machine runs for an hour, and then you record the results."
     ],
-    "scene": "手続きや工程の全体を、明快かつ詳細に記述する（申請・作業工程・実験手順）。",
-    "howwell": "段階の明示と全体像の提示。個々の動作ではなく工程としてのまとまりが立つこと。",
+    "場面": "手続きや工程の全体を、明快かつ詳細に記述する（申請・作業工程・実験手順）。",
+    "組み立て": "段階の明示と全体像の提示。個々の動作ではなく工程としてのまとまりが立つこと。",
     "l1": "全体像を先に置く（To apply for X, there are three steps.）── 日本語の逐次列挙のまま英語にすると終わりが見えない。工程の主語で能動と受動を使い分ける（The staff check ... / The documents are checked ...）。",
     "delta": "手順糸：個々のやり方（269）から工程（procedure）の記述へ。**書面357（複雑な過程の詳細記述）と段差対**（B2→B2+）── 類似度0.661は全比較中の最高値だがレベルが非対称で、判断(ac)(v)「同課題が書面で一段上に置かれる」の第三族での再現（mode_pairs登録）。"
    },
@@ -146,8 +146,8 @@
      "Our standard warranty covers parts and labour for two years. If the unit fails after that, I would recommend the extended plan rather than a repair, because these parts are no longer produced.",
      "The two contracts differ in one important way. The first fixes the price for three years; the second follows the market. For a small team, I would recommend the first."
     ],
-    "scene": "自分の職務に関わることなら何であれ、複雑な情報と助言を相手に合わせて伝える。",
-    "howwell": "情報の複雑さへの対応と、助言としての妥当性。職務範囲の全域（full range）を扱えること。",
+    "場面": "自分の職務に関わることなら何であれ、複雑な情報と助言を相手に合わせて伝える。",
+    "組み立て": "情報の複雑さへの対応と、助言としての妥当性。職務範囲の全域（full range）を扱えること。",
     "l1": "助言は推奨型で言う（I would recommend X）── 日本語の「〜したほうがいいかもしれません」を直訳して条件を重ねると、助言が助言として届かない。事実と推奨を分けて示す（情報 → だから推奨）。",
     "delta": "報告糸の上端＝職務範囲の全域と、助言の付加。第1柱・助言との分業がここで見える ── 助言は中抜き型（判断(x)）でB1+〜C1に独立の行を持たず、この帯では職務情報に付随する形で現れる。560（B1・身近な事柄の助言）と456/483（C2・デリケートな事柄）の中間が、本行に吸収されている。"
    },
@@ -161,8 +161,8 @@
      "Both words are about money coming in, but revenue is what you bill, while cash flow is what actually reaches the account. A company can have high revenue and still run out of cash.",
      "The difference is timing. A guarantee applies from the day of purchase; the insurance starts only after the guarantee ends."
     ],
-    "scene": "似て非なる概念・事物のあいだの細かい違いを、取り違えが起きないように明確に示す。",
-    "howwell": "区別の明示と対比の設計。似ているものほど、共通点を先に置いてから差分を切り出すこと。",
+    "場面": "似て非なる概念・事物のあいだの細かい違いを、取り違えが起きないように明確に示す。",
+    "組み立て": "区別の明示と対比の設計。似ているものほど、共通点を先に置いてから差分を切り出すこと。",
     "l1": "対比の枠を明示する（Both A and B ..., but A ..., while B ...）── 日本語の「〜は〜ですが、〜は〜です」の並置だけでは差分の軸が示されない。差分の軸を名詞で先に言う（The difference is timing.）。",
     "delta": "説明糸の上端＝伝達の精度の最終段。要点の抽出（268）から、酷似するものの弁別へ。叙述族の静的描写C1（235・複雑な主題の詳細な描写）と接するが、こちらは対象の記述ではなく対象間の差分の設計であり、主タグは説明に留置（副タグで交差記録）。"
    },
@@ -176,8 +176,8 @@
      "Before you run the test, check the machine with the empty plate. If the number moves by more than two percent, check it again before you add any samples.",
      "Hand over the project in this order: first the access rights, then the open issues with their owners, and last the contacts on the client side. Do not close your account until the second step is finished."
     ],
-    "scene": "職業・学術の複雑な一連の手順を、実行できる形で指示する（実験手順・業務の引き継ぎ）。",
-    "howwell": "一連（a series）としての順序と条件分岐。専門的な内容でも指示として成立すること。",
+    "場面": "職業・学術の複雑な一連の手順を、実行できる形で指示する（実験手順・業務の引き継ぎ）。",
+    "組み立て": "一連（a series）としての順序と条件分岐。専門的な内容でも指示として成立すること。",
     "l1": "条件分岐は if 節で明示し、前に置く（日本語の「〜の場合は」を後置しない）。禁止・注意は Do not / Make sure で明示する ── 手順書では婉曲表現が誤読される。",
     "delta": "手順糸の上端＝単一の手順（267）から複雑な一連の手順へ。条件分岐が指示の内部に入る点が段の中身。本スケールはC1で打ち止めでC2行を持たず、**上端の横串溶解（234／325／351）が起きない初のスケール**となる。"
    }

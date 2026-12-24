@@ -27,8 +27,7 @@
      "Dear Sir or Madam, I am writing to apply for the part-time job on your website. I have two years of experience in a cafe. I am available at weekends. Yours faithfully, Ken Sato",
      "Please find my CV attached."
     ],
-    "scene": "限られた裏づけ情報を添えて、基本的な応募の手紙を書く。型は頭語・用件の宣言（I am writing to apply for ...）・裏づけ・結語。",
-    "howwell": "",
+    "場面": "限られた裏づけ情報を添えて、基本的な応募の手紙を書く。型は頭語・用件の宣言（I am writing to apply for ...）・裏づけ・結語。",
     "l1": "Dear Sir or Madam ↔ Yours faithfully の対応など、内容より先に手紙の型が評価される ── 型の誤りは内容以前に応募者の信頼を損なう。",
     "delta": "この行為の段はこの一行 ── 公式の手紙の型に従うこと自体が、行為の中身になっている。応募の手紙は、同じ尺度のB2+で、照会・依頼・苦情の手紙と並ぶ公式の通信文として「苦情・クレーム」（No.628）に現れる。志望動機を広げて述べるのは「面接での質問と応答」（No.589）。"
    }

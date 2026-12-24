@@ -38,8 +38,7 @@
      "Do you have this in blue?",
      "Is this size available?"
     ],
-    "scene": "商品・機能の有無について基本的な質問をする。型は Do you have ...? / Is ... available?。",
-    "howwell": "",
+    "場面": "商品・機能の有無について基本的な質問をする。型は Do you have ...? / Is ... available?。",
     "l1": "「〜はありますか」の直訳 Is there ...? でなく、在庫照会は Do you have ...? が標準 ── there is の文と have の文の使い分けの最初の実務。",
     "delta": "梯子の最初の段。問い合わせの最小の形 ── あるかないかで答えが返る質問。"
    },
@@ -53,8 +52,7 @@
      "I am writing about the apartment in your advertisement. Could you tell me more about the heating and the monthly costs?",
      "Is the bike in the photo still for sale?"
     ],
-    "scene": "広告に文書で返信し、関心のある品目についてさらに情報を求める。型は I am writing about ...（何の広告か）＋ Could you tell me more about ...（知りたい点）。",
-    "howwell": "",
+    "場面": "広告に文書で返信し、関心のある品目についてさらに情報を求める。型は I am writing about ...（何の広告か）＋ Could you tell me more about ...（知りたい点）。",
     "l1": "冒頭で何の広告かを明示するのが型 ── 相手は多数の広告を出していて、用件の特定が返事の速さを決める。",
     "delta": "あるかないかの質問（No.706）から、知りたい点の説明を求める照会へ。広告への返信という形で、書面の照会がこの行為に現れる ── 情報を求める基本の手紙そのものは、同じ尺度のB1で「事実情報の授受」（No.640）に現れている。"
    },
@@ -68,8 +66,7 @@
      "We need a two-year rental starting in April. What are the rules if we end it early?",
      "Does the rent include repairs?"
     ],
-    "scene": "賃貸契約など、より複雑なサービスについて要件を述べ、詳細な質問をする。",
-    "howwell": "",
+    "場面": "賃貸契約など、より複雑なサービスについて要件を述べ、詳細な質問をする。",
     "l1": "要件を先に述べる（We need ...）ことで質問が絞れる ── 質問だけを重ねる照会は往復が嵩み、相手の提案も的を外す。",
     "delta": "情報を求めるだけでなく、自分の要件を出して、それに合うかを確かめる ── 条件を交渉する段（「取引（購入・注文）」No.695）の一歩手前。"
    }

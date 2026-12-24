@@ -47,8 +47,8 @@
      "I think soccer is the best sport. It is fun, and everyone can play it.",
      "School should start later. We are very tired in the morning. Sorry... please wait... I mean, sleep is important for students."
     ],
-    "scene": "聞き手が辛抱強く待ってくれる場（教室のディスカッション入門など）で、簡単な言葉で自分の意見をひとまとまり述べる。",
-    "howwell": "I think の枠と理由一文。流暢さは求められない ── 相手の忍耐が条件句として行に書かれている。",
+    "場面": "聞き手が辛抱強く待ってくれる場（教室のディスカッション入門など）で、簡単な言葉で自分の意見をひとまとまり述べる。",
+    "組み立て": "I think の枠と理由一文。流暢さは求められない ── 相手の忍耐が条件句として行に書かれている。",
     "l1": "意見を求められて沈黙しない ── 短くても I think X.＋理由一文で「立場を先に言う」。日本語の「〜と思うんですけど…」の語尾濁しを直訳して文末に立場を吊るさない（think は文頭の枠）。",
     "delta": "論証梯子の起点＝支え型条件句（相手の忍耐）に支えられた意見の直言。第1柱・意見表明の評価相（A1〜A2）と地続きだが、こちらは応酬でなくひとまとまりの提示。"
    },
@@ -62,8 +62,8 @@
      "I like the sea better than the mountains. The sea is more fun. You can swim, and the beach is beautiful.",
      "I prefer trains to buses. Trains are faster, and you can read a book."
     ],
-    "scene": "二つのものを並べて、どちらが好きか・なぜそちらを選ぶかを、直接的な比較で説明する。",
-    "howwell": "比較級の正確な運用（better / more fun / faster）。理由が比較の形を取る最小形。",
+    "場面": "二つのものを並べて、どちらが好きか・なぜそちらを選ぶかを、直接的な比較で説明する。",
+    "組み立て": "比較級の正確な運用（better / more fun / faster）。理由が比較の形を取る最小形。",
     "l1": "「〜のほうが好き」を ×more good としない（better）。比較級は理由の直前に置き、好き→比較→理由の順を崩さない。like A better than B の枠で目的語を落とさない。",
     "delta": "立論（287）に比較という理由の原型が加わる。第1柱の比較蝶番（提案467・意見473・問題説明511）の第2柱側の起点 ── 五者連関へ。好悪・選好は感情・評価（叙述族の糸）との交差（副タグ）。253（叙述・経験の語り A2+）とは包含関係の族間対 ── 好悪の説明が語り（理由つきの短い談話）と立論（主張の最小形）の両下端に立つ（相互参照、判断(ai)）。"
    },
@@ -76,8 +76,8 @@
     "exponents": [
      "I think working part-time is good for students. You can learn about work and money, and you can meet many people."
     ],
-    "scene": "日常生活に関わる主題（仕事・学校・買い物・住まい）について、簡単な表現で意見を述べる。",
-    "howwell": "簡単な表現での意見の言い切り。主題が身近な範囲で安定していること。",
+    "場面": "日常生活に関わる主題（仕事・学校・買い物・住まい）について、簡単な表現で意見を述べる。",
+    "組み立て": "簡単な表現での意見の言い切り。主題が身近な範囲で安定していること。",
     "l1": "主題が広がっても枠は同じ（I think＋理由）── 新しい話題ごとに新しい構文を探さない。「良し悪し」の評価語（good / not good / useful）を直言してよい。",
     "delta": "立論糸：287から条件句（相手の忍耐）が脱落し、日常の主題一般へ ── 支え型条件句の脱落（744→742型）の論証族再現。"
    },
@@ -91,8 +91,8 @@
      "I want to change my job because I need more time with my family.",
      "We chose this hotel because it is near the station and not expensive."
     ],
-    "scene": "意見・計画・行動について、理由や説明を手短に添える。",
-    "howwell": "because 節の正確な接続。理由は一文で足りる（brief が行の設計）。",
+    "場面": "意見・計画・行動について、理由や説明を手短に添える。",
+    "組み立て": "because 節の正確な接続。理由は一文で足りる（brief が行の設計）。",
     "l1": "because 節を独立文にしない（×Because we were hungry. で切る）。理由の後置（主張→because）に慣れる ── 日本語の「〜なので、〜します」の理由先行を直訳しない。",
     "delta": "理由づけ糸の起点：意見だけでなく計画・行動にも because の一文を添える。立論（何を思うか）と理由づけ（なぜか）がここで分業を始める。"
    },
@@ -106,8 +106,8 @@
      "I think she did the right thing. She told the truth, and that was not easy.",
      "I don't agree with his decision, because he didn't ask the team first."
     ],
-    "scene": "誰かがしたことに賛成か否かを述べ、その意見を正当化する理由を挙げる。",
-    "howwell": "賛否の言い切り（right / don't agree）と正当化の一文。評価と理由の接続。",
+    "場面": "誰かがしたことに賛成か否かを述べ、その意見を正当化する理由を挙げる。",
+    "組み立て": "賛否の言い切り（right / don't agree）と正当化の一文。評価と理由の接続。",
     "l1": "人の行動への賛否は評価語（right / fair）を直言してよい ── 婉曲に流すと立場そのものが伝わらない。第1柱・同意不同意との分業：あちらは目の前の相手の発話への応諾管理、こちらは第三者の行動への単独の評価陳述。",
     "delta": "理由づけ糸：対象が事物（284）から他者の行動へ ── 正当化（justify）という語が梯子に初めて入る。"
    },
@@ -120,8 +120,8 @@
     "exponents": [
      "Cars in the city center are a problem. First, the air is bad. Also, the streets are not safe for children. So I think we need fewer cars and more buses. Buses can carry many people, and they are cheaper for everyone."
     ],
-    "scene": "身近な問題について、聞き手がたいてい難なく追える程度のまとまった論を展開する。",
-    "howwell": "談話標識（First / Also / So）による道筋の明示。聞き手の追跡可能性が判定基準。",
+    "場面": "身近な問題について、聞き手がたいてい難なく追える程度のまとまった論を展開する。",
+    "組み立て": "談話標識（First / Also / So）による道筋の明示。聞き手の追跡可能性が判定基準。",
     "l1": "「追える」ことが基準 ── 論点を一つずつ文にし、標識で並べる。日本語の「〜で、〜で、〜だから」の一文連結を切り分ける。結論（So I think）を最後に明示的に置く。",
     "delta": "論構造糸の起点＝「追われる」こと（followed without difficulty）が課題になる。受け手基準の初出 ── 叙述族では上端（memorable・C2）まで現れない基準が、論証族ではB1+で早くも入る。"
    },
@@ -134,8 +134,8 @@
     "exponents": [
      "School uniforms are a good idea for three reasons. First, they are easy in the morning. Second, they are cheaper than buying many clothes. And they make the class feel like one team."
     ],
-    "scene": "身近な話題についての見解を、簡単な理由を並べて正当化する。",
-    "howwell": "理由の列挙（for three reasons / First / Second）。列挙の予告と回収。",
+    "場面": "身近な話題についての見解を、簡単な理由を並べて正当化する。",
+    "組み立て": "理由の列挙（for three reasons / First / Second）。列挙の予告と回収。",
     "l1": "理由の数を先に宣言する（for three reasons）── 日本語では不自然に感じられるほど明示的な予告が、英語の論証では標識として働く。列挙の途中で理由と例の区別を保つ。",
     "delta": "理由づけ糸の上端：単発の because（284）から理由の列挙へ。列挙 list は叙述族背骨のA2+段（248）の装置 ── 同じ装置が論証では一段上（B1+）に現れる。"
    },
@@ -148,8 +148,8 @@
     "exponents": [
      "Remote work helps both workers and companies. Workers save two hours a day — a friend of mine used that time to finish a nursing course. Companies save money on offices. Of course, some meetings need a room, but that is a small part of the week."
     ],
-    "scene": "自分の見解を、補助的な論点と適切な実例である程度の長さに広げ、裏づけながら明確な論を展開する。",
-    "howwell": "主論点と補助論点の階層、実例による裏づけ、譲歩（Of course ... but）の一往復。",
+    "場面": "自分の見解を、補助的な論点と適切な実例である程度の長さに広げ、裏づけながら明確な論を展開する。",
+    "組み立て": "主論点と補助論点の階層、実例による裏づけ、譲歩（Of course ... but）の一往復。",
     "l1": "実例は「友人の話」レベルの具体で足りる ── 統計を持たないと論が張れない、と構えない。譲歩してから返す（Of course X, but Y）の順序 ── 反対材料を先に自分で出すのは日本語の論述でも高級技術だが、英語では B2 の標準装備。",
     "delta": "論構造糸：連鎖（279）と同帯で幅が加わる ── 補助論点と実例による肉づけ。書面354（C1）と同文級だが一段上＝並行対でなく梯子段差（判断(ac)、mode_pairs段差帳簿）。"
    },
@@ -162,8 +162,8 @@
     "exponents": [
      "If we want fewer cars in the center, we need better public transport. Better transport needs money. That money can come from a small charge on cars entering the city. So the charge is not against drivers — it pays for their alternative."
     ],
-    "scene": "前提から結論まで、筋道立った論の連鎖をひとりで組み立てる。",
-    "howwell": "連鎖の無切断（各文が前文を受ける）。前提→帰結の接続詞（If / So）と指示語（That money）の正確さ。",
+    "場面": "前提から結論まで、筋道立った論の連鎖をひとりで組み立てる。",
+    "組み立て": "連鎖の無切断（各文が前文を受ける）。前提→帰結の接続詞（If / So）と指示語（That money）の正確さ。",
     "l1": "連鎖は指示語と反復で綴る（Better transport needs money. That money ...）── 日本語の「それ」の多義に頼らず、名詞句を繰り返して鎖の環を見せる。最後の一文で連鎖全体を意味づける（not against drivers）。",
     "delta": "論構造糸：追跡可能な展開（281）→ 論の連鎖（chain）＝前提から結論への段階的接続そのものが課題化。"
    },
@@ -176,8 +176,8 @@
     "exponents": [
      "How should our town deal with tourists? Building a big parking area is quick, but it destroys the park. Limiting buses protects the streets; on the other hand, shops lose customers. A day ticket seems best: visitors still come, and the money helps the town."
     ],
-    "scene": "時事的な問題について、複数の選択肢の利点と欠点を挙げながら見解を説明する。",
-    "howwell": "選択肢ごとの利欠点の対（but / on the other hand）と、考量の末の結論（seems best）。",
+    "場面": "時事的な問題について、複数の選択肢の利点と欠点を挙げながら見解を説明する。",
+    "組み立て": "選択肢ごとの利欠点の対（but / on the other hand）と、考量の末の結論（seems best）。",
     "l1": "選択肢を先に立ててから利欠点を対で付ける ── 結論だけ言って理由を後から探さない。on the other hand は選択肢間の対比、but は同一選択肢内の利欠点、と使い分ける。",
     "delta": "比較考量糸の上端：直接比較（286）→ 選択肢群の利欠点の考量へ。書面359（同じB2）はこの考量を論の展開の中に折り畳む＝束スケールの折り畳みの実例。書面358（B2+）は考量が独立行として半段上に立つ（段差の第二例）。"
    },
@@ -190,8 +190,8 @@
     "exponents": [
      "Let me make three points, and the second is the key one. First, our sales fell in every region — this is not a local problem. Second, and most importantly, the fall started exactly when we changed the price. Third, the customers who left mention the price in their reviews. So the price change is the most likely cause."
     ],
-    "scene": "重要な点を適切に強調し、関連する詳細で裏づけながら、体系的に論を展開する。",
-    "howwell": "強調の設計（the second is the key one / most importantly）。体系性＝論点の予告・配列・回収。",
+    "場面": "重要な点を適切に強調し、関連する詳細で裏づけながら、体系的に論を展開する。",
+    "組み立て": "強調の設計（the second is the key one / most importantly）。体系性＝論点の予告・配列・回収。",
     "l1": "強調は語気でなく設計で行う ── どの論点が要かを言葉で宣言する（and most importantly）。日本語の文末詠嘆や繰り返しによる強調をそのまま持ち込まない。",
     "delta": "論構造糸：体系化＋強調の設計（highlighting）。書面356と同文級＝論証族の型式標本対（モード間並行対、mode_pairs登録）。講演側303（Addressing audiences・B2+）とも同文級（類似度0.786）── 第2柱初の口頭×口頭スケール再掲重複対で、同じ体系化＋強調が応酬の中（討論）と準備の上（講演）の両帳簿に立つ（二行保持・相互参照、判断(af)）。356はこの二つの口頭行を受ける書面側でもある。（モード間並行対：書面 Reports and essays No.356）"
    },
@@ -204,8 +204,8 @@
     "exponents": [
      "The question is not whether we regulate AI, but at which layer. Regulate the model itself, and you freeze today's technology into law. Regulate the use — medical, legal, financial — and the rules stay meaningful as models change. That is precisely why use-based regulation, and only use-based regulation, can last."
     ],
-    "scene": "複雑な問題について、論点を精密に定式化し、効果的に強調を使いながら論を立てる。",
-    "howwell": "定式化の精密さ（not whether X but Y）と強調の運用（and only ...）。命題の輪郭の鋭さ。",
+    "場面": "複雑な問題について、論点を精密に定式化し、効果的に強調を使いながら論を立てる。",
+    "組み立て": "定式化の精密さ（not whether X but Y）と強調の運用（and only ...）。命題の輪郭の鋭さ。",
     "l1": "論点の切り出し（not whether X but Y）が強調そのものになる ── 問いを立て直す力。「規制の是非」を「どの層で規制するか」へ、と論点を自分で定式化し直すのは、与えられた問いに答える訓練だけでは身につかない。",
     "delta": "論構造糸：精密な定式化（precisely）＋強調の効果的運用。体系化（277）の上に、論点そのものの設計が乗る。"
    },
@@ -218,8 +218,8 @@
     "exponents": [
      "I understand the board's concern: a four-day week sounds like less work. But look at what actually happened in two large trials — output stayed level while sick days fell. Our own pilot team finished the quarter early. If the worry is customer coverage, we can stagger the days off. On every point the board has raised, the evidence points the same way — which is why I recommend we extend the pilot, not end it."
     ],
-    "scene": "相手の視点を考慮に入れ、裏づけの例で重要な点を強調し、適切に締めくくりながら、よく構成された言葉で体系的に論を展開する。",
-    "howwell": "相手視点の明示的取り込み（I understand ... / If the worry is ...）と締め括り（which is why ...）。構成の完結性。",
+    "場面": "相手の視点を考慮に入れ、裏づけの例で重要な点を強調し、適切に締めくくりながら、よく構成された言葉で体系的に論を展開する。",
+    "組み立て": "相手視点の明示的取り込み（I understand ... / If the worry is ...）と締め括り（which is why ...）。構成の完結性。",
     "l1": "相手の懸念を自分の言葉で先に言う（I understand the board's concern）── 論破でなく取り込み。締め括りは推奨の形（I recommend）で行為に着地させる。日本語の「ご検討いただければ」の委任型の締めを直訳しない。",
     "delta": "論構造糸の上端：相手視点の取り込み＋適切な締め括り ── 下端の支え（287・相手の忍耐に依存）から上端の資源（相手の視点を論の内部へ）まで、対話者が論証梯子の両端に現れる（副タグ・対話者、判断(ac)）。"
    }

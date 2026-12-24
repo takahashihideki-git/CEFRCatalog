@@ -176,8 +176,8 @@ def build():
                 for l in lines[1:]:
                     out.append(f"  - {fmt(l)}")
             out.append("")
-            out.append(f"**受けるもの** {r['scene']}\n")
-            out.append(f"**渡すもの** {r['howwell']}\n")
+            out.append(f"**受けるもの** {r['受けるもの']}\n")
+            out.append(f"**渡すもの** {r['渡すもの']}\n")
             if r["l1"]:
                 out.append(f"**日本語話者の落とし穴** {r['l1']}\n")
             label = "この段の位置" if no in (850, 851) else "前の段から"
