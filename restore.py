@@ -659,6 +659,11 @@ if __name__ == "__main__":
             f"方略の軸台帳: 下端・上端が nos の級と不一致 {_a} 台帳{_rec['下端']}〜{_rec['上端']}"
             f"／nos{min(_lvs, key=_lv_rank.get)}〜{max(_lvs, key=_lv_rank.get)}")
         assert str(_rec.get("登り", "")).strip(), f"方略の軸台帳: 登りが空 {_a}"
+        # 登りの文末「…に段はない。」は、下端から上で段のない級の列と一致する（meta「登りの書き方」、カタログ59第1便補遺1）
+        _gap = [_l for _l in _lv_rank if _lv_rank[_l] >= _lv_rank[_rec["下端"]] and _l not in set(_lvs)]
+        _m = re.search(r"([^。]*)に段はない。$", _rec["登り"])
+        _said = re.findall(r"Pre-A1|A1|A2\+|A2|B1\+|B1|B2\+|B2|C1|C2", _m.group(1)) if _m else []
+        assert _gap == _said, f"方略の軸台帳: 登りの「段はない」が段のない級と不一致 {_a} 段のない級{_gap}／登り{_said}"
     assert _st_nos == _st_src, f"方略の軸台帳: 106件（方略−Turntaking＋Asking for clarification）の完全分割でない 過不足{sorted(_st_nos ^ _st_src, key=int)}"
     assert len(_st_src) == 106 and len(SA["軸"]) == 11 and len(_st_sc_owner) == 11, "方略の軸台帳: 11軸11尺度106件の構成不一致"
     assert not set(SA["軸"]) & set(AX["軸"]), f"評価軸: 軸の名が二族で重複 {set(SA['軸']) & set(AX['軸'])}"
@@ -681,7 +686,7 @@ if __name__ == "__main__":
         assert _a in SA["軸"] and _bn == {str(_n) for _n in SA["軸"][_a]["nos"]}, f"方略の軸台帳: 帳簿の行でもある軸の nos が軸の nos と不一致 {_a}"
         assert _bn <= _rows_of.get(_rec["行為"], set()), f"方略の軸台帳: 帳簿の行でもある軸の nos が行為の行でない {_a}→{_rec['行為']}"
     sa_msg = (f" / 方略の軸台帳11軸106件（方略の区分104−Turntaking10＋Asking for clarification12の完全分割・一軸一尺度・"
-              f"下端と上端＝nosの級・軸の名は二族で一意・Turntaking10は「{_tt['寄せ先']}」へ寄せる〔同文{_st_same}・一語違い{10 - _st_same}〕・"
+              f"下端と上端＝nosの級・登りの「段はない」＝段のない級・軸の名は二族で一意・Turntaking10は「{_tt['寄せ先']}」へ寄せる〔同文{_st_same}・一語違い{10 - _st_same}〕・"
               f"帳簿の行でもある軸{len(SA['帳簿の行でもある軸'])}〔判断(dp)〕）")
     # 評価軸＝質の軸13本∪方略の軸11本（判断(dp)）── 行の宣言とシート主軸は一つの欄で両方から選ぶ
     EVAL = {**AX["軸"], **SA["軸"]}
