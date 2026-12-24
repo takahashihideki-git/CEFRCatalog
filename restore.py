@@ -74,8 +74,13 @@ if __name__ == "__main__":
                 assert list(_r) == _cols, f"帳簿の列: 部の列名と不一致 {_act0} No.{_r['no']} {list(_r)}／定め{_cols}"
                 _col_rows[_part] = _col_rows.get(_part, 0) + 1
     assert sum(_col_rows.values()) == 544, f"帳簿の列: 照合した行が544でない {_col_rows}"
+    # 器の記述（ladder_templates.json 第一層「行の列」、カタログ59第4便補遺1）は、この定めの写し ── ずれたら落とす
+    _lt_cols = json.load(open(os.path.join("data", "ladder_templates.json"), encoding="utf-8"))["第一層（共通器・柱横断）"]["行の列"]
+    for _p, _pillar in (("p1", "第1柱"), ("p2", "第2柱"), ("p3", "第3柱"), ("p4", "第4柱")):
+        assert _lt_cols[_pillar] == ["mode", "level", "no", "en", "jp", "exponents"] + list(_ROW_FIELDS[_p][1:]) + ["l1", "delta"], f"帳簿の列: ladder_templates の行の列が restore.py の定めと不一致 {_pillar}"
+    assert all(_c in _lt_cols[_pl] for _pl in ("第1柱", "第2柱", "第3柱", "第4柱") for _c in _lt_cols["共通"]), "帳簿の列: ladder_templates の共通の列が各柱の列に含まれない"
     col_msg = (" / 帳簿の列名" + "・".join(f"{_ROW_FIELDS[_p][0]}{_col_rows.get(_p, 0)}行＝{'・'.join(_ROW_FIELDS[_p][1:])}" for _p in ("p1", "p2", "p3", "p4"))
-               + "（部の定めと列の集合・並びが一致、旧名 scene・howwell なし〔判断(dq)〕）")
+               + "（部の定めと列の集合・並びが一致、旧名 scene・howwell なし、ladder_templates の行の列と一致〔判断(dq)〕）")
     # 第3周の全数シート（catalog_*.json）── 登録表で照合（第3周-1: 意見／第3周-2: 苦情）
     CATALOGS = {
         "catalog_opinion.json":       ("意見・見解の表明", 31, "意見31"),
