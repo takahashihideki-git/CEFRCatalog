@@ -42,81 +42,81 @@ R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
  ["This is my pencil case. It is small and blue.",
   "Look. This is a lunch box. It is red and round."],
  "実物や写真を見せながら、それが何か・どんな形と色かを、準備した短い文で伝える（show and tell）。",
- "基本の物名と色・形の形容詞。This is X.／It is Y. の二文で足り、事前準備が条件句として行に書かれている。",
- "「これは私の筆箱です」を直訳して ×This is a my pencil case としない（限定詞は一つ）。色と形は It is small and blue. と文にする ── 日本語の「小さくて青い」を名詞前に積み上げない。可算名詞の a を落とさない。",
- "報告糸の起点＝一つの物について「何か・どんなものか」を提示する最小形。支え型条件句（事前準備）に支えられる。物の属性を言う点で叙述族の静的描写（259・A1）と接するが、課題は情報の提示であり主タグは報告に留置（副タグで交差記録）。",
+ "基本の物名と色・形の形容詞。This is X.／It is Y. の二文で足りる。事前に準備できれば、という但し書きが原文にある。",
+ "「これは私の筆箱です」の直訳で、限定詞が二つ重なる（×This is a my pencil case）。「小さくて青い」を名詞の前に積み上げてしまう ── この段では It is small and blue. と文にする。可算名詞の a が抜け落ちる。",
+ "報告の梯子の最初の段で、この尺度のいちばん下の級。一つの物について、何か・どんなものかを示す。事前に準備できれば、という但し書きがつく。物の様子を言う点は「叙述・経験の語り」の A1 の段（No.259）と近い ── あちらは自分の日常を述べ、こちらは目の前の物についての情報を渡す。",
 ),
 271: (
  ["Go straight for two blocks. Then turn right. The station is on your left.",
   "First, go out of the shop. Next, turn left at the bank. Then walk for five minutes."],
  "駅・店・学校までの道を、順序を追って口頭で教える。",
  "命令形の連鎖と順序接続語（first / then / next）。一文一動作を守ること。",
- "日本語の「〜を行って、〜を曲がって」を長い一文に繋げない ── 英語は一文一動作を then で刻む。「まっすぐ」は straight（×straightly）。turn right / on your left の前置詞を落とさない。",
- "手順糸の起点。順序接続語（first / then / next）が行の文言に名指しされるが、これは資源の例示であって質フラグではない（書面366「linking sentences with connectors like and, because or then」と同処理、判断(ae)）。第1柱・道案内566（往復の中で道を尋ね・教える）との分業：こちらは独話で順序を組み立てる側（相互参照）。",
+ "「〜を行って、〜を曲がって」を長い一文につなげてしまう ── 英語は一文一動作で、then で区切る。「まっすぐ」を straightly としてしまう（正しくは straight）。turn right / on your left の前置詞が抜け落ちる。",
+ "手順の梯子の最初の段。XからYへの簡単な道順を、基本表現と順序の接続語（first / then / next）で教える。原文は接続語を名指しするが、求めているのは道順を教えることで、接続語はその手立ての例。書きものの側の同じ級にも、接続語を例に挙げる段がある（「報告と小論」No.366 ── and, because, then）。やりとりの中で道を尋ね、教える段は「道案内の依頼と提供」（A2+ の No.566）で、こちらは一人で順序を組み立てて話す側。",
 ),
 270: (
  ["The printer on the second floor is not working. It stops after two or three pages, and the screen shows an error.",
   "Take the train to Nakano and change there. Get off at the third stop. The office is five minutes from the north exit."],
  "職場や学校で、問題の状況や道順を、事前に整理してひとまとまりで報告する。",
- "事実の正確さと順序。準備があれば細部まで届く（事前準備の条件句が残っている）。",
- "問題の報告で主語を落とさない ── 日本語の「動かないんです」は The printer is not working. と主語を立てる。事実と推測を混ぜない（It shows an error. と I think it is broken. を分ける）。",
- "報告糸：一つの物（272）から身近な話題の事実情報へ。第1柱・問題説明598（医療者への症状の申告）と課題を共有するが、こちらは応酬でなく独話の報告（行の移動はせず相互参照）。",
+ "事実の正確さと順序。準備があれば細部まで届く（事前に準備できれば、という但し書きが原文に残る）。",
+ "問題の報告で主語が抜け落ちる ── 日本語の「動かないんです」は、英語では The printer is not working. と主語が立つ。事実と推測が一つの文に混ざる（It shows an error. と I think it is broken. は別の文）。",
+ "報告の梯子で、A1 の No.272 の次の段（あいだの A2 に報告の段はない）。一つの物から、身近な話題の率直な事実情報へ。原文の例は、問題の性質を示すことと、詳しい道順を教えること。事前に準備できれば、の但し書きが残る。書きものの側の同じ級に、決まった書式で日常的な事実情報を伝える段がある（「報告と小論」No.364 ── そちらに準備の但し書きはない）。問題の性質を示すことは、やりとりの側では「問題・事情の説明」の A2 の段（No.598、医療の専門家に）にあり、こちらは相手との往復ではなく、一人でまとめて報告する。",
 ),
 268: (
  ["The main point is simple: we have too many meetings. People spend three hours a day in meetings, so they cannot finish their own work.",
   "There are two problems with the plan. First, it costs too much. Second, we do not have enough staff."],
  "考えや問題の骨子を、要点として取り出して説明する（会議の切り出し、相談の導入）。",
- "要点の抽出と、ある程度の正確さ（reasonable precision）。細部よりも骨組みが立っていること。",
- "「要点は〜です」を The main point is で先に立てる ── 日本語の「いろいろあるんですけど」から入ると要点が最後に来る。数を先に宣言する（There are two problems.）。",
- "説明糸の起点＝伝達の精度が独立した課題になる。報告（事実をそのまま渡す）から分岐し、要点を抽出するという操作が加わる。",
+ "要点の抽出と、ある程度の正確さ（reasonable precision）。細部よりも、何が要点かが言えていること。",
+ "「いろいろあるんですけど」から入り、要点が最後に来る ── 英語では The main point is で先に立つ。数を先に言う形（There are two problems.）が出てこない。",
+ "説明の梯子の最初の段。事実をそのまま伝える報告（B1 の No.270）に対して、考えや問題から要点を取り出して説明する。「ある程度正確に」（with reasonable precision）と、正確さが原文に書かれる。質の尺度「叙述の正確さ」の B1+ に、同じ文がある（No.1317）。",
 ),
 269: (
  ["First, wash the rice and put it in the cooker. Then add water and press the button. It takes about fifty minutes.",
   "Open the file, click 'share' at the top right, and type the address. Do not forget to press 'send'."],
  "やり方を最初から最後まで、詳しい指示とともに説明する（料理・機器の操作・手続き）。",
- "手順の網羅と順序の明示。動作の粒度が揃っていること。",
- "丁寧さのために命令形を弱めすぎない ── 手順では Then press the button. のほうが明快。目的語を落とさない（×Then press. ）。時間や分量は数値で言う。",
- "手順糸：道順（271）から一般の手順へ。段名は detailed instructions。第1柱・指示への応答（受け手側）と対をなす与え手側だが、与える能力の帳簿は第2柱に立つ（明確化の「与える側」＝往復の中間形と同じ分業）。",
+ "手順の網羅と順序の明示。一つ一つの動作を同じ細かさで言うこと。",
+ "丁寧にしようとして命令形を弱めてしまう ── 手順では Then press the button. のほうが明快。目的語が抜け落ちる（×Then press.）。",
+ "手順の梯子で、A2 の No.271 の次の段。簡単な道順から、何かのやり方を詳しい指示つきで述べる段へ。あいだの B1 に手順の梯子の段はなく、詳しい道順（detailed directions）は、報告の梯子の B1 の段（No.270）の例に書かれている。指示を受けて応じる側の段は、やりとりの「指示への応答」（A2 の No.707）にある。",
 ),
 266: (
  ["The delivery will arrive on Tuesday between nine and eleven. The order number is 4471, and the driver will call you before he arrives.",
   "The course has twelve classes. Each class is ninety minutes, and the fee is thirty thousand yen, including the textbook."],
  "数字・条件・手続きを含む詳細な情報を、取り違えが起きないよう確実に伝える。",
  "正確さと確実性（reliably）── 抜けと取り違えが起きないこと。",
- "数値・日時・固有名は一項目一文で言い切る ── 日本語の「〜が、〜で、〜です」の連結をそのまま英語にすると係り先が壊れる。確認を相手任せにせず、こちらから言い切る。",
- "報告糸：事実の報告（270）から詳細情報の確実な伝達へ。ここで**事前準備の条件句が脱落する**（270→266）── 支え型条件句の脱落＝744→742型の第三族での再現。",
+ "「〜が、〜で、〜です」の連結をそのまま英語にして、係り先が壊れる ── 数値・日時・固有名は、一項目一文で言い切る形になる。",
+ "報告の梯子で、B1 の No.270 の次の段（あいだの B1+ に報告の段はない）。率直な事実情報から、詳細な情報を確実に（reliably）伝える段へ。270 にあった事前準備の但し書きが、この段にはない（同じ尺度の B1+ の二段 No.268・269 にも、すでにない）。やりとりの側の同じ級に、ほぼ同じ文の段がある（「事実情報の授受」No.554）。",
 ),
 267: (
  ["To apply for the card, first fill in the form and attach a copy of your ID. Then take it to the counter on the first floor. The staff check the documents, and the card arrives by post in about two weeks.",
   "The whole process has three stages. You prepare the samples, the machine runs for an hour, and then you record the results."],
  "手続きや工程の全体を、明快かつ詳細に記述する（申請・作業工程・実験手順）。",
  "段階の明示と全体像の提示。個々の動作ではなく工程としてのまとまりが立つこと。",
- "全体像を先に置く（To apply for X, there are three steps.）── 日本語の逐次列挙のまま英語にすると終わりが見えない。工程の主語で能動と受動を使い分ける（The staff check ... / The documents are checked ...）。",
- "手順糸：個々のやり方（269）から工程（procedure）の記述へ。**書面357（複雑な過程の詳細記述）と段差対**（B2→B2+）── 類似度0.661は全比較中の最高値だがレベルが非対称で、判断(ac)(v)「同課題が書面で一段上に置かれる」の第三族での再現（mode_pairs登録）。",
+ "日本語の逐次の列挙のまま英語にして、終わりが見えなくなる ── 英語では全体像が先に来る（To apply for X, there are three steps.）。工程の主語で、能動と受動の使い分けが出てこない（The staff check ... / The documents are checked ...）。",
+ "手順の梯子で、B1+ の No.269 の次の段。個々のやり方から、手順（procedure）全体の明快で詳細な記述へ。書きものの側では、近い段が一つ上の級にある（「報告と小論」B2+ の No.357 ── 複雑な過程の詳細な記述）。",
 ),
 265: (
  ["Our standard warranty covers parts and labour for two years. If the unit fails after that, I would recommend the extended plan rather than a repair, because these parts are no longer produced.",
   "The two contracts differ in one important way. The first fixes the price for three years; the second follows the market. For a small team, I would recommend the first."],
  "自分の職務に関わることなら何であれ、複雑な情報と助言を相手に合わせて伝える。",
  "情報の複雑さへの対応と、助言としての妥当性。職務範囲の全域（full range）を扱えること。",
- "助言は推奨型で言う（I would recommend X）── 日本語の「〜したほうがいいかもしれません」を直訳して条件を重ねると、助言が助言として届かない。事実と推奨を分けて示す（情報 → だから推奨）。",
- "報告糸の上端＝職務範囲の全域と、助言の付加。第1柱・助言との分業がここで見える ── 助言は中抜き型（判断(x)）でB1+〜C1に独立の行を持たず、この帯では職務情報に付随する形で現れる。560（B1・身近な事柄の助言）と456/483（C2・デリケートな事柄）の中間が、本行に吸収されている。",
+ "「〜したほうがいいかもしれません」を直訳して条件を重ね、助言が助言として届かない ── 英語では推奨の形で言う（I would recommend X）。",
+ "報告の梯子の最後の段（C1 に報告の段はない）。詳細な情報（B2 の No.266）から、自分の職務に関わるあらゆる事柄の、複雑な情報と助言へ。助言が、情報と並んで原文に書かれる。助言をする段は、「助言」では B1 の No.560 のあと C2（No.456・483）まで無く、この級では職務の情報に伴う形で書かれている。",
 ),
 263: (
  ["Both words are about money coming in, but revenue is what you bill, while cash flow is what actually reaches the account. A company can have high revenue and still run out of cash.",
   "The difference is timing. A guarantee applies from the day of purchase; the insurance starts only after the guarantee ends."],
  "似て非なる概念・事物のあいだの細かい違いを、取り違えが起きないように明確に示す。",
- "区別の明示と対比の設計。似ているものほど、共通点を先に置いてから差分を切り出すこと。",
- "対比の枠を明示する（Both A and B ..., but A ..., while B ...）── 日本語の「〜は〜ですが、〜は〜です」の並置だけでは差分の軸が示されない。差分の軸を名詞で先に言う（The difference is timing.）。",
- "説明糸の上端＝伝達の精度の最終段。要点の抽出（268）から、酷似するものの弁別へ。叙述族の静的描写C1（235・複雑な主題の詳細な描写）と接するが、こちらは対象の記述ではなく対象間の差分の設計であり、主タグは説明に留置（副タグで交差記録）。",
+ "区別の明示と対比の組み立て。似ているものほど、共通点を先に置いてから違いを言うこと。",
+ "「〜は〜ですが、〜は〜です」と並べるだけで、何について違うのかが示されない ── 英語では対比の枠が言葉で立つ（Both A and B ..., but A ..., while B ...）。違いの軸を名詞で先に言う形（The difference is timing.）が出てこない。",
+ "説明の梯子の最後の段で、この尺度のいちばん上の級。要点を取り出す段（B1+ の No.268）から、よく似た考え・概念・物のあいだの細かい区別を明確に伝える段へ（あいだの B2・B2+ に説明の段はない）。複雑な対象を詳しく述べる点は「叙述・経験の語り」の C1 の段（No.235）と近い ── あちらは対象そのものを描き、こちらは二つの対象の違いを伝える。",
 ),
 264: (
  ["Before you run the test, check the machine with the empty plate. If the number moves by more than two percent, check it again before you add any samples.",
   "Hand over the project in this order: first the access rights, then the open issues with their owners, and last the contacts on the client side. Do not close your account until the second step is finished."],
  "職業・学術の複雑な一連の手順を、実行できる形で指示する（実験手順・業務の引き継ぎ）。",
  "一連（a series）としての順序と条件分岐。専門的な内容でも指示として成立すること。",
- "条件分岐は if 節で明示し、前に置く（日本語の「〜の場合は」を後置しない）。禁止・注意は Do not / Make sure で明示する ── 手順書では婉曲表現が誤読される。",
- "手順糸の上端＝単一の手順（267）から複雑な一連の手順へ。条件分岐が指示の内部に入る点が段の中身。本スケールはC1で打ち止めでC2行を持たず、**上端の横串溶解（234／325／351）が起きない初のスケール**となる。",
+ "「〜の場合は」を後ろに置く日本語の順のまま、条件が後から出てくる ── 英語では if 節が前に来る。禁止や注意を婉曲に言ってしまう ── 手順書では Do not / Make sure と明示され、婉曲な言い方は誤読される。",
+ "手順の梯子の最後の段で、この尺度のいちばん上の級。一つの手順（B2 の No.267）から、複雑な一連の職業的・学術的手順の指示へ（あいだの B2+ に手順の段はない）。原文が言うのは「一連の複雑な」手順で、例には条件で分かれる指示を置いた。この尺度に C2 の段はない。",
 ),
 }
 
@@ -137,6 +137,21 @@ DISCUSSION = [
 # 原文（en）の限定句 ── 条件句・様態句・範囲句（判断(dh)補、矢印 原典→帳簿／書物）。
 # 規律5（判断(au)、No.547の事故）と観点⑥の指差しをデータで残す。キーは No.（文字列）、
 # 値は en の部分文字列の列。限定句のない行は空リスト。検査Eが語境界で留めて照合する。
+# 行ごとの評価軸（判断(dl)(dp)）。No.→ 評価軸（質の軸13本＝data/howwell_axes_182to13.json／方略の軸11本＝data/strategy_axes_106to11.json）の名の列。
+# **順は効きの順で、先頭がその段の主役**。第2部では `組み立て` の列を畳まないので、移送ではなく、原文と尺度の段から行ごとに判定した（カタログ59第6便）。
+QUALITY_AXES = {
+    "272": ["言語運用の全般的範囲", "語彙の範囲"],
+    "271": ["一貫性・結束性", "言語運用の全般的範囲"],
+    "270": ["叙述の正確さ", "事前の準備"],
+    "268": ["叙述の正確さ"],
+    "269": ["叙述の正確さ", "一貫性・結束性"],
+    "266": ["叙述の正確さ"],
+    "267": ["話題の展開", "叙述の正確さ"],
+    "265": ["語彙の範囲", "叙述の正確さ"],
+    "263": ["叙述の正確さ", "語彙の範囲"],
+    "264": ["一貫性・結束性", "語彙の範囲"],
+}
+
 ORIGINAL_LIMITS = {
     "272": ["using basic words/signs, phrases and formulaic expressions", "provided they can prepare in advance"],
     "271": ["simple directions", "using basic expressions"],
@@ -177,8 +192,10 @@ def build(root="."):
     for no in ORDER:
         d = desc[str(no)]
         ex, scene, hw, l1, delta = R[no]
+        # 書きものの側の同じ級の段（MODE_PAIRS）は、delta の文の中に書いてある。帳簿の語を機械で足さない（カタログ59第6便）。
+        # 対の正準は data/mode_pairs.json で、下の assert が照合する
         if no in MODE_PAIRS:
-            delta += f"（モード間並行対：書面 Reports and essays No.{MODE_PAIRS[no]}）"
+            assert f"No.{MODE_PAIRS[no]}" in delta, f"書きものの側の段 No.{MODE_PAIRS[no]} が delta にない: {no}"
         rows.append({
             "mode": "口頭", "level": d["level"], "no": no,
             "en": d["en"], "jp": tr[str(no)],
@@ -189,7 +206,7 @@ def build(root="."):
         "scope": "全数（10件。口頭10 ── mode一様、(d)裁定1）",
         "type": "第2柱（産出・談話構築）。梯子型＝構築梯子型（第5型・本採用＝判断(ab)。教示族での再現＝判断(ae)・CEFRカタログ10）。談話課題糸＝報告／手順／説明（教示族3糸、書面Reports and essaysと共有）＋副タグ（結束条件句・支援条件・静的描写）",
         "essence": "一人で、相手が使える形にして情報を渡す。梯子は組み立ての複雑化に宿るが、その軸は時間でも論理でもなく精度（名指し→順序→事実の報告→要点と詳細な指示→確実な伝達と工程→職務全域と助言→微細な区別と一連の複雑な手順）。受け手基準が文言に現れない唯一の族で、上端では婉曲が誤伝達として罰される。並行対の書面側はReports and essays（270/364、文言でなく課題で採った初の対）。",
-        "原文の限定句": ORIGINAL_LIMITS, "rows": rows,
+        "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows,
         "discussion": DISCUSSION,
     }
     return {ACT: sheet}
