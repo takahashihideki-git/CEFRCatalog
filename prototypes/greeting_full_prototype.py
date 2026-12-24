@@ -105,7 +105,7 @@ ORIGINAL_LIMITS = {
 }
 
 
-# 行ごとの質の軸（判断(dl)）── No.（文字列）→ 13軸（data/howwell_axes_182to13.json の「軸」）の名の列。
+# 行ごとの評価軸（判断(dl)(dp)）── No.（文字列）→ 評価軸（質の軸13本＝data/howwell_axes_182to13.json ∪ 方略の軸11本＝data/strategy_axes_106to11.json の「軸」）の名の列。
 # 順は効きの順で、先頭がその段の主役。howwell は畳んだので、軸の名はここだけが持つ。
 QUALITY_AXES = {
     "453": ["言語運用の全般的範囲", "流暢さ"],
@@ -130,7 +130,7 @@ def build(root="."):
                      "jp": tr[str(no)], "exponents": ex, "scene": scene,
                      "howwell": hw, "l1": l1, "delta": delta})
     return {'挨拶・別れ・安否': {"title": TITLE, "scope": SCOPE, "type": TYPE_,
-                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "質の軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
+                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))

@@ -77,7 +77,7 @@ ORIGINAL_LIMITS = {
     "697": [],
 }
 
-# 行ごとの質の軸 ── No.（文字列）→ 13軸の名の列（判断(dl)）。順は効きの順で、先頭がその段の主役。
+# 行ごとの評価軸 ── No.（文字列）→ 評価軸（質の軸13本∪方略の軸11本）の名の列（判断(dl)(dp)）。順は効きの順で、先頭がその段の主役。
 QUALITY_AXES = {
     "477": ["言語運用の全般的範囲", "社会言語的適切さ"],
     "478": ["社会言語的適切さ", "叙述の正確さ"],
@@ -101,7 +101,7 @@ def build(root="."):
         rows.append({"mode": mode, "level": d["level"], "no": no, "en": d["en"], "jp": tr[str(no)],
                      "exponents": ex, "scene": scene, "howwell": hw, "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_, "essence": ESSENCE,
-                  "原文の限定句": ORIGINAL_LIMITS, "質の軸": QUALITY_AXES,
+                  "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":

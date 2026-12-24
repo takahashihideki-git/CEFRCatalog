@@ -201,7 +201,7 @@ def build(root="."):
                      "jp": tr[str(no)], "exponents": r["exponents"], "scene": r["scene"],
                      "howwell": r["howwell"], "l1": r["l1"], "delta": r["delta"]})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_,
-                  "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "質の軸": QUALITY_AXES,
+                  "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES,
                   "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
