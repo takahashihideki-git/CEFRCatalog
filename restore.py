@@ -524,7 +524,7 @@ if __name__ == "__main__":
     import glob as _glob
     _prose, _disc, _sheet_of, _act_keys = {}, {}, {}, set()
     _fields = {}  # No.→四欄ごとの文（掃いた枚の行為間参照はエッジの欄で照合する。判断(dm)補）
-    _qax, _rows_of, _hw_of = {}, {}, {}
+    _qax, _rows_of, _hw_of, _qax_un = {}, {}, {}, {}
     for _fn in _glob.glob(os.path.join("prototypes", "catalog_*.json")):
         _J = json.load(open(_fn, encoding="utf-8"))
         _act, _body = next(iter(_J.items()))
@@ -543,6 +543,12 @@ if __name__ == "__main__":
         assert "質の軸" not in _body, f"評価軸: 退役したキー `質の軸` が残っている {_act}"
         if "評価軸" in _body:
             _qax[_act] = _body["評価軸"]
+        # 未適用の行（判断(ds)）：`評価軸` の空の列と、`評価軸の未適用`（No.の文字列→一文）の一対一。
+        # 未適用の行がない帳簿はキーを持たない（空の dict を置かない ── 半端な状態を作らない）
+        if "評価軸の未適用" in _body:
+            assert "評価軸" in _body, f"評価軸: 未適用の一文があるのに宣言の欄がない {_act}"
+            assert isinstance(_body["評価軸の未適用"], dict) and _body["評価軸の未適用"], f"評価軸: 未適用の欄が空 {_act}"
+            _qax_un[_act] = _body["評価軸の未適用"]
     # ── 掃き出しの登録表（判断(dk)(dl)(dm)）。参照台帳のブロックと軸台帳のブロックの両方が引くので手前に置く
     _QAX_SHEETS = {"苦情・クレーム", "明確化・繰り返しの要求", "会話の開始・維持", "問題・事情の説明", "依頼・要求", "感謝・詫び・祝意", "助言", "応募・出願", "経験・出来事の叙述", "指示への応答", "問い合わせ", "同意・不同意", "道案内の依頼と提供", "事実情報の授受", "自己に関する情報提供", "面接での質問と応答", "意見・見解の表明", "取引（購入・注文）", "挨拶・別れ・安否", "感情の表出", "提案・誘い・計画の相談", "伝言の授受", "情報のまとまった提供（第2柱：Sustained monologue: giving information）"}  # `評価軸` を宣言した枚（第2部はカタログ59第6便の情報のまとまった提供から）
     _QAX_PROSE = set()  # うち「掃く前」の枚（宣言が `howwell` の軸部と一致することを照合する）。苦情・クレームはカタログ53第1便で掃いた
@@ -728,10 +734,22 @@ if __name__ == "__main__":
     # 登録漏れは落ちずに検査対象外になるだけなので、枚数と行数を出力の最終行に出す（判断(db)と同型）
     # 登録表（_QAX_SHEETS・_QAX_PROSE・_SWEPT）は参照台帳のブロックの手前で定義している
     assert set(_qax) == _QAX_SHEETS, f"評価軸: 宣言のあるシートと登録表の不一致 {set(_qax) ^ _QAX_SHEETS}"
+    _qax_un_n = 0
     for _act2, _rec2 in _qax.items():
         assert set(_rec2) == _rows_of[_act2], f"評価軸: 宣言がシートの全行でない {_act2}"
+        assert set(_qax_un.get(_act2, {})) == {_n for _n, _v in _rec2.items() if _v == []}, (
+            f"評価軸: 未適用の一文のキーと空の列の行が不一致（判断(ds)） {_act2}")
         for _n2, _axs in sorted(_rec2.items()):
-            assert isinstance(_axs, list) and _axs, f"評価軸: 宣言が空 {_act2} No.{_n2}"
+            # 判断(ds)：宣言が一本以上あるか、列が空で未適用の一文があるか、のどちらか一方だけ
+            _un = _qax_un.get(_act2, {})
+            assert isinstance(_axs, list), f"評価軸: 宣言が列でない {_act2} No.{_n2}"
+            if not _axs:
+                assert isinstance(_un.get(_n2), str) and _un[_n2].strip(), (
+                    f"評価軸: 宣言が空で未適用の一文もない（判断(ds)） {_act2} No.{_n2}")
+                for _a2 in EVAL:
+                    assert _a2 not in _un[_n2], f"評価軸: 未適用の一文に軸の名（判断(ds)） {_act2} No.{_n2}:{_a2}"
+                _qax_un_n += 1
+                continue
             assert len(set(_axs)) == len(_axs), f"評価軸: 軸の重複 {_act2} No.{_n2}"
             for _a2 in _axs:
                 assert _a2 in EVAL, f"評価軸: 語彙外（質の軸13∪方略の軸11） {_act2} No.{_n2}:{_a2}"
@@ -754,8 +772,8 @@ if __name__ == "__main__":
                     _pos[_a2] = _i
             _found = sorted(_pos, key=lambda _k: _pos[_k])
             assert _found == _axs, f"評価軸: 宣言が howwell の軸部と不一致 {_act2} No.{_n2} 宣言{_axs}／欄{_found}"
-    qax_msg = (f" / 評価軸{len(_qax)}枚{sum(len(v) for v in _qax.values())}行"
-               f"（評価軸語彙＝質の軸13∪方略の軸11・全行網羅・非空・主軸の整合・軸の下端と級の整合〔判断(dn)〕・掃く前{len(_QAX_PROSE)}枚はhowwellの軸部と一致）") if _qax else ""
+    qax_msg = (f" / 評価軸{len(_qax)}枚{sum(len(v) for v in _qax.values())}行（うち未適用{_qax_un_n}行）"
+               f"（評価軸語彙＝質の軸13∪方略の軸11・全行網羅・宣言か未適用の一文のどちらか一方〔判断(ds)〕・主軸の整合・軸の下端と級の整合〔判断(dn)〕・掃く前{len(_QAX_PROSE)}枚はhowwellの軸部と一致）") if _qax else ""
     for _act2, _rec in _decl.items():
         assert _rec["主軸"], f"軸台帳: 主軸が空 {_act2}"
         _row_axes = {_a for _axs in _qax.get(_act2, {}).values() for _a in _axs}
