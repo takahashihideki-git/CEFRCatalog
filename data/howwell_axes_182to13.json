@@ -320,7 +320,7 @@
      "叙述の正確さ"
     ],
     "交代": "主役は、級よりも行がすることで入れ替わる（行の主役は宣言が持つ＝判断(dl)(dn)）。相手と場に合わせて言う行は社会言語的適切さ（502・473・501・469・471・466・512・681・482・484 ── 直接話を向けられて答える、丁寧に賛否を言う、短く受ける、外交的に退ける）で、A2 から C2 まで続く。言いたい中身を分からせ、精密に言う行は叙述の正確さ（470・514・677・497・492・487・670）で、B1 から。意見を論として組み立てる行は話題の展開（460・462・495・672 の主役、497・492・482 の二番目）で、主役に立つのは B2。好き嫌いを言う A1 の行と、音楽や映画について考えを述べる B1+ の行は言語運用の全般的範囲（480・647・684・683、464・635）。448・479 は文法的正確さ、486 は流暢さ。ほかの人に意見を求める 515 は、方略の軸の話し合いへの協力。方略の軸はほかに、但し書きの聞き返し（502・501）と事前の準備（677）が二番目以降に立つ。",
-    "note": "社会言語的適切さの根拠は質の尺度 Sociolinguistic appropriateness ── A2+ の No.1243（express opinions and attitudes in a simple way）、B1 の No.1241（politeness conventions）、C1 の No.1233（express strong disagreement diplomatically）。叙述の正確さは B1 の No.1319（express the main point … comprehensibly）と C1 の No.1313（qualify opinions and statements precisely）で、492 は原文が with precision を名指し。492 の後半は話題の展開の B2+ の No.1281 と同じ文、464・635 は言語運用の全般的範囲の B1+ の No.1143 とほぼ同じ文。515 は Co-operating の B1 の No.732（invite others into the discussion）。502・501 の但し書き（ask for repetition of key points）は Asking for clarification の A2+ の No.743、677 の但し書き（prepare the text beforehand）は Planning の B1 の No.375。"
+    "note": "社会言語的適切さの根拠は質の尺度 Sociolinguistic appropriateness ── A2+ の No.1243（express opinions and attitudes in a simple way）、B1 の No.1241（politeness conventions）、C1 の No.1233（express strong disagreement diplomatically）。叙述の正確さは B1 の No.1319（express the main point … comprehensibly）と C1 の No.1313（qualify opinions and statements precisely）で、492 は原文が with precision を名指し。492 の後半は話題の展開の B2+ の No.1281 と同じ文、464・635 は言語運用の全般的範囲の B1+ の No.1143 とほぼ同じ文。515 は Co-operating の B1 の No.732（invite others into the discussion）。502・501 の但し書き（ask for repetition of key points）は Asking for clarification の A2+ の No.743（502 は A2 の行で、根拠の段は半級上。この尺度の A2 の段 No.745・746 は繰り返しを頼むことを言わない）、677 の但し書き（prepare the text beforehand）は Planning の B1 の No.375。"
    },
    "会話の開始・維持": {
     "主軸": [
@@ -351,7 +351,7 @@
      "聞き返し",
      "柔軟さ"
     ],
-    "交代": "主役は、Asking for clarification の尺度の12行（747・748・745・746・743・744・742・741・739・740・738・737）すべてで方略の軸「聞き返し」── この12行は軸の源の記述文でもある（判断(dp)）。二番目以降は級で入れ替わる。A1 は、身振りで補う 747 が足りない言葉の補い、748 が言語運用の全般的範囲。A2+ から柔軟さ（744・742・739・738）と社会言語的適切さ（743・737）、B2 から叙述の正確さ（739・740・738・737）。741 は話し合いを前へ進めるための聞き返しで、二番目が話し合いへの協力。745・746 は聞き返しの一本。ほかの尺度から来た5行（704・531・702・699・668）は、主役がそれぞれの質の軸（語彙の範囲・柔軟さ・社会言語的適切さ・叙述の正確さ・柔軟さ）で、聞き返しは二番目。",
+    "交代": "主役は、Asking for clarification の尺度の12行（747・748・745・746・743・744・742・741・739・740・738・737）すべてで方略の軸「聞き返し」── この12行は軸の源の記述文でもある（判断(dp)）。二番目以降は級で入れ替わる。A1 は、身振りで補う 747 が足りない言葉の補い、748 が言語運用の全般的範囲。A2+ から柔軟さ（744・742・739・740・738）と社会言語的適切さ（743・737）、B2 から叙述の正確さ（739・740・738・737）。741 は話し合いを前へ進めるための聞き返しで、二番目が話し合いへの協力。745・746 は聞き返しの一本。ほかの尺度から来た5行（704・531・702・699・668）は、主役がそれぞれの質の軸（語彙の範囲・柔軟さ・社会言語的適切さ・叙述の正確さ・柔軟さ）で、聞き返しは二番目。",
     "note": "聞き返しの根拠は方略の尺度 Asking for clarification（`data/strategy_axes_106to11.json`）── この枚の17行のうち12行が、その尺度の記述文そのもの。747 の身振りは Compensating の A1 の No.389（use gestures to support simple words/signs in expressing a need）、741 の「話し合いを前へ進めるため」は Co-operating の B1+ の No.729（help keep a conversation or discussion going）。もとの宣言にあった流暢さ（747・748・746）と発言権（745・741）は、分からないことを示して聞き返す段を測る尺度ではないので外した（発言権は 668 の三番目にだけ残る）。"
    },
    "道案内の依頼と提供": {
