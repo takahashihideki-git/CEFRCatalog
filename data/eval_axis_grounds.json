@@ -234,14 +234,14 @@
    {
     "軸": "話題の展開",
     "種類": "尺度の段が名指す",
-    "手がかり": "No.1285 evaluating alternative proposals。clearly"
+    "手がかり": "No.1285 が同じ語 evaluate で言う（行は evaluating alternative proposals、段は evaluate the advantages and disadvantages of various options）"
    }
   ],
   "462": [
    {
     "軸": "話題の展開",
     "種類": "尺度の段が名指す",
-    "手がかり": "No.1284 account for and sustain … explanations, arguments"
+    "手がかり": "No.1284 が同じ語 argument と relevant で言う（行は providing relevant explanations, arguments、段は develop a clear argument … relevant examples）"
    }
   ],
   "464": [
@@ -423,7 +423,7 @@
    {
     "軸": "話題の展開",
     "種類": "尺度の段が名指す",
-    "手がかり": "No.1285 evaluate alternative proposals"
+    "手がかり": "No.1285 が同じ語 evaluate で言う（行は evaluate alternative proposals、段は evaluate … various options）"
    }
   ],
   "497": [
@@ -1251,11 +1251,6 @@
    }
   ],
   "680": [
-   {
-    "軸": "話題の展開",
-    "種類": "尺度の段が名指す",
-    "手がかり": "No.1291 simple list of points"
-   },
    {
     "軸": "言語運用の全般的範囲",
     "種類": "範囲の指定",
