@@ -83,12 +83,20 @@ ORIGINAL_LIMITS = {
 # 行ごとの評価軸（判断(dl)(dp)）── No.（文字列）→ 評価軸（質の軸13本＝data/howwell_axes_182to13.json ∪ 方略の軸11本＝data/strategy_axes_106to11.json の「軸」）の名の列。
 # 順は理由の種類の並び（同じ段→原文の語→尺度の段が名指す→範囲の指定→課題に固有。判断(ds)補）。howwell は畳んだので、軸の名はここだけが持つ。
 QUALITY_AXES = {
-    "522": ["言語運用の全般的範囲", "社会言語的適切さ"],
-    "546": ["言語運用の全般的範囲", "社会言語的適切さ"],
+    "522": [],
+    "546": [],
     "547": ["言語運用の全般的範囲", "語彙の範囲"],
     "519": ["叙述の正確さ", "言語運用の全般的範囲", "柔軟さ"],
-    "538": ["社会言語的適切さ"],
-    "442": ["社会言語的適切さ"],
+    "538": [],
+    "442": [],
+}
+
+# 行の宣言なしの行（判断(ds)・同補2。器のキーの名は「評価軸の未適用」のまま）── その行に固有の理由で置ける軸がない行。枚の主軸が受ける。No.（文字列）→ 問われていること（原文の語で一文）。
+QAX_UNAPPLIED = {
+    "522": "人に物を頼み、物を渡す",
+    "546": "人に物を頼み、物を渡す",
+    "538": "日常の物やサービスを求め、提供する",
+    "442": "頼み事をし、頼み事を申し出て、頼まれたら応じる",
 }
 
 
@@ -102,7 +110,7 @@ def build(root="."):
                      "jp": tr[str(no)], "exponents": ex, "場面": scene,
                      "l1": l1, "delta": delta})
     return {'依頼・要求': {"title": TITLE, "scope": SCOPE, "type": TYPE_,
-                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
+                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "評価軸の未適用": QAX_UNAPPLIED, "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))

@@ -49,7 +49,7 @@ R = [
   "I'm willing to cover part of it, but not the full amount — let me explain why."],
  "責任の所在が争われる場面で、相手の主張を受けつつ自分の立場を通し、着地点を探る。",
  "",
- "日本語話者は対立局面で沈黙するか、逆に感情的に強く出るかの両極に振れやすい。英語の交渉苦情は I understand X, but Y（相手の承認→自分の主張）という型が定石で、冷静に but でつなぐ。謝罪の I'm sorry を安易に挟むと責任を認めた含意になり不利。",
+ "「申し訳ありませんが」で切り出す日本語の形のまま、I'm sorry から入ってしまう ── 英語の交渉では、I'm sorry は非を認めたと受け取られうる。相手の言い分を認めてから自分の主張を続ける形（I understand X, but Y）が、日本語の「おっしゃることは分かりますが」に当たる。",
  "苦情から「交渉」へ。一方的要求ではなく、相手の立場の承認と自分の譲歩限度の提示が入る。"),
 (527, "口頭",
  ["Given the inconvenience caused, I believe a full refund plus compensation for the extra costs is reasonable.",
@@ -57,7 +57,7 @@ R = [
   "This has cost me two days of work. I'd like that reflected in whatever you're offering."],
  "実害が生じた案件で、補償の根拠を筋道立てて示し、受け入れ条件と限度を明言する。",
  "",
- "「譲歩の限度を明示する」は日本語の交渉文化と最も遠い。日本語では限度をあえて曖昧にして含みで交渉するが、英語では but only if... / otherwise I'll... と条件と帰結を言語化するのが誠実で強い。曖昧なままだと足元を見られる。",
+ "日本語では、譲れる範囲をぼかして言う（「できれば」「そのあたりで」）── 英語では、どこまで譲れるかと、それを超えたらどうするかを、条件の形で言う（but only if ... / otherwise I'll ...）。",
  "交渉（526）に「論理的な根拠づけ」と「条件の明示的言語化」が加わる。口頭の梯子の到達点。"),
 # ============ 書面系列（4行）============
 (638, "書面",
@@ -79,7 +79,7 @@ R = [
   "I would be grateful if you could look into this matter and respond at your earliest convenience."],
  "苦情を含む各種公式通信を、型・スタイル・慣習に則って書き分ける。",
  "",
- "英語の公式通信は定型表現の体系（with reference to, I would be grateful if, at your earliest convenience）で動く。日本語の敬語体系とは別物なので、日本語敬語を英語に写そうとせず、英語独自の formal 定型を丸ごと語彙として習得する必要がある。",
+ "「拝啓」「〜いただければ幸いです」のような日本語の敬語の形を、訳して組み立ててしまう ── 英語の公式の手紙は、決まった言い回しをそのまま使う（with reference to / I would be grateful if / at your earliest convenience）。",
  "個別の苦情から「公式通信文一般の型」への一般化。苦情が他の書面行為（依頼・応募）と型を共有する段。"),
 (625, "書面",
  ["While I appreciate that delays can occur, a three-week silence following my formal complaint is difficult to justify.",
@@ -123,7 +123,7 @@ QUALITY_AXES = {
     "544": [],
     "533": [],
     "532": ["柔軟さ"],
-    "526": ["社会言語的適切さ"],
+    "526": [],
     "527": ["叙述の正確さ", "話題の展開"],
     "638": ["社会言語的適切さ", "言語運用の全般的範囲"],
     "629": ["話題の展開", "社会言語的適切さ"],
@@ -131,10 +131,11 @@ QUALITY_AXES = {
     "625": ["叙述の正確さ", "柔軟さ"],
 }
 
-# 未適用の行（判断(ds)）── 評価軸を置かない行の、問われていること（原文の語で一文）。No.（文字列）→ 一文。
+# 行の宣言なしの行（判断(ds)・同補2。器のキーの名は「評価軸の未適用」のまま）── その行に固有の理由で置ける軸がない行。枚の主軸が受ける。No.（文字列）→ 問われていること（原文の語で一文）。
 QAX_UNAPPLIED = {
     "544": "何かがおかしいと指摘する（例：料理が冷めている、部屋の明かりがつかない）",
     "533": "苦情を言う",
+    "526": "争いごとの解決を交渉する（不当な交通違反切符、住居の損傷の責任、事故の責めなど）",
 }
 
 

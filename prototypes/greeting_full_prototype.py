@@ -111,12 +111,17 @@ QUALITY_AXES = {
     "453": ["言語運用の全般的範囲", "流暢さ"],
     "455": ["言語運用の全般的範囲"],
     "451": ["社会言語的適切さ"],
-    "452": ["社会言語的適切さ"],
+    "452": [],
     "444": ["社会言語的適切さ"],
     "438": ["社会言語的適切さ"],
     "686": ["言語運用の全般的範囲"],
     "648": ["言語運用の全般的範囲"],
     "682": ["社会言語的適切さ", "言語運用の全般的範囲"],
+}
+
+# 行の宣言なしの行（判断(ds)・同補2。器のキーの名は「評価軸の未適用」のまま）── その行に固有の理由で置ける軸がない行。枚の主軸が受ける。No.（文字列）→ 問われていること（原文の語で一文）。
+QAX_UNAPPLIED = {
+    "452": "人の調子を尋ね、知らせに反応する",
 }
 
 
@@ -130,7 +135,7 @@ def build(root="."):
                      "jp": tr[str(no)], "exponents": ex, "場面": scene,
                      "l1": l1, "delta": delta})
     return {'挨拶・別れ・安否': {"title": TITLE, "scope": SCOPE, "type": TYPE_,
-                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
+                      "essence": ESSENCE, "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "評価軸の未適用": QAX_UNAPPLIED, "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
