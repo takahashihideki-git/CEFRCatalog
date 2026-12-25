@@ -47,11 +47,16 @@ ORIGINAL_LIMITS = {
 }
 
 # 行ごとの評価軸（判断(dl)(dp)）── No.（文字列）→ 評価軸（質の軸13本＝data/howwell_axes_182to13.json ∪ 方略の軸11本＝data/strategy_axes_106to11.json の「軸」）の名の列。
-# 順は効きの順で、先頭がその段の主役。howwell は畳んだので、軸の名はここだけが持つ。
+# 順は理由の種類の並び（同じ段→原文の語→尺度の段が名指す→範囲の指定→課題に固有。判断(ds)補）。howwell は畳んだので、軸の名はここだけが持つ。
 QUALITY_AXES = {
-    "566": ["言語運用の全般的範囲", "叙述の正確さ"],
-    "517": ["社会言語的適切さ", "叙述の正確さ"],
-    "558": ["叙述の正確さ", "一貫性・結束性"],
+    "566": ["言語運用の全般的範囲"],
+    "517": ["社会言語的適切さ"],
+    "558": [],
+}
+
+# 未適用の行（判断(ds)）── 評価軸を置かない行の、問われていること（原文の語で一文）。No.（文字列）→ 一文。
+QAX_UNAPPLIED = {
+    "558": "詳しい道順を尋ね、それに従う",
 }
 
 
@@ -66,7 +71,7 @@ def build(root="."):
         rows.append({"mode": mode, "level": d["level"], "no": no, "en": d["en"], "jp": tr[str(no)],
                      "exponents": ex, "場面": scene, "l1": l1, "delta": delta})
     return {ACT: {"title": TITLE, "scope": SCOPE, "type": TYPE_, "essence": ESSENCE,
-                  "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "rows": rows, "discussion": DISCUSSION}}
+                  "原文の限定句": ORIGINAL_LIMITS, "評価軸": QUALITY_AXES, "評価軸の未適用": QAX_UNAPPLIED, "rows": rows, "discussion": DISCUSSION}}
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
