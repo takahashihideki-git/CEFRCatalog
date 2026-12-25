@@ -772,7 +772,7 @@ if __name__ == "__main__":
                     _pos[_a2] = _i
             _found = sorted(_pos, key=lambda _k: _pos[_k])
             assert _found == _axs, f"評価軸: 宣言が howwell の軸部と不一致 {_act2} No.{_n2} 宣言{_axs}／欄{_found}"
-    qax_msg = (f" / 評価軸{len(_qax)}枚{sum(len(v) for v in _qax.values())}行（うち未適用{_qax_un_n}行）"
+    qax_msg = (f" / 評価軸{len(_qax)}枚{sum(len(v) for v in _qax.values())}行（うち行の宣言なし{_qax_un_n}行）"
                f"（評価軸語彙＝質の軸13∪方略の軸11・全行網羅・宣言か未適用の一文のどちらか一方〔判断(ds)〕・主軸の整合・軸の下端と級の整合〔判断(dn)〕・掃く前{len(_QAX_PROSE)}枚はhowwellの軸部と一致）") if _qax else ""
     # 宣言の理由の台帳（判断(ds)補、カタログ59第9便）── 掃いた枚の全行について、No.→[{軸, 種類, 手がかり}]。
     # 台帳の軸の並び＝帳簿の `評価軸`（集合も順も）。種類は五つの語彙で、順はこの並び（同じ種類が続くのは可）。
