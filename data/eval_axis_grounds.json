@@ -1690,6 +1690,105 @@
     "種類": "原文の語",
     "手がかり": "clearly distinguishing（No.1312 differentiate and eliminate ambiguity）"
    }
+  ],
+  "287": [
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1243 が同じ語 opinion で言う（行は present their opinion in simple terms、段は express opinions and attitudes in a simple way。A2+）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "in simple terms"
+   }
+  ],
+  "286": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple, direct comparisons"
+   }
+  ],
+  "283": [
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1243 が同じ句 express opinions で言う（行は express opinions …, using simple expressions、段は express opinions and attitudes in a simple way。A2+）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "using simple expressions"
+   }
+  ],
+  "284": [],
+  "285": [],
+  "281": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1288 が同じ文"
+   }
+  ],
+  "282": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple reasons"
+   }
+  ],
+  "278": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1284 が同じ文"
+   }
+  ],
+  "279": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1284 が同じ語 argument で言う（行は construct a chain of reasoned argument、段は develop a clear argument）"
+   }
+  ],
+  "280": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1285 が同じ句 the advantages and disadvantages of various options で言う"
+   }
+  ],
+  "277": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1280 が同じ文"
+   }
+  ],
+  "275": [
+   {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "formulating points precisely（No.1313 qualify opinions and statements precisely）と employing emphasis（No.1312 give emphasis。C2）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1138 が同じ語 formulate・precisely・emphasis で言う（行は formulating points precisely and employing emphasis、段は formulate thoughts precisely, give emphasis。C2）"
+   }
+  ],
+  "276": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "in well-structured language（No.1297 が同じ句）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1280 が同じ句 develop an argument systematically と highlighting … significant points で言う（B2+）"
+   }
   ]
  }
 }
