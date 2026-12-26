@@ -1789,6 +1789,133 @@
     "種類": "尺度の段が名指す",
     "手がかり": "No.1280 が同じ句 develop an argument systematically と highlighting … significant points で言う（B2+）"
    }
-  ]
+  ],
+  "314": [],
+  "312": [
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "rehearsed（No.376 recall and rehearse an appropriate set of phrases）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "basic（short は量で、範囲の指定にしない）"
+   }
+  ],
+  "313": [
+   {
+    "軸": "聞き返し",
+    "種類": "原文の語",
+    "手がかり": "ask for repetition（No.743 ask very simply for repetition。A2+）"
+   }
+  ],
+  "310": [
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "rehearsed（No.376 recall and rehearse。A2）"
+   }
+  ],
+  "311": [],
+  "308": [
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "prepared（No.375 work out how to communicate the main point(s) they want to get across）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1288 が同じ句 to be followed without difficulty most of the time で言う（B1+）"
+   },
+   {
+    "軸": "叙述の正確さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1317 が同じ句で言う（行は the main points are explained with reasonable precision、段は explain the main points … with reasonable precision。B1+）"
+   }
+  ],
+  "309": [
+   {
+    "軸": "聞き返し",
+    "種類": "原文の語",
+    "手がかり": "ask for repetition（No.743。A2+）"
+   }
+  ],
+  "307": [
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "prepared（No.375。B1）"
+   }
+  ],
+  "305": [
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "prepared（No.373 plan what is to be said and the means to say it）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1285 が同じ句 the advantages and disadvantages of various options で言う"
+   }
+  ],
+  "306": [
+   {
+    "軸": "流暢さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1327 が同じ句 with a degree of fluency and spontaneity で言う（段は without imposing strain on either party も言う）"
+   }
+  ],
+  "303": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1280 が同じ句 highlighting of significant points と relevant supporting detail で言う"
+   }
+  ],
+  "304": [
+   {
+    "軸": "流暢さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1325 が同じ句 often showing remarkable fluency and ease of expression で言う"
+   }
+  ],
+  "299": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "clear, well-structured（No.1297 が同じ語）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1279 が同じ句 at some length with subsidiary points, reasons and relevant examples で言う"
+   }
+  ],
+  "300": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "structure a longer presentation appropriately（No.1297 well-structured language, showing controlled use of organisational patterns）"
+   }
+  ],
+  "301": [],
+  "302": [
+   {
+    "軸": "流暢さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1324 が同じ句 spontaneously, almost effortlessly で言う"
+   }
+  ],
+  "297": [
+   {
+    "軸": "柔軟さ",
+    "種類": "原文の語",
+    "手がかり": "adapting the talk flexibly to meet the audience’s needs（No.1249 great flexibility in reformulating ideas … according to the situation, interlocutor）"
+   }
+  ],
+  "298": []
  }
 }

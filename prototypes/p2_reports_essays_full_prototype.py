@@ -115,7 +115,7 @@ R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
  "重要な点を適切に強調し、関連する裏づけの詳細を添えて、体系的に論を展開するエッセイや報告を書く。",
  "強調の設計（the second is decisive / this is the key point）と体系性（予告・配列・回収）。",
  "強調を「非常に」「きわめて」のような強めの語に頼り、very important を重ねてしまう ── 英語の報告では、どれが要の論点かを文で言う（Second — and this is the key point — ...）。",
- "論を組み立てる梯子で、B2 の No.359 の次の段。賛否の理由と選択肢の説明から、論の体系的な展開へ ── 重要な点を適切に強調し、関連する裏づけの詳細を添える。話す側の同じ級に、同じ文の段が二つある（「論の提示」No.277、「聴衆への講演」No.303）。質の尺度「話題の展開」の B2+ も同じ文（No.1280）。",
+ "論を組み立てる梯子で、B2 の No.359 の次の段。賛否の理由と選択肢の説明から、論の体系的な展開へ ── 重要な点を適切に強調し、関連する裏づけの詳細を添える。話す側の同じ級に、同じ言い方の段が二つある。「論の提示」No.277 は、この文から「エッセイや報告を書く」を除いた文。「聴衆への講演」No.303 は、発表について、重要な点の強調と詳細による裏づけという同じ二つの句を言う。質の尺度「話題の展開」の B2+ の段（No.1280）は、No.277 と同じ文。",
 ),
 357: (
  ["How our bread reaches the shops: flour arrives at the factory at night and is tested for quality. The dough is then mixed and left to rise twice — once all together, and once shaped in tins. After baking, the loaves cool for exactly one hour; warm bread cannot be sliced cleanly. Finally, the vans load at five in the morning, following a route that puts the farthest shop first."],

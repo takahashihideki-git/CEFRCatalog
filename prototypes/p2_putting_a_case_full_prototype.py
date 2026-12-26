@@ -112,7 +112,7 @@ R = {  # no -> (exponents, 場面, 組み立て, l1, delta)  列名は判断(dq)
  "会議で、売上が落ちた原因のような主題について、重要な点を際立たせ、関連する詳細で裏づけながら、論を体系的に述べる。",
  "論点の数と、どれが要かを先に言う（Let me make three points, and the second is the key one）。論点を順に述べ、最後に結論でまとめる（So the price change is the most likely cause.）。",
  "「本当に大事なんです」と、文末や繰り返しで強める日本語の形のまま、声の強さで強調しようとする ── 英語では、どれが要の論点かを言葉で言う（Second, and most importantly, ...）。",
- "論を組み立てる梯子で、B2 の二段（No.278・279）の次の段。論を体系的に展開し、重要な点を適切に強調し、関連する詳細で裏づける。書く側の同じ級に、同じ文の段がある（「報告と小論」No.356）。準備した発表の側の同じ級にも、ほぼ同じ文の段がある（「聴衆への講演」No.303）。質の尺度「話題の展開」の B2+ も同じ文（No.1280）。",
+ "論を組み立てる梯子で、B2 の二段（No.278・279）の次の段。論を体系的に展開し、重要な点を適切に強調し、関連する詳細で裏づける。書く側の同じ級に、この文に「エッセイや報告を書く」が頭についた段がある（「報告と小論」No.356）。準備した発表の側の同じ級の段は、重要な点の強調と詳細による裏づけという同じ二つの句を持つ（「聴衆への講演」No.303）。質の尺度「話題の展開」の B2+ も同じ文（No.1280）。",
 ),
 275: (
  ["The question is not whether we regulate AI, but at which layer. Regulate the model itself, and you freeze today's technology into law. Regulate the use — medical, legal, financial — and the rules stay meaningful as models change. That is precisely why use-based regulation, and only use-based regulation, can last."],
