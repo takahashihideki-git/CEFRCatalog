@@ -1546,6 +1546,150 @@
     "種類": "範囲の指定",
     "手がかり": "in a simple way"
    }
+  ],
+  "366": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "linking sentences with connectors（No.1308 が同じ接続語を挙げる）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple texts"
+   }
+  ],
+  "367": [
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1243 が同じ語 opinions で言う（行は give their impressions and opinions、段は express opinions and attitudes in a simple way。A2+）"
+   },
+   {
+    "軸": "語彙の範囲",
+    "種類": "範囲の指定",
+    "手がかり": "basic everyday vocabulary"
+   }
+  ],
+  "364": [
+   {
+    "軸": "話題の展開",
+    "種類": "原文の語",
+    "手がかり": "in a standard conventionalised format（No.1289 the conventional structure of the text type）"
+   },
+   {
+    "軸": "叙述の正確さ",
+    "種類": "課題に固有",
+    "手がかり": "事実の情報を伝える報告で、情報が取り違えなく伝わることが問われる（この枚で事実の報告は 364・363 の2行）"
+   }
+  ],
+  "365": [],
+  "361": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple（short, simple essays の simple。short は量で、範囲の指定にしない）"
+   }
+  ],
+  "362": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1285 が同じ句 advantages and disadvantages で言う（B2）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "using simple language"
+   }
+  ],
+  "363": [
+   {
+    "軸": "叙述の正確さ",
+    "種類": "課題に固有",
+    "手がかり": "集まった事実の情報を要約して報告する課題で、情報が取り違えなく伝わることが問われる（この枚で事実の報告は 364・363 の2行）"
+   }
+  ],
+  "359": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1285 が同じ句 the advantages and disadvantages of various options で、No.1284 が同じ句 develop … argument で言う"
+   }
+  ],
+  "360": [],
+  "356": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1280 が同じ文"
+   }
+  ],
+  "357": [
+   {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "detailed"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1283 が同じ語 description と detail で言う（行は a detailed description、段は develop a clear description … with relevant supporting detail。B2）"
+   }
+  ],
+  "358": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1285 が同じ語 evaluate で言う（行は evaluate different ideas or solutions、段は evaluate the advantages and disadvantages of various options。B2）"
+   }
+  ],
+  "353": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "clear, well-structured（No.1297 が同じ語）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "原文の語",
+    "手がかり": "underlining the relevant salient issues（No.1280 highlighting of significant points。B2+）"
+   }
+  ],
+  "354": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1279 がほぼ同じ文"
+   }
+  ],
+  "355": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1278 が同じ句 a suitable introduction and conclusion で言う"
+   }
+  ],
+  "350": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "clear, smoothly flowing（No.1297 が同じ語。C1）"
+   }
+  ],
+  "351": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "logical structure（No.1296 organisational patterns）"
+   }
+  ],
+  "352": [
+   {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "clearly distinguishing（No.1312 differentiate and eliminate ambiguity）"
+   }
   ]
  }
 }
