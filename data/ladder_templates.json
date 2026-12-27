@@ -299,7 +299,7 @@
     },
     "背骨": "談話の組み立ての複雑化。レベル梯子は管理課題（第1柱）でなく組み立ての複雑化に宿る（判断(y)(b)＝判断(p)「梯子は管理課題に宿る」の第2柱拡張）。段名はCEFR原文語彙に係留する。 系（叙述／論証）をまたぐ検証（判断(ac)・第三号第四号）により精緻化：背骨は二層 ── 外枠（口頭＝受け手基準への漸近／書面＝接続に始まり読者適合に終わる）は系に依存せず、中身（叙述＝時間軸の組み立て／論証＝論理軸の組み立て）が系ごとに差し替わる。受け手基準の入る高さは系で異なる（叙述＝上端 memorable C2／論証＝B1+ followed ── 論証は最初から聞き手の追跡を人質に取る）。 第三族（教示）の検証（判断(ae)・第五号）でさらに精緻化：中身の軸は時間軸・論理軸に続く第三の軸＝**精度の軸**（受け手が使える形にするための正確さ）。受け手基準の入る高さという指標は教示族では**そもそも文言に現れない** ── 基準語が reliably／precision／clearly と送り手側の精度に寄る（情報提示では受け手の理解が達成の定義そのものであるため独立した基準として析出しない）。受け手基準の出現位置（叙述＝C2／論証＝B1+／教示＝不在）が族の署名になる。 第六号（判断(af)(ag)・聴衆への講演）で初の口頭束スケールを確認：束は書面の専売でなく聴衆の実在する場の性質から生じ、族糸（論証）＋固有糸（講述・質疑応答）の重奏として書ける。受け手基準の最早出現はB1（308 followed without difficulty）で、聴衆の実在が基準を全域に浸透させる。第七号（公共アナウンス）は単糸4行の最小構成＝族無所属（並行対ゼロ）で、梯子は内容の構成でなく送達の精度（韻律）に宿る。",
     "背骨の段名列": {
-     "口頭（叙述族）": "定型句→列挙 list→線形連鎖 sequence→詳細 detailed→意味づけ significance→統合 integrating→効果 memorable",
+     "口頭（叙述族）": "定型句→列挙 list→点の連なり sequence→詳細 detailed→意味づけ significance→統合 integrating→効果 memorable",
      "書面（叙述族）": "孤立句→連なり series→接続 connectives/linked→まとまり connected→順序の明示 signal sequence→関係の明示＋ジャンル慣習 marking relationships / conventions→読者適合 style appropriate to the reader→効果 engaging / impact",
      "口頭（論証族）": "直言 simple terms→比較 comparisons→理由 reasons→追跡可能 followed→連鎖 chain→体系化・強調 systematically/highlighting→精密化・相手視点・締め括り precisely/perspective/concluding",
      "書面（論証族）": "接続 connectors→定型書式 format→器 essays→展開 develops→統合 synthesise→体系化・強調 systematically/highlighting→構成設計 introduction and conclusion→読者のための論理構造 logical structure/reader",
