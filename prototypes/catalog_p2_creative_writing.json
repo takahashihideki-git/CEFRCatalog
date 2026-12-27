@@ -74,6 +74,88 @@
     "appropriately"
    ]
   },
+  "評価軸": {
+   "346": [
+    "言語運用の全般的範囲"
+   ],
+   "347": [
+    "言語運用の全般的範囲"
+   ],
+   "348": [
+    "言語運用の全般的範囲",
+    "語彙の範囲"
+   ],
+   "342": [
+    "言語運用の全般的範囲"
+   ],
+   "343": [
+    "言語運用の全般的範囲"
+   ],
+   "344": [
+    "一貫性・結束性",
+    "言語運用の全般的範囲",
+    "語彙の範囲"
+   ],
+   "345": [],
+   "339": [
+    "一貫性・結束性"
+   ],
+   "340": [
+    "言語運用の全般的範囲"
+   ],
+   "341": [
+    "話題の展開"
+   ],
+   "335": [
+    "話題の展開"
+   ],
+   "336": [
+    "一貫性・結束性",
+    "言語運用の全般的範囲"
+   ],
+   "337": [],
+   "338": [],
+   "333": [
+    "話題の展開"
+   ],
+   "334": [
+    "言語運用の全般的範囲"
+   ],
+   "331": [
+    "話題の展開",
+    "言語運用の全般的範囲"
+   ],
+   "332": [],
+   "330": [
+    "一貫性・結束性",
+    "話題の展開"
+   ],
+   "327": [
+    "一貫性・結束性",
+    "話題の展開",
+    "柔軟さ"
+   ],
+   "328": [
+    "語彙の範囲",
+    "社会言語的適切さ"
+   ],
+   "329": [],
+   "325": [
+    "一貫性・結束性",
+    "話題の展開"
+   ],
+   "326": [
+    "語彙の範囲",
+    "社会言語的適切さ"
+   ]
+  },
+  "評価軸の未適用": {
+   "345": "物語の書き出しを書く、または物語の続きを書く",
+   "337": "出来事や最近の旅を、現実のものでも想像上のものでも書く",
+   "338": "物語を書く",
+   "332": "映画・本・演劇の評を書く",
+   "329": "文化的な催しや文学作品の、詳細で批評的な評を書く"
+  },
   "rows": [
    {
     "mode": "書面",
@@ -85,10 +167,10 @@
      "My name is Aki. I live in Osaka. I am a student.",
      "This is Tom. Tom is my cat. He can talk. He likes TV."
     ],
-    "場面": "自分のこと、そして想像上の人物（しゃべる猫でもよい）について、住まいと活動を簡単な句や文で書く。",
-    "組み立て": "単文の正確さ（be動詞・一般動詞）。現実と虚構を同じ構文で書ける。",
-    "l1": "主語の明示とbe動詞の脱落（×I student）。想像上の人物に特別な言語装置は要らない ── He can talk. の一文で虚構が立つ。書くこと自体の敷居を、現実の自分紹介と同じ高さまで下げる。",
-    "delta": "書面梯子の起点。自己提示糸に虚構の芽が同居する ── Creative writing の「創作」がA1から副次元として寄生する記述文内証拠。"
+    "場面": "自己紹介のカードやノートのような場に、自分のこと（名前、住んでいる所、していること）を書く。想像上の人物（例では、話す猫）のことも、同じように書く。",
+    "組み立て": "原文が言うのは、簡単な句と文で書くこと（simple phrases and sentences）。例に置いたのは、be動詞の文と一般動詞の現在形の文を一つずつ並べる形（I live in Osaka. I am a student.）。想像上の人物のことも、同じ形の文で書いている（Tom is my cat. He can talk.）。",
+    "l1": "「大阪に住んでいます」「学生です」と主語を言わない日本語の形のまま、主語や be動詞を落とす（×Live in Osaka. ×I student.）── 英語では I と am を毎回書く。",
+    "delta": "自分を述べる梯子の最初の段で、この尺度のいちばん下の級（Pre-A1 に段はない）。自分と想像上の人物について、住んでいる所としていることを、簡単な句と文で書く。想像を言う語を持つ段は、この尺度に五つあり（この段、A2 の No.343、B1 の No.337、B2+ の No.330、C1 の No.327）、この段がその最初。同じ A1 に、ほぼ同じ題材の段が二つある ── 話す側の「叙述・経験の語り」No.258（自分のこと、していること、住んでいる所を述べる）と、やりとりの側の「事実情報の授受」No.575（自分と他の人について、住んでいる所、知っている人、持っている物をたずね、答える）。想像上の人物を言うのは、この段だけ。"
    },
    {
     "mode": "書面",
@@ -99,10 +181,10 @@
     "exponents": [
      "My room is small. There is a bed and a desk. The wall is blue. I like my room."
     ],
-    "場面": "部屋の様子をごく簡単な言葉で書く。",
-    "組み立て": "There is/are 構文。基本形容詞（大小・色）。",
-    "l1": "There is/are の導入（×My room is a bed）。日本語の「〜がある」を主語にしない。冠詞 a/the の初出域。",
-    "delta": "静的描写糸の起点：空間をひとつ選んで属性を並べる。口頭側の起点（259＝日課）と素材が違う ── 書面は目の前の空間から始まる。"
+    "場面": "自分の部屋を紹介する短い文章を書く。原文が言う題材は、部屋の様子。",
+    "組み立て": "原文が言うのは「ごく簡単な言葉で」（in very simple language）まで。例に置いたのは、There is で部屋にある物を言う文（There is a bed and a desk.）と、形容詞で大きさや色を言う文（My room is small. The wall is blue.）。",
+    "l1": "「部屋にはベッドがあります」の「部屋は」をそのまま主語にして、be動詞でつなぐ（×My room is a bed）── 英語では There is で言う。「ベッドと机がある」のまま、a を落とす（×There is bed and desk）── 日本語には冠詞に当たる語がない。",
+    "delta": "描く梯子の最初の段（同じ A1 に No.348 がある）。部屋の様子を、ごく簡単な言葉で書く。話す側の描く梯子の最初の段は、同じ A1 で、日常生活の事柄を述べる（「叙述・経験の語り」No.259）── そちらは、事前に準備できれば、という但し書きを持ち、こちらは持たない。"
    },
    {
     "mode": "書面",
@@ -114,10 +196,10 @@
      "This is my bag. It is red. It is big.",
      "My cup is small and white. It is old, but I like it."
     ],
-    "場面": "日常の事物（車の色、大小など）を簡単な語と句で書く。",
-    "組み立て": "属性形容詞の述語位置での正確な使用（It is red / big / old）。",
-    "l1": "まず述語位置（It is red.）で属性を言い切る ── 名詞修飾の語順（a big red bag）は次の段でよい。「古いけど好き」の but が最初の論理接続になる。",
-    "delta": "静的描写糸：部屋という空間（347）→ 個々の事物の属性へ。描写の最小単位＝属性の言明。"
+    "場面": "持ち物を紹介するカードのような場に、かばんやカップのような身の回りの物の、色や大きさを書く。",
+    "組み立て": "原文が言うのは、簡単な語と句を使うこと（simple words/signs and phrases）。例に置いたのは、It is のあとに色・大きさ・古さを言う形（It is red. It is big.）と、but で二つのことをつなぐ文（It is old, but I like it.）。",
+    "l1": "「古いけど、好きです」と、好きなものを言わずに済ませる日本語の形のまま、it を落とす（×It is old, but I like.）── 英語では like のあとに it を書く。",
+    "delta": "描く梯子の A1 の二つの段の一つ（もう一つは No.347）。日常の物について、色や大きさのようなことを、簡単な語と句で書く。No.347 は部屋という場所を、こちらは一つひとつの物を題材にする。同じ A1 に、物の名と形・色を言う段がある（「情報のまとまった提供」No.272 ── 人に見せながら言う段で、事前に準備できれば、という但し書きがつく）。この梯子の次の段は A2+ の No.339 で、あいだの A2 に段はない。"
    },
    {
     "mode": "書面",
@@ -128,10 +210,10 @@
     "exponents": [
      "There are three people in my family: my mother, my father and me. We live in a flat near a big park. I finished junior high school last year. Now I study at a high school in the city."
     ],
-    "場面": "自己紹介文・プロフィール欄などに、家族・住まい・学歴・現在の仕事や学業を一連の文で書く。",
-    "組み立て": "There is/are。過去形と現在形の使い分け（finished / study）。「一連の」文の並び。",
-    "l1": "家族構成は There are X people in my family が定型（×My family is four people）。「実家」「進学する」など日本語の制度語彙を直訳しない ── 口頭254と同型の注意が書面でも立つ（並行対の内部証拠）。",
-    "delta": "自己提示糸：自分と想像の人物（346）→ 境遇の描写へ話題領域が拡張。（モード間並行対：口頭 describing experience No.254）"
+    "場面": "自己紹介の文章やプロフィールの欄のような場に、家族、住まい、学歴、いまの（または直近の）仕事や学業のことを書く。",
+    "組み立て": "原文が言うのは、一連の簡単な句と文で書くこと（a series of simple phrases and sentences）。例に置いたのは、There are で家族の人数を言う形と、済んだこと（finished）といまのこと（study）を過去形と現在形で書き分ける形。",
+    "l1": "「家族は三人です」のまま、My family is three people と書く ── 英語では There are three people in my family と書く。「進学する」に当たる一語を探して止まる ── study at a high school のような平易な句で足りる。",
+    "delta": "自分を述べる梯子で、A1 の No.346 の次の段。この梯子の最後の級（A2+ から上に、この梯子の段はない）。自分と想像上の人物の、住んでいる所としていることから、家族・生活の状況・学歴・現在または直近の仕事へ、題材が広がる。句と文に「一連の」（a series of）がつく。話す側の同じ級に、同じ題材を並べる段がある（「叙述・経験の語り」No.254 ── そちらは文の形を言わない）。"
    },
    {
     "mode": "書面",
@@ -143,10 +225,10 @@
      "Mia Storm is a singer. She was born on a small island. She loved the sea and old songs. At ten, she made her first song. Now she sings all over the world.",
      "Rain, rain on my window, / soft and slow. / The cat sleeps, the tea is hot, / and I don't want to go."
     ],
-    "場面": "想像上の人物の短い伝記を書く。人についての簡単な詩を書く。",
-    "組み立て": "伝記の過去形（was born / loved / made）と現在への切り替え（Now she sings）。詩は語の選択と並置・リフレイン。",
-    "l1": "伝記の時制は過去に固定し、現在との切り替えを Now で明示。詩に「韻を踏まねば」の負荷を持ち込まない ── simple poems は並置と繰り返しで足りる（Rain, rain）。虚構の人物は現実の伝記と同じ型で書ける。",
-    "delta": "語り糸に虚構がジャンルとして自立する最初の行（346の芽→伝記・詩）。韻文形式は全24件で本行のみ ── 形式固有の副タグとして記録。"
+    "場面": "想像上の人物（例では、歌手）の短い伝記を書く。人について、短い詩を書く。",
+    "組み立て": "原文が言うのは、短く簡単であること（short, simple）。例に置いたのは、伝記では、過去形で生い立ちを書き（was born / loved / made）、Now で現在形に切り替える形。詩では、短い句を並べ、同じ語を繰り返す形（Rain, rain）。",
+    "l1": "",
+    "delta": "語る梯子の A2 の三つの段の一つ（ほかは No.344・345）。この梯子は、この級から始まる。想像上の人物の短く簡単な伝記と、人についての簡単な詩を書く。詩を書くことを言う段は、この尺度でこの段だけ。想像を言う語は、A1 の No.346（想像上の人物）に続いて二度目。読む側の同じ A2 に、人の生涯についての簡単な記述を読む段がある（「楽しみに読む」No.200）。簡単な詩を読む段は B1+ にある（「楽しみに読む」No.194）。"
    },
    {
     "mode": "書面",
@@ -157,10 +239,10 @@
     "exponents": [
      "Saturday. I went to the pool with Emi. The water was cold, but we swam for an hour. After that, we ate ice cream because we were very hungry. It was a good day."
     ],
-    "場面": "日記に、その日の活動（日課・外出・スポーツ・趣味）・人・場所を書く。",
-    "組み立て": "接続詞 and / but / because の使い分け（記述文が名指しする最初の結束装置）。過去形の安定。",
-    "l1": "「〜て、〜て」を and の連打で写さない ── but（逆接）と because（理由）で文と文の関係を選ぶ。because 節を独立文にしない（×Because we were hungry.）。日付・断片（Saturday.）で始めてよいのは日記というジャンルの慣習。",
-    "delta": "結束の条件句（and, but, because）がここで初めて背骨に入る ── 339 linked sentences → 336 connected text → 333 明示的シグナルへと昇格していく列の起点。ジャンル＝日記（書面固有の私的記録）。"
+    "場面": "日記に、その日にしたこと、一緒にいた人、行った所を書く。",
+    "組み立て": "原文が言うのは、基本的で具体的な語彙と、and・but・because のような簡単な接続語でつないだ簡単な句と文（simple connectives like “and”, “but” and “because”）。例に置いたのは、曜日の一語で始め（Saturday.）、過去形の文を but / After that / because でつなぐ形。曜日だけで始めるのは、日記の書き方。",
+    "l1": "「プールに行って、泳いで、アイスを食べた」と「〜て」で続ける日本語の形のまま、and で全部つなぐ ── 例は but と because を使い分ける。「おなかがすいていたから。」と理由だけを一文にする日本語の形のまま、Because we were very hungry. を独立の文にする ── 英語では、because の節は前の文につなぐ。",
+    "delta": "語る梯子の A2 の三つの段の一つ（ほかは No.343・345）。日記に、活動（日課、外出、スポーツ、趣味など）・人・場所を書く。基本的で具体的な語彙と、and・but・because のような簡単な接続語でつないだ簡単な句と文で、という限定がつく。接続語を名指す段は、この尺度でここが最初で、このあと、文のつなぎ方を言う段が級を上がりながら続く ── A2+ の No.339（つながった文）、B1 の No.336（つながった文章）、B2+ の No.330（考えどうしの関係を示す）。同じ A2 に、同じ接続語を挙げる段が二つある ── 質の尺度「一貫性・結束性」の No.1308（and, but, because）と、「報告と小論」No.366（and, because, then）。"
    },
    {
     "mode": "書面",
@@ -171,10 +253,10 @@
     "exponents": [
      "One day, a small dog found an old key in the park. He took it home. 'What does it open?' he thought. That night, he heard a sound at the door..."
     ],
-    "場面": "辞書・参考資料（動詞活用表など）を引きながら、物語の書き出しを書く、または物語の続きを書く。",
-    "組み立て": "物語の開始定型（One day）。過去形（不規則動詞は表を引いてよい）。地の文とセリフの書き分け。",
-    "l1": "支援条件（辞書・活用表）は行の一部 ── 暗記していない不規則過去形は引いてよい、というのが記述文の設計。書き出し定型（One day / Once upon a time）の在庫を持つ。地の文＝過去形・セリフや思考＝現在形の混在を恐れない。",
-    "delta": "語り糸の書面最下段＝支援つき部分構築（導入だけ・続きだけでよい）。口頭260「事前準備」条件の書面対＝支え型条件句（第1柱・条件句二型の支え型が第2柱書面に初出）。341（支援なしの一話完結）への前段。"
+    "場面": "辞書や教科書の動詞の表を引きながら、物語の書き出しを書く。または、途中まである物語の続きを書く。",
+    "組み立て": "原文が言うのは、辞書と参考資料（教科書の動詞の時制の表など）を引けること、という但し書き。例に置いたのは、One day で始め、過去形で進め（found / took / heard）、登場人物の考えを引用符で入れ（'What does it open?' he thought.）、続きがあるところで止める形。",
+    "l1": "",
+    "delta": "語る梯子の A2 の三つの段の一つ（ほかは No.343・344）。物語の書き出しを書く、または物語の続きを書く。辞書と参考資料を引ければ、という但し書きがつく。但し書き（provided）を持つ段は、この尺度でこの段だけ。辞書を引くことを言う但し書きは、やりとりの側の書く段の、もっと下の級にもある（「自己に関する情報提供」Pre-A1 の No.650、「意見・見解の表明」A1 の No.647）。書く側のほかの尺度で但し書きを持つ段は C1 にある（「報告と小論」No.355 ── 話題が関心分野の中にあり、書き直しと推敲の機会があれば）。同じ梯子の A2+ の No.341 は、但し書きなしで、簡単な物語を語る。"
    },
    {
     "mode": "書面",
@@ -185,10 +267,10 @@
     "exponents": [
      "I work in a small bakery near the station. The shop opens at seven, so my day starts early. My boss is strict but kind, and the smell of bread makes every morning better."
     ],
-    "場面": "人・場所・仕事や学習経験など、身の回りの日常的な事柄を、つながりのある文で書く。",
-    "組み立て": "linked sentences ── so / and / but による文間接続。一つの話題の一貫。",
-    "l1": "一文一情報で切ってから接続語で結ぶ（長い一文に詰め込まない）。so（結果）と because（理由）の向きの混同に注意。makes A + 形容詞（無生物主語）は日本語から出にくい接続の型。",
-    "delta": "静的描写糸：属性の言明（348）→ 接続された記述へ。背骨：simple connectives（344）→ linked sentences ── 結束条件句の第二段。（モード間並行対：口頭 describing experience No.249）"
+    "場面": "職場や学校のような、身の回りのことを紹介する文章を書く。原文が挙げる題材は、人、場所、仕事や学習の経験。",
+    "組み立て": "原文が言うのは、つながった文で書くこと（in linked sentences）。例に置いたのは、so / but / and で文と文、語と語をつなぎ、一つの話題（職場）で通す形。",
+    "l1": "「7時に開くので、朝が早い」の「ので」を so と覚え、理由の側に so を置く（×So the shop opens at seven, my day starts early.）── so は結果の側に、because は理由の側に置く。",
+    "delta": "描く梯子で、A1 の二つの段（No.347・348）の次の段（あいだの A2 に、この梯子の段はない）。部屋や物から、身の回りの日常的な事柄（人、場所、仕事や学習の経験）へ。「つながった文で」（in linked sentences）という限定がつく。話す側の同じ級に、この限定のない同じ文の段がある（「叙述・経験の語り」No.249）。質の尺度「一貫性・結束性」の A2+ の段が、ごく頻繁に使うつなぎの言葉で簡単な文をつなぐことを言う（No.1307）。"
    },
    {
     "mode": "書面",
@@ -199,10 +281,10 @@
     "exponents": [
      "Last Sunday, I climbed a mountain with my club. The weather was perfect. I was tired but happy. I want to go again."
     ],
-    "場面": "出来事・過去の活動・個人的経験のごく短い記述を書く（SNSの投稿・簡単な報告）。",
-    "組み立て": "過去形の安定。時間表現（Last Sunday）。感想一文の締め。",
-    "l1": "過去形の一貫（climbed / was を途中で現在形に戻さない）。締めの感想でも主語を落とさない（×Was fun.）。tired but happy ── 逆接で気持ちの二面を並べる最小の技術。",
-    "delta": "語り糸：支援つき虚構（345）→ 実体験の自立した短叙述へ。（モード間並行対：口頭 describing experience No.250）"
+    "場面": "SNS の投稿や短い報告のような場に、週末にしたことや、あった出来事を、ごく短く書く。",
+    "組み立て": "原文が言うのは、ごく短く基本的に書くこと（very short, basic descriptions）。例に置いたのは、時を言う句（Last Sunday）で始め、過去形の短い文を並べ、気持ちの一文と、これからの望みの一文で終える形（I was tired but happy. I want to go again.）。",
+    "l1": "「疲れたけど楽しかった。」と主語を言わない日本語の形のまま、主語を落とす（×Tired but happy. ×Was fun.）── 英語では I was と書く。",
+    "delta": "語る梯子の A2+ の二つの段の一つ（もう一つは No.341）。出来事、過去の活動、個人的な経験を、ごく短く基本的に書く。A2 の三つの段は書くものの種類（伝記と詩、日記、物語の書き出し）を言い、この段は題材を言う。話す側の同じ級に、近い文の段がある（「叙述・経験の語り」No.250 ── 出来事や活動を、短く基本的に述べる）。「過去の活動と個人的な経験」は、話す側の同じ級のもう一つの段と同じ句（「叙述・経験の語り」No.251）。"
    },
    {
     "mode": "書面",
@@ -213,10 +295,10 @@
     "exponents": [
      "In 2100, people live under the sea. My house is a big glass ball. Fish swim past my window every morning. I go to school by small boat. One day, I want to see the sky."
     ],
-    "場面": "簡単な物語（休暇の出来事や、遠い未来の生活など）を書く。",
-    "組み立て": "設定→日常→展望という物語の枠。設定描写の現在形と、will / want to の展望。",
-    "l1": "未来生活の叙述は現在形で世界を立てる（×全文を will にしない）── 設定の現在形は英語の語りの規約。「休暇の出来事」（実）と「未来の生活」（虚）が同格の例示 ── 実と虚は同じ課題の素材にすぎない。",
-    "delta": "語り糸：部分構築（345）→ 一話をひとりで完結。虚構副次元が e.g. の中で実体験と同格に明文化される行。"
+    "場面": "簡単な物語を書く。原文が例に挙げるのは、休暇の出来事と、遠い未来の生活。例に置いたのは、2100年の、海の中の暮らし。",
+    "組み立て": "原文が言うのは、簡単な物語であること（a simple story）。例に置いたのは、年を言って場面を置き（In 2100）、現在形でその世界の暮らしを書き（Fish swim past my window every morning.）、want to で望みを言って終える形。未来の話でも、will を使わずに現在形で書いている。",
+    "l1": "",
+    "delta": "語る梯子の A2+ の二つの段の一つ（もう一つは No.340）。簡単な物語を語る。原文の例は、休暇の出来事と、遠い未来の生活 ── 現実にあったことと、想像したことが、同じ例の中に並ぶ。A2 の No.345 は、物語の書き出しか続きを書く段で、辞書を引ければ、という但し書きがつく。この段は物語を語ると言い、但し書きがない。同じ A2+ に、「物語を語る」（tell a story）という同じ句の段がある ── 話す側の「叙述・経験の語り」No.248 と、質の尺度「話題の展開」の No.1291（どちらも、簡単な項目の列挙として、がつく同じ文）。"
    },
    {
     "mode": "書面",
@@ -227,10 +309,10 @@
     "exponents": [
      "I grow vegetables on my balcony. Tomatoes are the easiest: they only need sun, water and a little care every day. This year I am also trying carrots, which grow slowly and quietly under the ground. Watching my small garden change every week gives me something the supermarket can never sell."
     ],
-    "場面": "関心分野内の身近な主題を、率直で詳細に記述する（ブログ・趣味の紹介文）。",
-    "組み立て": "話題の展開（一つの主題を細部で支える）。語彙範囲（趣味領域の具体語）。関係詞による情報の追加。",
-    "l1": "detailed は「長い」ではなく細部の具体（数・頻度・手順）。「〜が好きです。楽しいです」の感想並置から、細部が好意を証明する組み立てへ。無生物主語の締め（Watching ... gives me ...）は日本語から出にくい。",
-    "delta": "静的描写糸：接続された記述（339）→ 率直で詳細な記述へ。（モード間並行対：口頭 describing experience No.240）"
+    "場面": "ブログや趣味の紹介文のような場に、自分の関心のあること（例では、ベランダの野菜づくり）を、細かいところまで書く。",
+    "組み立て": "原文が言うのは、率直で詳細であること（straightforward, detailed）と、主題が関心分野のさまざまな身近なものであること。「詳細」は長さのことではない ── 例に置いたのは、何がどのくらい要るか（sun, water and a little care every day）のような細部を書き、関係詞で説明を足す形（carrots, which grow slowly and quietly under the ground）。",
+    "l1": "「野菜づくりが好きです。楽しいです。」と気持ちの語を並べる日本語の形のまま、I like it. It is fun. と続ける ── 例は、何をどう育てているかを書いて、好きであることを伝える。",
+    "delta": "描く梯子で、A2+ の No.339 の次の段。身の回りの日常的な事柄から、関心分野のさまざまな身近な主題へ。「つながった文で」という限定に代わって、「率直で詳細な」（straightforward, detailed）記述になる。話す側の同じ級に、ほぼ同じ文の段があり、そちらには「詳細な」がつかない（「叙述・経験の語り」No.240）。質の尺度「話題の展開」の B1 に、率直な語りや記述を、点の連なりとして述べる段がある（No.1290）。この梯子の次の段は B2 の No.331 で、あいだの B1+ に段はない。"
    },
    {
     "mode": "書面",
@@ -241,10 +323,10 @@
     "exponents": [
      "Last spring, I spent two weeks helping on a farm in Nagano. At first, I was nervous, because I had never worked outside before. The mornings were cold and my hands hurt, but slowly I started to enjoy the quiet work. When the family thanked me on the last day, I almost cried. I came home tired, and a little lighter."
     ],
-    "場面": "経験を、感情と反応を織り込みながら、まとまった簡単な文章で綴る（体験記・ブログ・手紙）。",
-    "組み立て": "connected text（時系列＋心情の二重線）。感情語彙の解像度（nervous / enjoy / almost cried）。",
-    "l1": "感情を「楽しかったです」の総括一語で締めず、場面ごとの反応（At first ... but slowly ...）として分散配置する ── 心情曲線を文章の設計に写す。書面は推敲できるぶん、口頭より開示の敷居が下がる（almost cried と書けるか）── 開示量の較差問題の書面側。",
-    "delta": "感情・評価糸の書面唯一の行 ── 口頭側の5行梯子（261→253→239→242→238）がここ1行に縮約され、以降は統合（327のpersonal style）へ吸収される。背骨：linked sentences（339）→ connected text。（モード間並行対：口頭 describing experience No.242）"
+    "場面": "体験記や手紙のような場に、自分の経験（例では、農家での二週間の手伝い）を、そのときの気持ちと一緒に書く。",
+    "組み立て": "原文が言うのは、簡単な、つながった文章で書くこと（in simple, connected text）と、気持ちと反応を述べること。例に置いたのは、起きた順に出来事を書き、At first / but slowly / When … で、そのときどきの気持ちを添える形（I was nervous … I started to enjoy … I almost cried）。",
+    "l1": "「楽しかったです」「いい経験になりました」と最後に一言でまとめる日本語の作文の形のまま、It was a good experience. で締める ── 例は、場面ごとに、そのときの気持ちを書く。",
+    "delta": "気持ちを言う梯子の、この尺度でただ一つの段。経験を語り、そのときの気持ちと反応を、簡単な、つながった文章で書く。話す側では、気持ちを言う段が五つの級にある（「叙述・経験の語り」の Pre-A1 の No.261、A2+ の No.253、B1 の No.242、B1+ の No.239、B2 の No.238）── 書く側のこの尺度には、B1 のこの段しかない。話す側の同じ級の No.242 は、ほぼ同じ文で、「詳しく」（detailed）がつき、「簡単な、つながった文章で」がつかない。文のつなぎ方を言う段としては、A2+ の No.339（つながった文）に続く。質の尺度「一貫性・結束性」の B1 に、短い要素をつないで、つながった点の連なりにする段がある（No.1304）。やりとりの側の同じ級に、経験・気持ち・出来事を書く段がある（「感情の表出」No.639 ── 手紙、No.678 ── オンラインの投稿）。"
    },
    {
     "mode": "書面",
@@ -255,10 +337,10 @@
     "exponents": [
      "Last month, I finally took the night train to the north — a trip I had planned for years. I slept badly, woke up at five, and watched the sea appear in the grey morning light. The old town smelled of apples and rain. I walked all day, ate too much at the market, and decided to miss my last train home."
     ],
-    "場面": "出来事や最近の旅行（現実でも想像でもよい）の記述を書く（旅行記・紀行文）。",
-    "組み立て": "過去形の連なりのリズム（短い動詞句の連続）。五感の細部（smelled of ...）。ダッシュによる補足。",
-    "l1": "「楽しかった」と書かずに事実の列で語る（slept badly / ate too much / decided to miss）── 事実の選択が感想の代わりに働く、書面叙述の基本技術。real or imagined の明文化＝取材なしで書いてよい（想像の旅行記も同じ can-do）。",
-    "delta": "語り糸：短叙述（340）→ 一つの出来事を場面の連なりとして構成。虚構副次元が「real or imagined」として記述文本文に昇格。"
+    "場面": "旅行記のような場に、出来事や最近の旅のことを書く。現実にあったことでも、想像したことでもよい。",
+    "組み立て": "原文は文の形を言わない。例に置いたのは、過去形の短い動詞の句を続け（I slept badly, woke up at five, and watched the sea appear …）、匂いや光の細部を書き（smelled of apples and rain）、ダッシュで説明を足す形。気持ちを言う語を使わず、したことを並べている。",
+    "l1": "",
+    "delta": "語る梯子の B1 の二つの段の一つ（もう一つは No.338）。出来事や最近の旅を、現実のものでも想像上のものでも書く（real or imagined）。A2+ の No.340 にあった「ごく短く基本的に」という限定がない。想像を言う語は、A1 の No.346、A2 の No.343 に続く。話す側の同じ級に、同じ句を持つ段がある（「叙述・経験の語り」No.246 ── 現実の、または想像上の出来事を述べる）。読む側の同じ級に、旅の日記を読む段がある（「楽しみに読む」No.196）。"
    },
    {
     "mode": "書面",
@@ -269,10 +351,10 @@
     "exponents": [
      "The last bus left at eleven, and Kana missed it by one minute. She stood in the empty street, angry at herself, when an old taxi stopped in front of her. 'No money,' she said. The driver smiled. 'Then pay me with a story.' She got in, and by the time they reached her street, she had told him about the day she almost became a singer. The driver did not take her money. 'Good story,' he said. 'Finish it some day.'"
     ],
-    "場面": "一つの物語を、最初から最後まで書く。",
-    "組み立て": "物語の弧（発端→転回→結び）。会話文の組み込み（引用符・伝達動詞 said）。過去完了による時間の畳み込み。",
-    "l1": "地の文＝過去形・セリフ＝現在形の混在規約。オチは説明しない ── Finish it some day. で閉じ、意味づけは読者へ委ねる（口頭247と同じく、推論委任が正しく働く地点）。",
-    "delta": "語り糸：出来事の記述（337）→ 物語ることそのものが can-do 化（素材からの自立）。並行対247と完全同文＝型式標本。書面ではこの後、時間順の明示（333）→ ジャンル慣習（330）へと組み立ての社会化が進む。（モード間並行対：口頭 describing experience No.247）"
+    "場面": "一つの物語を、始めから終わりまで書く。",
+    "組み立て": "原文は題材も文の形も言わない。例に置いたのは、出来事の起こり・変わり目・結びの順に進め、登場人物の言葉を引用符で入れ（'No money,' she said.）、前に起きたことを過去完了で言う形（she had told him about the day …）。地の文は過去形、登場人物の言葉は現在形。",
+    "l1": "「〜ということが分かりました」と、結末の意味を説明して終える日本語の作文の形のまま、最後に説明を足す ── 英語の物語では、結末の一言で終え（'Finish it some day.'）、意味は読み手に任せる。",
+    "delta": "語る梯子の B1 の二つの段の一つ（もう一つは No.337）。物語を書く。原文は題材も条件も言わない（A2+ の No.341 は「簡単な」物語）。話す側の同じ級に、同じ文の段がある（「叙述・経験の語り」No.247）。この梯子の次の段は B1+ の No.333（時間の順序を示す）、その次は B2+ の No.330 で、B2 に段はない。"
    },
    {
     "mode": "書面",
@@ -283,10 +365,10 @@
     "exponents": [
      "At first, nobody noticed the small hotel by the sea. Then, one summer, a travel blog wrote about its breakfast. Within a month, the quiet street was full of visitors. Meanwhile, the owner kept baking bread as before. In the end, it was not the crowds that changed the hotel, but the hotel that changed the street."
     ],
-    "場面": "物語文の中で、時間の順序を標識（At first / Then / Within a month / Meanwhile / In the end）で明確に示す。",
-    "組み立て": "一貫性・結束性 ── 時間標識の選択と運用そのもの（質フラグ行）。",
-    "l1": "日本語の時間順は文の並びだけで読ませられるが、英語の物語文は標識の明示が読者への設計 ── 「そして」の連発を Then / After that / Meanwhile の選択に置き換える。Meanwhile は同時、In the end は評価の予告、と標識自体が構造情報を運ぶ。",
-    "delta": "344の条件句（and/but/because）に始まる結束の梯子が、独立の can-do 行に昇格 ── 条件句→独立行の昇格（第1柱にない新形）。質フラグ：課題行でなく技法行（結束性軸の運用が物語文に係留された姿）。主タグは語り糸に係留（in narrative text）。"
+    "場面": "物語の文章を書くときに、いつ何が起きたかの順が読み手に分かるように書く。",
+    "組み立て": "原文が言うのは、時間の順序をはっきり示すこと（clearly signal chronological sequence）。例に置いたのは、At first / Then / Within a month / Meanwhile / In the end を文の頭に置く形 ── Meanwhile は同じ時に起きていたことを、In the end は結末を示す。",
+    "l1": "「そして」「それから」を文ごとに置く日本語の形のまま、And then を繰り返す ── 例は、At first / Then / Within a month / Meanwhile / In the end を使い分ける。",
+    "delta": "語る梯子で、B1 の二つの段（No.337・338）の次の段。物語の文章の中で、時間の順序をはっきり示す。題材ではなく、物語の文章の中ですることを一つ言う段。質の尺度「話題の展開」の B1+ に、同じ文がある（No.1287）。A2 の No.344 から続く、文のつなぎ方を言う段（接続語、つながった文、つながった文章）のあとに来る。この梯子の次の段は B2+ の No.330 で、そこでは、時間の順序に代わって、考えどうしの関係を示すことが言われる。あいだの B2 に段はない。"
    },
    {
     "mode": "書面",
@@ -297,10 +379,10 @@
     "exponents": [
      "'Night Bus' is a small film about a long trip home. The story is simple, but the two main actors are excellent, and the ending stayed with me for days. Some parts are slow. Still, I recommend it — especially if you like quiet films about ordinary people."
     ],
-    "場面": "映画・本・テレビ番組の簡単なレビューを、限られた言葉の幅で書く（レビューサイト・SNS）。",
-    "組み立て": "記述（あらすじ一文）＋評価＋推奨の三部構成。limited range の明記＝語彙の幅は問われない。",
-    "l1": "あらすじを全部書かない（一文で足りる）── 日本語レビュー慣習の「ネタバレ配慮」はそのまま活きる。評価は主語を立てる（I recommend / the actors are excellent）── 「〜と思われる」の無人称化を避ける。",
-    "delta": "批評糸の起点 ── 口頭対応物のない書面固有糸（(y)(d)が予告した「宙に浮く糸」の実物）。第1柱・意見表明の書面梯子（677・B1）と同帯だが、課題は「立場の応酬」でなく「作品評という談話の単独構築」── 相互参照。"
+    "場面": "レビューのサイトや SNS のような場に、見た映画、読んだ本、テレビ番組の短い評を書く。",
+    "組み立て": "原文が言うのは、簡単な評であること（a simple review）と、限られた範囲の言葉で書くこと（using a limited range of language）。例に置いたのは、どんな作品かの一文、良い点（the two main actors are excellent）、気になる点（Some parts are slow.）、勧める一言（I recommend it）の順。",
+    "l1": "「〜と思われる」「〜と言える」と書き手を出さない日本語の評の形のまま、It is thought that … と書く ── 例は、自分を主語にして勧める（I recommend it）。",
+    "delta": "作品を評する梯子の最初の段。映画・本・テレビ番組の簡単な評を、限られた範囲の言葉で書く。評を書く段は、話す側の尺度にはない ── 話す側には、B1 に、本や映画の筋を語って自分の反応を述べる段がある（「叙述・経験の語り」No.244）。同じ B1+ に、音楽や映画のような話題について考えを述べる段が二つある（「意見・見解の表明」No.635 ── 手紙に書く、No.464 ── 話す）── そちらは考えを相手に伝え、こちらは評という一つの文章にまとめる。質の尺度「言語運用の全般的範囲」の B1+ の段も、音楽や映画のような話題について考えを述べられることを言う（No.1143）。読む側の同じ級に、映画や本についての記事を読む段がある（「楽しみに読む」No.193）。"
    },
    {
     "mode": "書面",
@@ -311,10 +393,10 @@
     "exponents": [
      "What makes second-hand bookshops different is not the price but the order — or the lack of it. A new bookshop tells you what is important now; a second-hand shop tells you what people once refused to throw away. Between a cookbook from the sixties and somebody's old dictionary, you find books that no computer would ever have chosen for you. That accident is the whole point."
     ],
-    "場面": "関心分野に関わるさまざまな主題を、明快で詳細に記述する（エッセイ・特集記事）。",
-    "組み立て": "話題の展開（対比の一貫：新刊書店 vs 古書店）。語彙の使いこなし（refused to throw away の精確さ）。セミコロンによる対句。",
-    "l1": "variety（主題の幅）と clear（観点の一本化）を両立させる ── 詳細は観点に従属させる（口頭237と同型の注意の書面版）。対比構文（not A but B ／ A tells you X; B tells you Y）が書面の解法。",
-    "delta": "静的描写糸：詳細（335）→ 明快・詳細＋主題の幅へ。この帯から糸の区別が薄れ、統合（327）へ向かう。（モード間並行対：口頭 describing experience No.237）"
+    "場面": "エッセイや特集記事のような場に、関心分野に関わる主題（例では、古書店）について、明快に、詳しく書く。",
+    "組み立て": "原文が言うのは、明快で詳細であること（clear, detailed）と、主題が関心分野に関わるさまざまなものであること。例に置いたのは、二つのもの（新刊の書店と古書店）を比べ、一つの見方（値段ではなく並び方が違う）を先に言って、細部をそれに沿って並べる形。セミコロンで二つの文を対にする（A new bookshop tells you …; a second-hand shop tells you …）。",
+    "l1": "",
+    "delta": "描く梯子で、B1 の No.335 の次の段（あいだの B1+ に、この梯子の段はない）。この梯子の最後の級。「率直で詳細な」記述が「明快で詳細な」（clear, detailed）記述になり、主題が「関心分野のさまざまな身近な主題」から「関心分野に関わるさまざまな主題」になる（「身近な」が外れる）。話す側の同じ級に、ほぼ同じ文の段がある（「叙述・経験の語り」No.237 ── そちらは「幅広い主題」）。質の尺度「話題の展開」の B2 に、明快な記述や語りを、詳細と例で裏づけて展開する段がある（No.1283）。質の尺度「言語運用の全般的範囲」の B2 の段は、明快な記述ができるだけの言葉の範囲を言う（No.1142）。"
    },
    {
     "mode": "書面",
@@ -325,10 +407,10 @@
     "exponents": [
      "'The Glass Season' is sold as a love story, but it works better as a portrait of a town that is slowly losing its young people. The direction is patient, sometimes too patient: several scenes explain what the previous scene has already shown. Yet the final image — a school gate opening for nobody — says more about the film's real subject than any of its dialogue. Imperfect, but honest, and worth your two hours."
     ],
-    "場面": "映画・本・演劇のレビューを書く（媒体寄稿・ブログの書評欄）。",
-    "組み立て": "評価の根拠づけ（どの場面が・なぜ）。譲歩の運用（Yet ／ Imperfect, but honest）。",
-    "l1": "「面白かった・泣けた」という効果の報告から、作品の内的根拠（どの場面が・なぜ）で評価を支える構えへ。批判は譲歩とセットで置く（sometimes too patient → Yet ...）── 第1柱・意見表明の緩衝技術が、ここでは読者に対する公正さとして働く。",
-    "delta": "批評糸：simple review（334）→ 根拠と譲歩を備えたレビューへ。limited range の条件句が脱落してレベルが刻まれる ── 支え型条件句の脱落（第1柱744→742型）の第2柱書面初再現。"
+    "場面": "雑誌やブログの評の欄のような場に、映画・本・演劇の評を書く。",
+    "組み立て": "原文は文の形を言わない。例に置いたのは、作品がどう売られているかと、自分がどう見たかを対にして始め（is sold as a love story, but it works better as …）、良くない点を場面で示し（several scenes explain what the previous scene has already shown）、Yet で良い点に移り、短い評価で終える形（Imperfect, but honest）。",
+    "l1": "「面白かった」「泣けた」と、受けた感じを書いて評にする日本語の形のまま、It was interesting. I cried. と書く ── 例は、どの場面がなぜそうなのかを書く。",
+    "delta": "作品を評する梯子で、B1+ の No.334 の次の段。映画・本・演劇の評を書く。No.334 にあった「簡単な」と「限られた範囲の言葉で」の二つがなくなり、題材のテレビ番組が演劇に替わる。原文は、評の中身も長さも言わない。この梯子の次の段は C1 の No.329 で、あいだの B2+ に段はない。"
    },
    {
     "mode": "書面",
@@ -339,10 +421,10 @@
     "exponents": [
      "The invitation arrived on a Tuesday, which was strange in itself: nobody sends paper invitations any more. Stranger still, it was addressed to my grandfather, who had died the year before. I went, of course — partly out of curiosity, partly because the house was one our family had once owned. What I found there explained not only the letter, but also why my grandfather had never spoken about his brother."
     ],
-    "場面": "現実または想像上の出来事・経験を、アイディア間の関係を明示しながら、ジャンルの慣習（ここではミステリの開き方）に従って記述する。",
-    "組み立て": "一貫性・結束性（which ／ not only ... but also ／ partly ... partly による関係の標示）。ジャンル慣習の運用（謎の先行提示）。",
-    "l1": "「関係の明示」は時間順（333）の上位段 ── 因果・対比・付加を標識で刻む。ジャンル慣習は読者との契約（ミステリなら謎を先に置く）── 日本語の起承転結を英語ジャンルの型にそのまま写さない。",
-    "delta": "語り糸：物語る（338）→ 関係の明示＋ジャンル慣習の遵守へ ── 組み立ての社会化（読者と共有された型への適合）が始まる。背骨：signal sequence（333）→ marking the relationship between ideas ＋ conventions of the genre。虚構副次元：real or imaginary。"
+    "場面": "現実の、または想像上の出来事や経験を、決まった書き方のある種類の文章（例では、謎から始まる推理もの）として書く。",
+    "組み立て": "原文が言うのは、考えどうしの関係を示した、明快なつながった文章で書くこと（marking the relationship between ideas in clear connected text）と、その種類の文章の決まりに従うこと（following established conventions of the genre concerned）。例に置いたのは、which / not only … but also / partly … partly で関係を示す形と、説明より先に謎を置く始め方。",
+    "l1": "日本語の作文で習う起承転結の順のまま、説明から始めて、変わった出来事をあとに置く ── 例は、変わった出来事（紙の招待状、亡くなった祖父あて）を最初に置く。",
+    "delta": "語る梯子で、B1+ の No.333 の次の段（あいだの B2 に、この梯子の段はない）。この梯子の最後の級。現実の、または想像上の出来事や経験を、明快に、詳しく書く。考えどうしの関係を示した明快なつながった文章で、その種類の文章の決まりに従って、という限定がつく。質の尺度「一貫性・結束性」の B2+ に、同じ句の段がある（No.1299 ── さまざまなつなぎの表現で、考えどうしの関係をはっきり示す）。その種類の文章の決まりに従うことは、質の尺度「話題の展開」の B2 の段（No.1282）と C1 の段（No.1276）が言う。「現実の、または想像上の」は、B1 の No.337 と同じ向きの句。"
    },
    {
     "mode": "書面",
@@ -353,10 +435,10 @@
     "exponents": [
      "You asked me what the island is like in winter, so let me be honest with you: it is not beautiful in the way the summer photos promise. The boats run twice a week, when the sea allows it. Most shops close by four, and the only cafe keeps a single table by the stove — mine, by now. And yet I have never worked better. The silence here is not empty; it is attentive, like a room that listens. If you come in February, bring warm boots and low expectations. The island will quietly exceed both."
     ],
-    "場面": "想定した読者に向けて、自信ある個人的で自然な文体で、よく構成され展開された記述文・創作文を書く（随筆・手紙体エッセイ）。",
-    "組み立て": "文体の一貫（personal style）。構成と展開（And yet の転回、対句の締め）。読者への適合（相手の問いから開く）。",
-    "l1": "「読者にふさわしい文体」は敬体・常体の選択ではなく、情報の順序と開示量の設計（You asked me ... と読者の問いから開く）。assured は強い断定ではなく、判断を留保なしで置けること（it is not beautiful ... と言い切って撤回しない）。",
-    "delta": "統合糸：糸の区別が消え、記述も創作（imaginative texts）も同じ文体的統御の下に置かれる ── 虚構副次元がここで文体へ結晶する。背骨：genre conventions（330）→ well-structured ＋ style appropriate to the reader。口頭の統合（236＝下位テーマの統合）と対照的に、書面の統合は読者適合が核。"
+    "場面": "読み手を思い描いて、記述や、想像で書く文章を書く。例に置いたのは、島の冬の様子をたずねてきた相手に宛てた、手紙の形の随筆。",
+    "組み立て": "原文が言うのは、明快で、詳細で、よく構成され、展開されていること（clear, detailed, well-structured and developed）と、文体が、自信があり、その人らしく、自然で、想定した読み手にふさわしいこと（in an assured, personal, natural style appropriate to the reader in mind）。「自信がある」（assured）は、強く言い切ることではない ── 例に置いたのは、読み手の問いから始め（You asked me …）、言いにくいことを取り消さずに言い（it is not beautiful in the way the summer photos promise）、And yet で向きを変え、対の句で終える形。",
+    "l1": "「です・ます」か「だ・である」かを選べば文体が決まる日本語の感覚のまま、丁寧な語を足して読み手に合わせようとする ── 例は、何を先に言い、どこまで言うかで、読み手に合わせている。",
+    "delta": "どれか一本の梯子の段ではなく、記述と、想像で書く文章（imaginative texts）を、一つの段で言う。明快で、詳細で、よく構成され、展開された文章を、自信があり、その人らしく、自然で、想定した読み手にふさわしい文体で書く。文体を言う段は、この尺度でここが最初。「明快で、よく構成された」（clear … well-structured）は、質の尺度「一貫性・結束性」の C1 の段と同じ語（No.1297）。読み手に合わせて文体を変えることは、質の尺度「柔軟さ」の C1 の段が言う（No.1250）。話す側の同じ級の段は、下位のテーマの組み込みと結論を言い、聞き手を言わない（「叙述・経験の語り」No.236）。同じ C1 に、慣用句とユーモアを言う No.328 と、作品を評する梯子の No.329 がある。"
    },
    {
     "mode": "書面",
@@ -367,10 +449,10 @@
     "exponents": [
      "Our town's yearly marathon is, to put it kindly, a work in progress. Last year the lead runner took a wrong turn and finished the 10-kilometre course — twice. The organisers have promised that this year, the arrows will be bigger than the excuses."
     ],
-    "場面": "記述文・創作文の中に、慣用表現とユーモアを織り込む。",
-    "組み立て": "語彙の使いこなし（イディオムの自然さ：to put it kindly ／ a work in progress）。柔軟さ。── 質フラグ行。",
-    "l1": "ユーモアの型は言語文化に係留される（自虐・誇張・皮肉の効く場所が日英で違う）── C1でも「必ずしも適切に使えない」とCEFR自身が can-do 内部に明記する稀な記述文。滑ることを許容して試す段。日本語の駄洒落の直訳ユーモアは最初に捨てる。",
-    "delta": "統合糸のライダー行：327（本体）に付随する資源運用の行。can-do 内部に不完全性の但し書き（though ... not always appropriate）を持つ ── C1→C2 の delta（不安定な取り込み→適切な駆使）が記述文の文言に書かれている。質フラグ：技法・資源行。"
+    "場面": "記述や、想像で書く文章の中に、慣用の言い回しと笑いを入れる。例に置いたのは、町のマラソン大会を紹介する文章。",
+    "組み立て": "原文が言うのは、慣用句とユーモアを取り込むことと、ユーモアの使い方がいつも適切とは限らないこと（though use of the latter is not always appropriate）。例に置いたのは、慣用の言い回し（to put it kindly / a work in progress）と、大げさに言って落とす一文（the arrows will be bigger than the excuses）。",
+    "l1": "同じ音の語を重ねる駄洒落を、そのまま英語に訳して入れる ── 訳すと音が替わり、掛けことばでなくなる。",
+    "delta": "どれか一本の梯子の段ではない。慣用句とユーモアを取り込む。ユーモアの使い方はいつも適切とは限らない、という断りが原文にある。原文は、題材も、何に取り込むかも言わない ── 同じ C1 の No.327（記述と、想像で書く文章）と並べて読む段。C2 の No.326 では、この断りがなくなり、適切に、文章の効果を高めるために使う、になる。慣用句を使いこなすことは、質の尺度「語彙の範囲」の C1 の段が言う（No.1155 ── 言葉遊びもある程度できる）。冗談を言う使い方は、質の尺度「社会言語的適切さ」の C1 の段が言う（No.1231）。"
    },
    {
     "mode": "書面",
@@ -381,10 +463,10 @@
     "exponents": [
      "The new production of 'The Cherry Orchard' makes one bold decision and then spends three hours apologising for it. Setting the play in a failing seaside hotel is genuinely illuminating: Chekhov's orchard was always less about trees than about the stories a family tells itself about its own past. Yet having found this insight, the director does not trust it — every metaphor is underlined, every silence is filled with music. The cast deserves better; so, frankly, does Chekhov."
     ],
-    "場面": "文化的行事（演劇・映画・コンサート）や文学作品の、詳細で批評的なレビューを書く。",
-    "組み立て": "叙述の正確さ（解釈の言語化：less about A than about B）。評価と根拠の高密度な接続。",
-    "l1": "critical は「否定的」ではなく「解釈を立てて測る」── 作品の意図を自分の言葉で再構成してから、その基準で成否を測る二段構え。日本語書評の「〜が惜しい」の婉曲を、根拠つきの明言（does not trust it）へ開く。",
-    "delta": "批評糸の最上段：レビュー（332）→ 解釈枠を自ら立てる批評へ。第1柱・意見表明C1（670：論点の評価・言い直し・反論）と同じ操作を、応酬でなく一人の談話として遂行する ── 批評糸が第2柱に属する理由がこの行で完結する。"
+    "場面": "演劇・映画・コンサートのような催しや、文学作品について、詳しい批評を書く。例に置いたのは、新しい演出の舞台の評。",
+    "組み立て": "原文が言うのは、詳細で批評的であること（a detailed critical review）。「批評的」（critical）は、否定することではない ── 例に置いたのは、作品が何をしようとしたかを自分の言葉で言い（less about trees than about the stories a family tells itself）、それに照らして、うまくいった点といかなかった点を、根拠とともに書く形（Yet having found this insight, the director does not trust it）。",
+    "l1": "「〜が惜しい」「〜という気もする」とぼかす日本語の評の形のまま、It is a little regrettable that … と書く ── 例は、根拠を示して言い切る（the director does not trust it）。",
+    "delta": "作品を評する梯子で、B2 の No.332 の次の段（あいだの B2+ に、この梯子の段はない）。この梯子の最後の級。文化的な催し（演劇、映画、コンサートなど）や文学作品の、詳細で批評的な評を書く。No.332 から、「詳細で批評的な」が加わり、題材に催しと文学作品が入る。文学作品を批評的に評価することを言う段が、C2 にある（「報告と小論」No.350）。"
    },
    {
     "mode": "書面",
@@ -395,10 +477,10 @@
     "exponents": [
      "My father repaired watches, which is another way of saying that he argued with time for a living. Customers brought him their stopped afternoons and broken anniversaries, and he returned them ticking. I grew up believing that everything could be fixed if you found a table quiet enough. It took me thirty years and one unfixable spring to learn what he had always known: the point was never to defeat time, only to keep it company."
     ],
-    "場面": "採用したジャンル（ここでは回想エッセイ）にふさわしい文体で、明快でよどみなく流れる、読者を引き込む物語・経験の記述を書く。",
-    "組み立て": "文体とジャンルの一致。流暢さ・一貫性の完全な統御。読者を引き込む効果（engaging）。",
-    "l1": "engaging は技巧の露出ではなく像の一貫（時計職人＝時間との交渉、という見立てを最後まで通す ── 口頭234の memorable と同じ原理の書面版）。genre adopted の含意＝ジャンルは与えられるものでなく選ぶもの。選んだら文体でその契約を守る。",
-    "delta": "統合糸の終点：読者適合（327）→ ジャンル文体の完全な統御＋効果へ。can-do 記述が品質語彙（clear, smoothly flowing, engaging）と一体化 ── 梯子の上端が横串へ溶ける現象が両モードで再現（口頭234と対）。"
+    "場面": "文章の種類を自分で選び、それにふさわしい文体で、物語や経験の記述を書く。例に置いたのは、父を回想する随筆。",
+    "組み立て": "原文が言うのは、明快で、よどみなく、読み手を引き込むこと（clear, smoothly flowing and engaging）と、選んだ種類の文章にふさわしい文体で書くこと（in a style appropriate to the genre adopted）。「引き込む」（engaging）は、飾りのことではない ── 例に置いたのは、一つの見立て（時計を直すことは、時間と言い合うこと）を最後まで通す形。文章の種類は、与えられるものではなく、書き手が選ぶもの（adopted）として書かれている。",
+    "l1": "",
+    "delta": "この尺度のいちばん上の級で、C1 の No.327 の次の段。どれか一本の梯子の段ではない。明快で、よどみなく、読み手を引き込む物語と経験の記述を、選んだ種類の文章にふさわしい文体で書く。No.327 の「想定した読み手にふさわしい文体」が、「選んだ種類の文章にふさわしい文体」になる。「明快で、よどみなく」（clear, smoothly flowing）は、同じ C2 の二つの段と同じ句（話す側の「叙述・経験の語り」No.234、「報告と小論」No.350）で、質の尺度「一貫性・結束性」では C1 の段にある（No.1297）。その種類の文章の決まりを使って読み手を引きつけることは、質の尺度「話題の展開」の C2 の段が言う（No.1275）。読む側の同じ級に、文体の細かな違いを読み分ける段がある（「楽しみに読む」No.188）。同じ C2 に、慣用句とユーモアを言う No.326 がある。"
    },
    {
     "mode": "書面",
@@ -409,18 +491,18 @@
     "exponents": [
      "He was a careful man. He measured twice and cut once; he read contracts to the very end, including his own marriage's; and when the doctor told him to slow down, he asked for the request in writing. So it surprised everyone that he left his money to the town's only jazz band — a group that had never once finished a song at the speed it started."
     ],
-    "場面": "慣用表現とユーモアを、テキストの効果を高めるために的確に使う。",
-    "組み立て": "語彙の使いこなし・柔軟さの最上段。ユーモアの構造的配置（几帳面な人物造形→遺言の落差）。── 質フラグ行。",
-    "l1": "328との差＝「使える」から「効果のために配置できる」へ。ユーモアが装飾でなく人物造形の装置になる（笑いの位置が意味を運ぶ）。適切さの判定基準が、場の慣習からテキスト内部の必然へ移る。",
-    "delta": "統合糸のライダー行：325（本体）に付随。328（取り込み・不安定）→ 326（駆使・効果）── 資源運用の梯子の完結。質フラグ：技法・資源行。"
+    "場面": "文章の効果を高めるために、慣用の言い回しと笑いを使う。例に置いたのは、几帳面な人物を描く短い文章。",
+    "組み立て": "原文が言うのは、慣用句とユーモアを、適切に、文章の効果を高めるために使うこと（appropriately to enhance the impact of the text）。例に置いたのは、慣用の言い回しで人物を描き（He measured twice and cut once）、几帳面さの描写を重ねたあとに、それと逆の結末を置く形。",
+    "l1": "",
+    "delta": "どれか一本の梯子の段ではない。慣用句とユーモアを、適切に、文章の効果を高めるために使う。C1 の No.328 の「取り込む」が「使って効果を高める」になり、ユーモアがいつも適切とは限らない、という断りがなくなる。原文は題材を言わない ── 同じ C2 の No.325（物語と経験の記述）と並べて読む段。慣用句を使いこなすことは、質の尺度「語彙の範囲」の C2 の段が言う（No.1152）。質の尺度「社会言語的適切さ」の C2 の段も、慣用句を、言外の含みまで心得て使いこなすことを言う（No.1225）。"
    }
   ],
   "discussion": [
-   "この24件の梯子も、管理課題（第1柱）でなく談話の組み立ての複雑化に宿る ── 構築梯子型（第5型）が第二のスケールでも成立した（この再現を根拠に判断(ab)で本採用）。書面の背骨をCEFR原文語彙に係留すると：simple phrases and sentences（A1）→ a series of（A2・342）→ simple connectives \"and, but, because\"（A2・344）→ linked sentences（A2+・339）→ simple connected text（B1・336）→ clearly signal chronological sequence（B1+・333）→ clear, detailed（B2・331）→ marking the relationship between ideas ＋ conventions of the genre（B2+・330）→ well-structured ＋ style appropriate to the reader（C1・327）→ smoothly flowing, engaging ＋ style appropriate to the genre adopted ＋ exploit ... to enhance the impact（C2・325/326）。口頭の背骨（列挙→点の連なり→意味づけ→統合→記憶に残る効果）と型は同じだが段の中身が違う：書面梯子は「意味づけ significance」の段を持たず、代わりに結束の明示化→ジャンル慣習→読者適合という社会的次元が入る。目の前の聞き手の記憶を意味づけで稼ぐ口頭に対し、不在の読者への伝達を慣習と構成で保証する書面 ── (y)(d)の「modeの差は解法の差」が、背骨の段名の差として記述文列に刻まれている。もう一つの書面固有の力学は結束条件句の昇格：and/but/because は A2 で条件句として梯子に入り（344）、linked（339）→ connected（336/330）と条件句のまま刻みを進め、B1+ で独立の can-do 行（333）に昇格する ── 条件句→独立行の昇格は第1柱の条件句二型（支え型・負荷型）のどちらでもない第三の形である。",
+   "この24件の梯子も、管理課題（第1柱）でなく談話の組み立ての複雑化に宿る ── 構築梯子型（第5型）が第二のスケールでも成立した（この再現を根拠に判断(ab)で本採用）。書面の背骨をCEFR原文語彙に係留すると：simple phrases and sentences（A1）→ a series of（A2・342）→ simple connectives \"and, but, because\"（A2・344）→ linked sentences（A2+・339）→ simple connected text（B1・336）→ clearly signal chronological sequence（B1+・333）→ clear, detailed（B2・331）→ marking the relationship between ideas ＋ conventions of the genre（B2+・330）→ well-structured ＋ style appropriate to the reader（C1・327）→ smoothly flowing, engaging ＋ style appropriate to the genre adopted ＋ exploit ... to enhance the impact（C2・325/326）。口頭の背骨（列挙→点の連なり→意味づけ→統合→記憶に残る効果）と型は同じだが段の中身が違う：書面梯子は「意味づけ significance」の段を持たず、代わりに結束の明示化→ジャンル慣習→読者適合という社会的次元が入る。目の前の聞き手の記憶を意味づけで稼ぐ口頭に対し、不在の読者への伝達を慣習と構成で保証する書面 ── (y)(d)の「modeの差は解法の差」が、背骨の段名の差として記述文列に刻まれている。もう一つ、この尺度に固有の並びがある。文のつなぎ方を言う句が、級を上がりながら続く：and・but・because のような簡単な接続語 simple connectives（A2・344）→ つながった文 linked sentences（A2+・339）→ 簡単な、つながった文章 simple, connected text（B1・336）→ 考えどうしの関係を示した、明快なつながった文章 marking the relationship between ideas in clear connected text（B2+・330）。この四つは、原典の質の尺度「一貫性・結束性」の同じ級の段と、同じ語で書かれている（No.1308・1307・1304・1299）。あいだの B1+ には、物語の文章の中で時間の順序をはっきり示すことだけを言う段（333）があり、これは質の尺度「話題の展開」の B1+ の段（No.1287）と同じ文である。限定の句として段に添えられていたものが、B1+ で一つの段になる ── 第1柱の条件句二型（支え型・負荷型）のどちらでもない形である。",
    "糸は主タグ6本の完全分割＋多対多の副タグで切った（本スレッド裁定）：自己提示（346→342。下段専用、第1柱「自己に関する情報提供」と地続き）、静的描写（347/348→339→335→331。属性の言明→接続→詳細→幅と観点）、語り（343/344/345→340/341→337/338→333→330。ジャンルの芽→自立→物語る→順序の明示→慣習）、感情・評価（336のみ）、批評（334→332→329。書面固有）、統合（327/328→325/326）。裁定の含意は三つ。第一に「創作」は糸でなく副次元 ── 虚構は346（imaginary people）→343（伝記・詩）→345→341（未来の生活）→337/330（real or imagined/imaginary）→327（imaginative texts）と7行を貫いて寄生し、独立の梯子を持たない。Creative writing の Creative は課題ではなく、叙述・描写の各糸に A1 から寄生し C1 で文体（personal style）へ結晶する次元である。第二に技法行3件（333/328/326）は糸を立てず質フラグで係留 ──(y)(b)フラグ方式の初適用。第三に感情・評価は1行でも糸として保持 ── 並行対336↔242の糸保存のためで、口頭5行梯子が書面で1行に縮約され統合へ吸収される非対称自体が所見である。そして並行対7組はすべて糸を保存した（342↔254自己提示・339↔249/335↔240/331↔237静的描写・340↔250/338↔247語り・336↔242感情評価）── 糸はモードに先立ち、並行対は糸保存写像である。これは糸の正準化（保留②）の「主タグ完全分割＋副タグ」形式を第二スケールで支持する強い材料になる。",
-   "mode は全行「書面」で一様 ── シート＝スケール裁定どおり。口頭側の対は Sustained monologue: describing experience にあり、並行対7組を本シートの書面側 delta に実装した（型式標本338/247「Can narrate a story.」完全同文）。条件句の書面観察が二つ：345 の支援条件（辞書・動詞活用表）は口頭260「事前準備」の書面対＝支え型条件句の第2柱書面初例で、334→332 の limited range 脱落は支え型条件句の脱落によるレベル刻み（第1柱744→742型）の書面再現 ── 条件句二型の再現域が第2柱まで延びた。批評糸（334→332→329）は口頭対応物を持たない書面固有糸で、(y)(d)が課題別シート再編を退けた根拠「口頭対応物のない糸が宙に浮く」の実物 ── スケール＝シートの器の中でなら、この糸は自然に living space を持つ。第1柱との相互参照は二本：批評糸↔意見・見解の表明の書面梯子（677/670。応酬の対立管理 vs 単独構築の作品評、という分業）、および330/325のジャンル慣習↔社会言語的適切さ（場の慣習でなく読者との契約、という書面版の適切さ）。",
-   "L1注意の三段転換は本シートでも同位置で再現した ── 下段（〜A2）＝統語：be動詞・冠詞・主語の明示に加え、書面固有として接続詞の選択（「〜て、〜て」を and 連打で写さない：344）。中段（A2+〜B1+）＝談話：時制の一貫と切り替え（340/343）、事実の列で語る技術（337：感想語の代わりに事実の選択が働く）、結束標識の選択（333）。上段（B2+〜）＝修辞と開示の再配置：評価の明示とオチの委任の使い分け（338）、開示の書面閾値（336：推敲可能性が開示の敷居を下げる ── 口頭の絵文字外注と対をなす書面側の現象）、ユーモアの文化係留（328）、読者適合としての情報順序の設計（327）。授受（第1柱）→describing experience（第2柱口頭）→本シート（第2柱書面）で三たび同位置（A2+/B1境界とB1+以降）に現れたことで、統語→談話→修辞・開示の三段転換は柱ともモードも超えた日本語話者の一般構造だと言える段階に来た ── 提示レイヤでL1注意を帯で束ねる設計の根拠になる。",
-   "効く how well 軸の主役は一貫性・結束性（背骨の中身がそのまま結束の梯子である）と話題の展開で、第2柱の二スケールで一致した。書面固有の観察は質フラグ3行（333/328/326）の存在：結束性（333）と語彙の使いこなし・柔軟さ（328/326）という横串の軸が、このスケールでは can-do 行として梯子の内部に立っている ── 横串の軸がどこで can-do 化するかは柱・モードごとに違う、という横串埋め込み（判断(d)）の設計への直接の材料である（(y)(b)の軽量点検はフラグ3件：第一号の0件と対照）。正書法（orthographic control）は書面専用の横串だが記述文には一度も現れない ── 完全に横串側で完結している。そして最上段では can-do 記述が品質語彙と一体化し（325：clear, smoothly flowing, engaging）、梯子の上端が横串へ溶ける現象が口頭（234）と書面（325）の両モードで再現した ── 総括系＝束の再記述（(y)(a)）と同じ力学がスケール終端に働くことも二例目となり、C帯の提示は「行為の追加」でなく「質の統御」として設計すべきだという第1柱以来の像が第2柱でも確定した。"
+   "mode は全行「書面」で一様 ── シート＝スケール裁定どおり。口頭側の対は Sustained monologue: describing experience にあり、並行対7組を本シートの書面側 delta に実装した（型式標本338/247「Can narrate a story.」完全同文）。条件句の書面観察が二つ：345 の但し書き（辞書と参考資料を引ければ）は、この尺度でただ一つの但し書きで、書いている最中に引けることを言う。口頭の describing experience の但し書き（260・259 ── 事前に準備できれば）とは、級も（Pre-A1・A1 と A2）、中身も違う。辞書の但し書きは、第1柱の書面の、もっと下の級にもある（650・Pre-A1、647・A1）。第2柱の書面で但し書きを持つ段は、345 と、Reports and essays の 355（C1 ── 話題が関心分野の中にあり、書き直しと推敲の機会があれば）の二つ。334→332 では、simple と using a limited range of language の二つが落ち、題材も一つ替わる（TV programme → play）── 限定が外れて級が上がる形だが、外れるのは一つではない。批評糸（334→332→329）は口頭対応物を持たない書面固有糸で、(y)(d)が課題別シート再編を退けた根拠「口頭対応物のない糸が宙に浮く」の実物 ── スケール＝シートの器の中でなら、この糸は自然に living space を持つ。第1柱との相互参照は一本：批評糸の起点 334（B1+）↔ 意見・見解の表明の同じ B1+ の二段（635＝手紙、464＝口頭。音楽や映画のような話題について考えを述べる）── 同じ級で、考えを相手に伝える段と、評という一つの文章にまとめる段、という分業。677（B1）は級が違い、作品を言わない。329（C1）と 670（C1）は級が同じだが、670 は議論の中の相手の論点を扱う段で、作品を言わない。文学作品を批評的に評価することは、Reports and essays の 350（C2）が言う。330・325 が言う、その種類の文章の決まりは、質の尺度では話題の展開の段が言う（No.1282・1276・1275）。社会言語的適切さの段が言うのは、場の改まり方に合わせることで、文章の種類を言わない。",
+   "L1注意は、級が上がるにつれて、指す形の大きさが変わる。**下段（A1〜A2）＝文の形**：主語と be動詞（346）、「〜がある」の文と冠詞（347）、言わずに済ませる目的語（348）、「家族は三人です」「進学する」のような日本語の言い方の直訳（342）、「〜て」の連鎖と、理由だけを言う一文（344）。**中段（A2+〜B1+）＝文のつなぎ方と締め方**：「〜ので」と so の向き（339）、主語のない締めの一文（340）、気持ちの語を並べること（335）、「楽しかったです」の一言で締めること（336）、結末を説明で締めること（338）、「そして」を文ごとに置くこと（333）、書き手を出さない「〜と思われる」（334）。**上段（B2〜C1）＝文章の組み立てと言い切り方**：受けた感じだけを書く評（332）、起承転結の順（330）、「です・ます」か「だ・である」かで文体が決まるという感覚（327）、駄洒落の直訳（328）、「〜が惜しい」とぼかす評（329）。日本語の元の形を添えられない項目は `l1` に置いていない ── 7行（343・345・341・337・331・325・326）は `l1` が空で、C2 の2行はどちらも空である。原文の語の読み（「詳細」は長さのことではない、「自信がある」は強く言い切ることではない、「批評的」は否定することではない、「引き込む」は飾りのことではない）は `組み立て` に移した。筋を明かさない評の習慣、言語ごとの笑いの作り方の違い、といった書き方の性質についての読みは、日本語の形を示せないので、`l1` から外した。",
+   "シート主軸は一貫性・結束性と話題の展開の二本。一貫性・結束性は、A2 から C2 まで、級をまたいで行の宣言に入る ── 原典の質の尺度「一貫性・結束性」が、この尺度の四つの段と、同じ級に、同じ語で段を持つ（344 と No.1308 の接続語、339 と No.1307 の文をつなぐこと、336 と No.1304 のつながった、330 と No.1299 の考えどうしの関係）。C1・C2 の二段（327・325）は、C1 の No.1297 と同じ語を持つ（clear, well-structured／clear, smoothly flowing）。総括尺度（Overall written production）も、A2 と B1 で、この尺度の句と一貫性・結束性の句を、一つの文にしている（No.321・320）。話題の展開は A2+ から上を受ける ── 333 は質の尺度「話題の展開」の No.1287 と同じ文で、341・335・331 は、同じ級の段（No.1291・1290・1283）と同じ語を持つ。話題の展開の尺度は A2+ から始まるので、A1・A2 の7行には置けない。そこでは、使える言葉の範囲を限る句（簡単な句と文、ごく簡単な言葉）が、言語運用の全般的範囲として行の宣言に入る。行の宣言は24行のうち19行で、言語運用の全般的範囲10行、話題の展開7行、一貫性・結束性6行、語彙の範囲4行（348・344・328・326）、社会言語的適切さ2行（328・326）、柔軟さ1行（327）。話題の展開を主軸に持つ枚は、この枚のほかに六枚ある（第2部の叙述・経験の語り・論の提示・報告と小論・聴衆への講演、第1部の意見・見解の表明・経験・出来事の叙述）。一貫性・結束性を主軸に持つ枚は、この枚と報告と小論の二枚。質の尺度と同じ文の段は、この枚では 333 の一つで、叙述・経験の語りには三つある（248・241・236）。慣用句とユーモアを言う二段（328・326）は、題材も文章の種類も言わず、使う言葉の種類と、その使い方の適切さだけを言う。受けるのは語彙の範囲と社会言語的適切さ ── 慣用句を使いこなすことは語彙の範囲の段（No.1155・1152）と社会言語的適切さの段（No.1225）が、冗談を言う使い方は社会言語的適切さの段（No.1231）が言う。柔軟さの尺度には、慣用句もユーモアも出てこない。「詳細な」（detailed）は五つの段にある（335・331・330・327・329）が、叙述の正確さでは受けていない ── 叙述の正確さの段が言う詳しさは、伝える情報の詳しさ（No.1315）で、この尺度の詳しさは記述や評の細部である。作品を評する梯子は、最初の段（334）だけが言葉の範囲を言い、B2 と C1 の段（332・329）は行の宣言がない ── 評を書くことを言う段が、質の尺度にない。正書法（綴りと句読法）は書く側だけの尺度だが、この尺度の24段には一度も出てこない。最上段（325）は、明快で、よどみなく、という一貫性・結束性の語と、読み手を引き込む、選んだ種類の文章にふさわしい文体、という話題の展開の C2 の段（No.1275）の中身を、一つの文で言う。"
   ]
  }
 }

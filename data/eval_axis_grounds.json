@@ -2049,6 +2049,11 @@
     "軸": "話題の展開",
     "種類": "尺度の段が名指す",
     "手がかり": "No.1283 が同じ語 clear・description・detail で言う（行は clear, detailed descriptions、段は develop a clear description or narrative … with relevant supporting detail。同じ B2）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1142 が同じ句 give clear descriptions で言う（同じ B2）"
    }
   ],
   "238": [],
@@ -2071,6 +2076,199 @@
     "軸": "一貫性・結束性",
     "種類": "原文の語",
     "手がかり": "clear, smoothly flowing（No.1297 が同じ語。C1）"
+   }
+  ],
+  "346": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1147 が同じ句 themselves・what they do で言う（行は about themselves and imaginary people, where they live and what they do、段は about themselves and other people, what they do, places, possessions。A2）。行は simple phrases and sentences も言う"
+   }
+  ],
+  "347": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "in very simple language"
+   }
+  ],
+  "348": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple words/signs and phrases"
+   },
+   {
+    "軸": "語彙の範囲",
+    "種類": "課題に固有",
+    "手がかり": "物の色・大きさの名（the colour of a car, whether it is big or small。No.1167 a basic vocabulary repertoire of words/signs and phrases related to particular concrete situations。同じ A1）"
+   }
+  ],
+  "342": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "a series of simple phrases and sentences"
+   }
+  ],
+  "343": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple（short, simple imaginary biographies and simple poems の simple。short は量で、範囲の指定にしない）"
+   }
+  ],
+  "344": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "simple connectives like “and”, “but” and “because”（No.1308 が同じ接続語を挙げる。同じ A2）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple phrases and sentences"
+   },
+   {
+    "軸": "語彙の範囲",
+    "種類": "範囲の指定",
+    "手がかり": "basic, concrete vocabulary"
+   }
+  ],
+  "345": [],
+  "339": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "in linked sentences（No.1307 が同じ語 link・sentences で言う。同じ A2+）"
+   }
+  ],
+  "340": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "basic（very short は量で、範囲の指定にしない）"
+   }
+  ],
+  "341": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1291 が同じ句 tell a story で言う（行は tell a simple story、段は tell a story or describe something in a simple list of points。同じ A2+）"
+   }
+  ],
+  "335": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1290 が同じ語 straightforward と description で言う（行は straightforward, detailed descriptions、段は a straightforward narrative or description。同じ B1）"
+   }
+  ],
+  "336": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "in simple, connected text（No.1304 が同じ語 connected で言う。同じ B1）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "simple（simple, connected text の simple）"
+   }
+  ],
+  "337": [],
+  "338": [],
+  "333": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1287 が同じ文（同じ B1+）"
+   }
+  ],
+  "334": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "using a limited range of language（No.1143 が、同じ B1+ で、音楽や映画のような話題について考えを述べられる範囲を言う）"
+   }
+  ],
+  "331": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1283 が同じ語 clear・description・detail で言う（行は clear, detailed descriptions、段は develop a clear description or narrative … with relevant supporting detail。同じ B2）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1142 が同じ句 give clear descriptions で言う（同じ B2）"
+   }
+  ],
+  "332": [],
+  "330": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "marking the relationship between ideas in clear connected text（No.1299 が同じ句 mark clearly the relationships between ideas で言う。同じ B2+）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "原文の語",
+    "手がかり": "following established conventions of the genre concerned（No.1282 follow the conventional structure of the communicative task concerned。B2）。clear, detailed descriptions は No.1283 と同じ語（B2）"
+   }
+  ],
+  "327": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "clear … well-structured（No.1297 が同じ語。同じ C1）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1277 が同じ語 descriptions・develop で言う（行は well-structured and developed descriptions、段は give elaborate descriptions and narratives … developing particular points。同じ C1）"
+   },
+   {
+    "軸": "柔軟さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1250 が、読み手に合わせて文体を変えることを言う（行は style appropriate to the reader in mind、段は make a positive impact on an intended audience by effectively varying style of expression。同じ C1）"
+   }
+  ],
+  "328": [
+   {
+    "軸": "語彙の範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1155 が慣用句を使いこなすことを言う（行は incorporate idiom、段は a good command of common idiomatic expressions and colloquialisms; can play with words/signs。同じ C1）"
+   },
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1231 が冗談を言う使い方を言う（行は humour … not always appropriate、段は joking usage。同じ C1）"
+   }
+  ],
+  "329": [],
+  "325": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "clear, smoothly flowing（No.1297 が同じ語。C1）"
+   },
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1275 が、その種類の文章の決まりを使って読み手を引きつけることを言う（行は engaging … in a style appropriate to the genre adopted、段は use the conventions of the type of text concerned … holding the target reader’s attention with ease。同じ C2）"
+   }
+  ],
+  "326": [
+   {
+    "軸": "語彙の範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1152 が慣用句を使いこなすことを言う（行は exploit idiom、段は a very broad lexical repertoire including idiomatic expressions and colloquialisms。同じ C2）"
+   },
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1225 が慣用句を含みまで心得て使いこなすことを言う（行は exploit idiom and humour appropriately、段は a good command of idiomatic expressions and colloquialisms with awareness of connotative levels of meaning。同じ C2）。冗談を言う使い方は C1 の No.1231"
    }
   ]
  }
