@@ -2270,6 +2270,69 @@
     "種類": "尺度の段が名指す",
     "手がかり": "No.1225 が慣用句を含みまで心得て使いこなすことを言う（行は exploit idiom and humour appropriately、段は a good command of idiomatic expressions and colloquialisms with awareness of connotative levels of meaning。同じ C2）。冗談を言う使い方は C1 の No.1231"
    }
+  ],
+  "294": [
+   {
+    "軸": "音韻",
+    "種類": "原文の語",
+    "手がかり": "intelligible to recipients who are prepared to concentrate（No.1199 が、同じ A2 で、聞き手が聞き取ろうと努めれば通じることを言う ── intelligible … provided the interlocutor makes an effort）"
+   },
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "rehearsed（No.376 recall and rehearse。同じ A2）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "predictable, learnt content（No.1148 short, memorised phrases covering predictable survival situations。同じ A2。very short は量で、範囲の指定にしない）"
+   }
+  ],
+  "293": [
+   {
+    "軸": "音韻",
+    "種類": "原文の語",
+    "手がかり": "despite possible problems with stress and intonation … clearly intelligible（No.1207・1191 が同じ語 intelligible・stress・intonation で言う。同じ B1）"
+   },
+   {
+    "軸": "事前の準備",
+    "種類": "原文の語",
+    "手がかり": "rehearsed（No.376 recall and rehearse。A2。B1+ の No.374 も rehearse を言う）"
+   }
+  ],
+  "292": [
+   {
+    "軸": "音韻",
+    "種類": "原文の語",
+    "手がかり": "clarity（No.1190 articulate individual sounds clearly。同じ B2）"
+   },
+   {
+    "軸": "流暢さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1327 が同じ句 with a degree of fluency and spontaneity で言う（段は without imposing strain on either party、行は causes no strain or inconvenience to the recipient。同じ B2）"
+   },
+   {
+    "軸": "語彙の範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1158 が同じ句 most general topics で言う（同じ B2）"
+   }
+  ],
+  "291": [
+   {
+    "軸": "音韻",
+    "種類": "原文の語",
+    "手がかり": "using stress and intonation to convey finer shades of meaning precisely（No.1205 が同じ語 intonation・stress・precisely で言う。同じ C1。No.1203 が同じ句 convey finer shades of meaning で言う。C2）"
+   },
+   {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "convey finer shades of meaning precisely（No.1311 が同じ句。C2）"
+   },
+   {
+    "軸": "流暢さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1324 が同じ句 fluently … almost effortlessly で言う（同じ C1）"
+   }
   ]
  }
 }
