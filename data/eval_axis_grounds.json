@@ -1022,7 +1022,7 @@
    {
     "軸": "話題の展開",
     "種類": "尺度の段が名指す",
-    "手がかり": "No.1290 narrative or description"
+    "手がかり": "No.1290 が同じ語幹 describe／description で言う（行は describing experiences, feelings and events、段は relate a straightforward narrative or description。同じ B1）"
    }
   ],
   "640": [
@@ -2068,6 +2068,11 @@
    }
   ],
   "243": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1290 が同じ語 relate で言う（行は relate details of unpredictable occurrences、段は relate a straightforward narrative or description。同じ B1）"
+   },
    {
     "軸": "言語運用の全般的範囲",
     "種類": "尺度の段が名指す",
