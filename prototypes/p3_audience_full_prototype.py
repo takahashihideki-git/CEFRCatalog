@@ -290,6 +290,32 @@ DISCUSSION = [
 ]
 
 
+# 行ごとの評価軸（判断(dl)(dp)(dt)）── No.（文字列）→ 評価軸（質の軸13本＝data/howwell_axes_182to13.json ∪ 方略の軸11本＝data/strategy_axes_106to11.json の「軸」）の名の列。
+# 第3部の枚は評価軸の主軸を立てない。段を測るのは CONDITION（条件）と DEPTH（深さ）で、行に固有の理由があるときにだけ宣言する（判断(dt)）。
+# 行の宣言のない行は空の列だけにする ──「評価軸の未適用」の器は第3部では置かない（restore.py が落とす。判断(dt)補遺1）。
+# 理由は data/eval_axis_grounds.json が行ごと・軸ごとに持つ。
+QUALITY_AXES = {
+    "49": [],
+    "47": [],
+    "48": [],
+    "46": [],
+    "43": [],
+    "44": [],
+    "45": [],
+    "41": [],
+    "42": ["手がかりからの推測"],
+    "38": ["手がかりからの推測"],
+    "39": ["手がかりからの推測"],
+    "40": [],
+    "36": [],
+    "37": [],
+    "35": [],
+    "32": ["社会言語的適切さ"],
+    "33": ["手がかりからの推測"],
+    "34": ["社会言語的適切さ"],
+}
+
+
 def build(root="."):
     desc = json.load(open(os.path.join(ROOT, "data", "descriptors_en_1224.json"), encoding="utf-8"))
     tr = json.load(open(os.path.join(ROOT, "data", "working_translations_1224.json"), encoding="utf-8"))
@@ -328,6 +354,7 @@ def build(root="."):
         "原文の限定句": ORIGINAL_LIMITS,
         "区分名の判定": NAME_VERDICT,
         "落とし穴の源の出どころ": L1_SOURCE_ORIGIN,
+        "評価軸": QUALITY_AXES,
         "axes": {"条件": CONDITION, "深さ": DEPTH},
         "rows": rows,
         "discussion": DISCUSSION,

@@ -2,7 +2,7 @@
  "meta": {
   "名": "評価軸の宣言の理由の台帳",
   "判断": "(ds)補",
-  "注": "掃いた枚の全行について、No.→軸ごとの理由の種類と手がかり。種類は 同じ段／原文の語／尺度の段が名指す／範囲の指定／課題に固有 の五つで、行の中の順もこの並び。未適用の行は空の列（問われていることの一文は帳簿の「評価軸の未適用」が持つ）。手がかりは、原文の語か、軸の源の尺度の段の番号と句。",
+  "注": "掃いた枚の全行について、No.→軸ごとの理由の種類と手がかり。種類は 同じ段／原文の語／尺度の段が名指す／範囲の指定／課題に固有 の五つで、行の中の順もこの並び。未適用の行は空の列（問われていることの一文は帳簿の「評価軸の未適用」が持つ。第3部の枚は空の列だけで、一文を持たない＝判断(dt)補遺1）。手がかりは、原文の語か、軸の源の尺度の段の番号と句。",
   "作成": "カタログ59第10便（2026-12-25）"
  },
  "rows": {
@@ -2407,6 +2407,181 @@
     "軸": "流暢さ",
     "種類": "尺度の段が名指す",
     "手がかり": "No.1324 が同じ句 fluently … almost effortlessly で言う（同じ C1）"
+   }
+  ],
+  "49": [],
+  "47": [],
+  "48": [],
+  "46": [],
+  "43": [],
+  "44": [],
+  "45": [],
+  "41": [],
+  "42": [
+   {
+    "軸": "手がかりからの推測",
+    "種類": "尺度の段が名指す",
+    "手がかり": "distinguish between main ideas and supporting details（No.209 が watching out for main points と、聞く側の手立てとして言う。隣の B2）"
+   }
+  ],
+  "38": [
+   {
+    "軸": "手がかりからの推測",
+    "種類": "尺度の段が名指す",
+    "手がかり": "follow complex lines of argument（No.210 が to better understand the argumentation と言う。隣の B1+）"
+   }
+  ],
+  "39": [
+   {
+    "軸": "手がかりからの推測",
+    "種類": "尺度の段が名指す",
+    "手がかり": "distinguish main themes from asides（No.209 が watching out for main points と、聞く側の手立てとして言う。同じ B2）"
+   }
+  ],
+  "40": [],
+  "36": [],
+  "37": [],
+  "35": [],
+  "32": [
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "employing colloquialism（No.1228 が同じ語 colloquialisms を、聞いて分かる側として言う：Can recognise …。隣の C1。No.1230 が同じ形 Can follow … employing … usage で言う。隣の C1）"
+   }
+  ],
+  "33": [
+   {
+    "軸": "手がかりからの推測",
+    "種類": "尺度の段が名指す",
+    "手がかり": "make appropriate inferences when links or implications are not made explicit（No.208 が同じ語 infer で言う。隣の C1）"
+   }
+  ],
+  "34": [
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "jokes or allusions（No.1231 が同じ語 allusive and joking usage で言う。隣の C1。同じ C1 の No.1229 が、聞いて分かる側として Can understand humour, irony and implicit cultural references と言う）"
+   }
+  ],
+  "833": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "convey simple, predictable information（伝える中身に掛かる）"
+   }
+  ],
+  "832": [
+   {
+    "軸": "足りない言葉の補い",
+    "種類": "原文の語",
+    "手がかり": "supplementing their limited repertoire with other means (e.g. gestures, drawings, words/signs from other languages)"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "limited repertoire（No.1148 が同じ句。同じ A2）"
+   }
+  ],
+  "829": [],
+  "830": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "report in simple sentences"
+   }
+  ],
+  "831": [],
+  "824": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1144 が同じ但し書き lexical limitations cause … difficulty with formulation at times を持つ（同じ B1）"
+   }
+  ],
+  "825": [
+   {
+    "軸": "相手に合わせた言い換え",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1047 がほぼ同じ文：paraphrase more simply … short, straightforward texts on familiar subjects (e.g. short magazine articles, interviews)（隣の B1+）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "範囲の指定",
+    "手がかり": "summarise simply"
+   }
+  ],
+  "826": [],
+  "827": [],
+  "828": [],
+  "821": [],
+  "822": [],
+  "823": [
+   {
+    "軸": "テキストの絞り込み",
+    "種類": "尺度の段が名指す",
+    "手がかり": "collate short pieces of information … for somebody else（No.1077 が pass this information on to someone else と言う。隣の B1。No.1076 が、ばらばらの情報を寄せることを言う。隣の B2）"
+   }
+  ],
+  "815": [],
+  "816": [],
+  "817": [],
+  "818": [],
+  "819": [],
+  "820": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "the plot and sequence of events（No.1287 が同じ語 sequence で言う：signal chronological sequence in narrative text。隣の B1+）"
+   }
+  ],
+  "813": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "summarise clearly in well-structured language（No.1297 が同じ句。隣の C1）"
+   }
+  ],
+  "814": [
+   {
+    "軸": "話し合いへの協力",
+    "種類": "尺度の段が名指す",
+    "手がかり": "the main points of complex discussions（No.726 が同じ句 the main points of discussion で言う。同じ B2+）"
+   }
+  ],
+  "807": [],
+  "808": [
+   {
+    "軸": "話し合いへの協力",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.726 が同じ句 discussion on matters within their academic or professional competence を持つ（隣の B2+）"
+   }
+  ],
+  "809": [
+   {
+    "軸": "一貫性・結束性",
+    "種類": "原文の語",
+    "手がかり": "summarise clearly in well-structured language（No.1297 が同じ句。同じ C1）"
+   }
+  ],
+  "810": [],
+  "811": [],
+  "812": [
+   {
+    "軸": "手がかりからの推測",
+    "種類": "尺度の段が名指す",
+    "手がかり": "explain the attitude or opinion …, supporting inferences they make（No.208 が同じ語 infer attitude で言う。同じ C1）"
+   }
+  ],
+  "806": [
+   {
+    "軸": "社会言語的適切さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "the sociocultural implications of the form of expression（No.1226 が同じ句 sociocultural implications で言う。同じ C2）"
+   },
+   {
+    "軸": "手がかりからの推測",
+    "種類": "尺度の段が名指す",
+    "手がかり": "explain inferences when links or implications are not made explicit（No.208 が同じ語 infer で言う。隣の C1）"
    }
   ]
  }
