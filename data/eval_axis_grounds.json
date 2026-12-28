@@ -266,7 +266,13 @@
     "手がかり": "compare and contrast alternatives（1285 は B2）"
    }
   ],
-  "469": [],
+  "469": [
+   {
+    "軸": "話し合いへの協力",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.732 invite others into the discussion（行の seek personal views and opinions in discussing がすることを言う。同じ B1）"
+   }
+  ],
   "470": [
    {
     "軸": "叙述の正確さ",
@@ -1228,6 +1234,11 @@
   ],
   "678": [
    {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "in some detail"
+   },
+   {
     "軸": "語彙の使いこなし",
     "種類": "原文の語",
     "手がかり": "inappropriate formulation"
@@ -1583,7 +1594,13 @@
     "手がかり": "事実の情報を伝える報告で、情報が取り違えなく伝わることが問われる（この枚で事実の報告は 364・363 の2行）"
    }
   ],
-  "365": [],
+  "365": [
+   {
+    "軸": "話題の展開",
+    "種類": "課題に固有",
+    "手がかり": "報告やポスターという種類の文章の形で話題を示す課題（a short report or poster。No.1289 the conventional structure of the text type concerned。同じ B1）。主軸の理由（理由・裏づけ・例で展開する）とは別のこと"
+   }
+  ],
   "361": [
    {
     "軸": "言語運用の全般的範囲",
@@ -1790,7 +1807,13 @@
     "手がかり": "No.1280 が同じ句 develop an argument systematically と highlighting … significant points で言う（B2+）"
    }
   ],
-  "314": [],
+  "314": [
+   {
+    "軸": "流暢さ",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1333 が同じ語 very short・rehearsed で言う（行は a very short prepared text … a rehearsed statement、段は very short, isolated, rehearsed utterances。Pre-A1）。同じ A1 の No.1332 も very short を言う"
+   }
+  ],
   "312": [
    {
     "軸": "事前の準備",
@@ -1901,7 +1924,13 @@
     "手がかり": "structure a longer presentation appropriately（No.1297 well-structured language, showing controlled use of organisational patterns）"
    }
   ],
-  "301": [],
+  "301": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1281 が同じ語 present・complex・argument で言う（行は presenting a complex subject … proposals and arguments、段は present and respond to complex lines of argument。B2+）"
+   }
+  ],
   "302": [
    {
     "軸": "流暢さ",
@@ -1978,7 +2007,13 @@
     "手がかり": "No.1307 が同じ句 tell a story or describe something as a simple list of points で言う（同じ A2+）"
    }
   ],
-  "249": [],
+  "249": [
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1147 が同じ語 people・places で言う（行は e.g. people, places, a job or study experience、段は about themselves and other people, what they do, places, possessions。A2）。同じ A2+ の No.1145 も everyday を言う"
+   }
+  ],
   "250": [
    {
     "軸": "言語運用の全般的範囲",
@@ -2025,7 +2060,13 @@
     "手がかり": "No.1304 が同じ句 sequence of points で言う（段は a connected, linear sequence of points。同じ B1）"
    }
   ],
-  "242": [],
+  "242": [
+   {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "detailed accounts"
+   }
+  ],
   "243": [
    {
     "軸": "言語運用の全般的範囲",
@@ -2033,10 +2074,22 @@
     "手がかり": "No.1143 が同じ語 unpredictable で言う（行は unpredictable occurrences、段は describe unpredictable situations。B1+）"
    }
   ],
-  "244": [],
+  "244": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1290 が同じ語 relate で言う（行は relate the plot of a book or film、段は relate a straightforward narrative or description。同じ B1）"
+   }
+  ],
   "245": [],
   "246": [],
-  "247": [],
+  "247": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1290 が同じ語幹 narrate／narrative で言う（行は narrate a story、段は relate a straightforward narrative。同じ B1）。A2+ の No.1291 も story を言う（tell a story）"
+   }
+  ],
   "239": [
    {
     "軸": "叙述の正確さ",
@@ -2056,7 +2109,13 @@
     "手がかり": "No.1142 が同じ句 give clear descriptions で言う（同じ B2）"
    }
   ],
-  "238": [],
+  "238": [
+   {
+    "軸": "叙述の正確さ",
+    "種類": "原文の語",
+    "手がかり": "in detail"
+   }
+  ],
   "235": [
    {
     "軸": "話題の展開",
@@ -2141,6 +2200,11 @@
     "軸": "一貫性・結束性",
     "種類": "原文の語",
     "手がかり": "in linked sentences（No.1307 が同じ語 link・sentences で言う。同じ A2+）"
+   },
+   {
+    "軸": "言語運用の全般的範囲",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1147 が同じ語 people・places で言う（行は e.g. people, places, a job or study experience、段は about themselves and other people, what they do, places, possessions。A2）。同じ A2+ の No.1145 も everyday を言う"
    }
   ],
   "340": [
@@ -2177,7 +2241,13 @@
    }
   ],
   "337": [],
-  "338": [],
+  "338": [
+   {
+    "軸": "話題の展開",
+    "種類": "尺度の段が名指す",
+    "手がかり": "No.1290 が同じ語幹 narrate／narrative で言う（行は narrate a story、段は relate a straightforward narrative。同じ B1）。A2+ の No.1291 も story を言う（tell a story）"
+   }
+  ],
   "333": [
    {
     "軸": "話題の展開",
